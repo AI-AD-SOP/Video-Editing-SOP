@@ -1,0 +1,33 @@
+{
+ "preview": "phase7-demo-transition-preview-2.mp4",
+ "sha256": "4e7052de603f4f8a60fe854d0fde4cdad31ac3b33c9e56ee76d707c92ec3ae82",
+ "method": "technical_media_inspection",
+ "edit": "direct cut (no crossfade or added transition)",
+ "sources": [
+  {
+   "file": "C:\\Users\\user\\AppData\\Local\\Temp\\studio-test-wprdp_ai\\clips\\seg01-test.mp4",
+   "sha256": "84482b913765a454bbfb4594ad785481b2c7f7563a3f6f8dbbdad5e060fb100e",
+   "window": "last 2.00s"
+  },
+  {
+   "file": "C:\\Users\\user\\AppData\\Local\\Temp\\studio-test-wprdp_ai\\clips\\seg02-test.mp4",
+   "sha256": "b5a67ffd40b01b1ea259a892d2884d81b0d3e893ac08beea83826fae0578c35a",
+   "window": "first 2.00s"
+  }
+ ],
+ "cut_at_seconds": 2.0,
+ "inspect": [
+  "visual cut",
+  "character continuity",
+  "movement",
+  "wardrobe",
+  "environment",
+  "props",
+  "product",
+  "dialogue boundary",
+  "audio continuity",
+  "lighting",
+  "overall coherence"
+ ],
+ "note": "Review aid only. Continuity is judged by a person (and from Phase 9 the multimodal engine)."
+}

@@ -1,0 +1,48 @@
+{
+ "_comment": "Reviewed composition templates (Phase 12). A template is usable only while its file hash matches. Adding or changing one needs review + owner approval.",
+ "templates": {
+  "product_end_card": {
+   "file": "product_end_card.json",
+   "sha256": "9df399ff6bd9fb9cd906be5a7aa9c00165f4db5eee4878a4f1d12fd9942ba954",
+   "max_seconds": 4.0,
+   "asset_slots": [
+    "product"
+   ],
+   "text_slots": [
+    {
+     "name": "line",
+     "max_chars": 40
+    }
+   ],
+   "params": {
+    "background": "color"
+   },
+   "diagnostic_only": false
+  },
+  "product_insert": {
+   "file": "product_insert.json",
+   "sha256": "8e62e7abc510545df8586528c0ceb4677807cf929b427d40b0f54c0a4348abfc",
+   "max_seconds": 3.0,
+   "asset_slots": [
+    "product"
+   ],
+   "text_slots": [],
+   "params": {},
+   "diagnostic_only": false
+  },
+  "diagnostic_overlay": {
+   "file": "diagnostic_overlay.json",
+   "sha256": "47fbe02b368e11714ebbb7c326b7f6a3994c26c73f11a87d303362842b81b050",
+   "max_seconds": 6.0,
+   "asset_slots": [],
+   "text_slots": [
+    {
+     "name": "marker",
+     "max_chars": 24
+    }
+   ],
+   "params": {},
+   "diagnostic_only": true
+  }
+ }
+}

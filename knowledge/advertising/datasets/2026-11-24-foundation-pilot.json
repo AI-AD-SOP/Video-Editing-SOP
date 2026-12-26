@@ -1,0 +1,2812 @@
+{
+ "dataset": "2026-11-24 foundation research pilot",
+ "synthetic": false,
+ "objective": {
+  "objective": "Foundation research pilot: evidence-classified creative principles for animated, story-driven vertical DR ads (Everwell)",
+  "questions": [
+   "What do platforms recommend and report?",
+   "What does attention/retention research show?",
+   "Which craft principles apply to AI animation?",
+   "Where are the compliance boundaries?",
+   "What can be learned from inspectable real ads?"
+  ],
+  "summary": "41 sources recorded, 1 ad inspected by sampled frames, 61 findings, 35 principles.",
+  "gaps": [
+   "No ad libraries usable for automated research (Meta 403, TikTok listings not loaded, Google tool not readable)",
+   "No frame-by-frame or audio analysis capability yet",
+   "No supplement/wellness animated DR case with measured results found",
+   "Academic sources read via abstracts only",
+   "No Everwell proprietary data (ads, feedback, analytics)",
+   "FDA structure/function claim rules not yet researched"
+  ]
+ },
+ "sources": [
+  {
+   "key": "tt-topads",
+   "url": "https://ads.tiktok.com/business/creativecenter/inspiration/topads/pc/en",
+   "title": "TikTok Creative Center – Top Ads",
+   "publisher": "TikTok For Business",
+   "source_type": "ad_library",
+   "publication_date": null,
+   "accessed_on": "2026-11-24",
+   "access_status": "partial",
+   "reliability": "medium",
+   "reliability_note": "Platform showcase; ranking logic and 'CTR'/'Reach' sort metrics undefined; ad listings did not load for the automated fetch."
+  },
+  {
+   "key": "tt-codes",
+   "url": "https://ads.tiktok.com/business/en-US/blog/creative-best-practices-top-performing-ads",
+   "title": "Creative best practices for top-performing ads (TikTok Creative Codes)",
+   "publisher": "TikTok For Business",
+   "source_type": "platform_guideline",
+   "publication_date": null,
+   "accessed_on": "2026-11-24",
+   "access_status": "full_text",
+   "reliability": "medium",
+   "reliability_note": "Platform guidance promoting its own ad products; statistics are TikTok-commissioned (2020-2022), mostly undefined metrics."
+  },
+  {
+   "key": "meta-lib-tool",
+   "url": "https://www.facebook.com/ads/library/",
+   "title": "Meta Ad Library (tool)",
+   "publisher": "Meta",
+   "source_type": "ad_library",
+   "publication_date": null,
+   "accessed_on": "2026-11-24",
+   "access_status": "blocked",
+   "reliability": "high",
+   "reliability_note": "Official transparency tool; returned HTTP 403 to automated access; not bypassed."
+  },
+  {
+   "key": "meta-lib-doc",
+   "url": "https://transparency.meta.com/en-gb/researchtools/ad-library-tools/",
+   "title": "Meta Ad Library tools (Transparency Center)",
+   "publisher": "Meta",
+   "source_type": "ad_library",
+   "publication_date": "2023-08-24",
+   "accessed_on": "2026-11-24",
+   "access_status": "full_text",
+   "reliability": "high",
+   "reliability_note": "Official documentation of the Ad Library (page updated Aug 2023)."
+  },
+  {
+   "key": "meta-reels",
+   "url": "https://www.facebook.com/business/ads/facebook-instagram-reels-ads",
+   "title": "Instagram & Facebook Reels: Create Short Video Ads",
+   "publisher": "Meta for Business",
+   "source_type": "platform_guideline",
+   "publication_date": null,
+   "accessed_on": "2026-11-24",
+   "access_status": "full_text",
+   "reliability": "medium",
+   "reliability_note": "Platform marketing page; figures are Meta-run meta-analyses; footnotes not retrieved."
+  },
+  {
+   "key": "meta-video",
+   "url": "https://www.facebook.com/business/ads/video-ad-format",
+   "title": "Video ad format (Meta for Business)",
+   "publisher": "Meta for Business",
+   "source_type": "platform_guideline",
+   "publication_date": null,
+   "accessed_on": "2026-11-24",
+   "access_status": "full_text",
+   "reliability": "medium",
+   "reliability_note": "Platform marketing page."
+  },
+  {
+   "key": "g-transp",
+   "url": "https://support.google.com/adspolicy/answer/13733850",
+   "title": "Ads transparency (Google Ads Help)",
+   "publisher": "Google",
+   "source_type": "ad_library",
+   "publication_date": null,
+   "accessed_on": "2026-11-24",
+   "access_status": "full_text",
+   "reliability": "high",
+   "reliability_note": "Official documentation of the Ads Transparency Center."
+  },
+  {
+   "key": "g-transp-tool",
+   "url": "https://adstransparency.google.com/",
+   "title": "Google Ads Transparency Center (tool)",
+   "publisher": "Google",
+   "source_type": "ad_library",
+   "publication_date": null,
+   "accessed_on": "2026-11-24",
+   "access_status": "partial",
+   "reliability": "high",
+   "reliability_note": "Only navigation and a sign-in link were readable to the automated fetch."
+  },
+  {
+   "key": "g-abcd",
+   "url": "https://business.google.com/us/think/future-of-marketing/youtube-video-ad-creative/",
+   "title": "YouTube ABCDs: Video ad best practices",
+   "publisher": "Google (Think with Google)",
+   "source_type": "platform_guideline",
+   "publication_date": "2022-04",
+   "accessed_on": "2026-11-24",
+   "access_status": "full_text",
+   "reliability": "medium",
+   "reliability_note": "Platform guidance (Apr 2022); headline statistic from a Google/Kantar AI-prediction study."
+  },
+  {
+   "key": "kantar-abcd",
+   "url": "https://www.kantar.com/industries/technology-and-telecoms/validating-googles-abcd-framework-with-the-power-of-artificial-intelligence",
+   "title": "Validating Google's ABCD framework with the power of AI",
+   "publisher": "Kantar",
+   "source_type": "case_study",
+   "publication_date": null,
+   "accessed_on": "2026-11-24",
+   "access_status": "full_text",
+   "reliability": "medium",
+   "reliability_note": "Vendor client case study; outcomes are model-predicted, not measured sales; not peer-reviewed."
+  },
+  {
+   "key": "g-playbook",
+   "url": "https://business.google.com/uk/think/search-and-video/youtube-marketing-success-playbook/",
+   "title": "YouTube marketing success playbook (ABCD)",
+   "publisher": "Google",
+   "source_type": "platform_guideline",
+   "publication_date": "2026-10",
+   "accessed_on": "2026-11-24",
+   "access_status": "full_text",
+   "reliability": "medium",
+   "reliability_note": "Platform guidance (Oct 2026); case outcomes are brand lift, selectively reported."
+  },
+  {
+   "key": "teix12",
+   "url": "https://research.tilburguniversity.edu/en/publications/emotion-induced-engagement-in-internet-video-ads/",
+   "title": "Emotion-Induced Engagement in Internet Video Advertisements (Teixeira, Wedel & Pieters, JMR 2012)",
+   "publisher": "Journal of Marketing Research",
+   "source_type": "academic",
+   "publication_date": "2012",
+   "accessed_on": "2026-11-24",
+   "access_status": "partial",
+   "reliability": "high",
+   "reliability_note": "Peer-reviewed lab experiment; read via abstract and HBS Working Knowledge summary only."
+  },
+  {
+   "key": "teix10",
+   "url": "https://econpapers.repec.org/RePEc:inm:ormksc:v:29:y:2010:i:5:p:783-804",
+   "title": "Moment-to-Moment Optimal Branding in TV Commercials: Preventing Avoidance by Pulsing (Marketing Science 2010)",
+   "publisher": "Marketing Science (INFORMS)",
+   "source_type": "academic",
+   "publication_date": "2010",
+   "accessed_on": "2026-11-24",
+   "access_status": "partial",
+   "reliability": "high",
+   "reliability_note": "Peer-reviewed; abstract only; TV context ~2008."
+  },
+  {
+   "key": "ques14",
+   "url": "https://www.sciencedaily.com/releases/2014/01/140131130628.htm",
+   "title": "Five-act dramatic form affects consumer Super Bowl ad ratings (Quesenberry & Coolsen)",
+   "publisher": "ScienceDaily (university release)",
+   "source_type": "academic",
+   "publication_date": "2014",
+   "accessed_on": "2026-11-24",
+   "access_status": "partial",
+   "reliability": "medium",
+   "reliability_note": "Press release of a peer-reviewed correlational content analysis."
+  },
+  {
+   "key": "ques19",
+   "url": "https://ideas.repec.org/a/eee/joinma/v48y2019icp1-16.html",
+   "title": "Drama Goes Viral: Effects of Story Development on Shares and Views of Online Advertising Videos",
+   "publisher": "Journal of Interactive Marketing",
+   "source_type": "academic",
+   "publication_date": "2019",
+   "accessed_on": "2026-11-24",
+   "access_status": "partial",
+   "reliability": "high",
+   "reliability_note": "Peer-reviewed correlational study; abstract only."
+  },
+  {
+   "key": "binet",
+   "url": "https://www.thinkbox.tv/research/thinkbox-research/the-long-and-the-short-of-it",
+   "title": "The Long and the Short of It (Binet & Field, IPA)",
+   "publisher": "IPA / Thinkbox",
+   "source_type": "industry_research",
+   "publication_date": "2012-12-06",
+   "accessed_on": "2026-11-24",
+   "access_status": "partial",
+   "reliability": "medium",
+   "reliability_note": "Influential meta-analysis of award-entry cases (selection bias); TV/UK heavy; summary pages only."
+  },
+  {
+   "key": "system1",
+   "url": "https://system1group.com/methodology",
+   "title": "System1 methodology",
+   "publisher": "System1 Group",
+   "source_type": "industry_research",
+   "publication_date": null,
+   "accessed_on": "2026-11-24",
+   "access_status": "full_text",
+   "reliability": "low",
+   "reliability_note": "Commercial vendor validating its own metric; no sample sizes disclosed."
+  },
+  {
+   "key": "mdive",
+   "url": "https://www.marketingdive.com/news/facebook-offers-tips-for-converting-tv-ads-to-mobile/448510/",
+   "title": "Facebook offers tips for converting TV ads to mobile",
+   "publisher": "Marketing Dive",
+   "source_type": "press",
+   "publication_date": "2017-08-03",
+   "accessed_on": "2026-11-24",
+   "access_status": "full_text",
+   "reliability": "low",
+   "reliability_note": "Trade press relaying platform figures without methodology (2017)."
+  },
+  {
+   "key": "sb-180",
+   "url": "https://www.studiobinder.com/blog/what-is-the-180-degree-rule/",
+   "title": "What is the 180 Degree Rule in Film?",
+   "publisher": "StudioBinder",
+   "source_type": "educational",
+   "publication_date": "2025-03-05",
+   "accessed_on": "2026-11-24",
+   "access_status": "full_text",
+   "reliability": "medium",
+   "reliability_note": "Widely used film-education blog."
+  },
+  {
+   "key": "sb-murch",
+   "url": "https://www.studiobinder.com/blog/walter-murch-rule-of-six/",
+   "title": "The Rule of Six — Eye Trace Editing Technique Explained",
+   "publisher": "StudioBinder",
+   "source_type": "educational",
+   "publication_date": "2024-05-28",
+   "accessed_on": "2026-11-24",
+   "access_status": "full_text",
+   "reliability": "medium",
+   "reliability_note": "Secondary summary of Murch's 'In the Blink of an Eye'."
+  },
+  {
+   "key": "sb-reaction",
+   "url": "https://www.studiobinder.com/blog/what-is-a-reaction-shot-definition/",
+   "title": "The Reaction Shot",
+   "publisher": "StudioBinder",
+   "source_type": "educational",
+   "publication_date": "2021-06-13",
+   "accessed_on": "2026-11-24",
+   "access_status": "full_text",
+   "reliability": "medium",
+   "reliability_note": "Film-education blog."
+  },
+  {
+   "key": "sb-srs",
+   "url": "https://www.studiobinder.com/blog/shot-reverse-shot/",
+   "title": "Shot Reverse Shot",
+   "publisher": "StudioBinder",
+   "source_type": "educational",
+   "publication_date": "2019-05-13",
+   "accessed_on": "2026-11-24",
+   "access_status": "full_text",
+   "reliability": "medium",
+   "reliability_note": "Film-education blog."
+  },
+  {
+   "key": "pb-jl",
+   "url": "https://www.premiumbeat.com/blog/what-is-j-cut-and-l-cut-in-video-editing/",
+   "title": "What Are J-Cuts and L-Cuts?",
+   "publisher": "PremiumBeat (Shutterstock)",
+   "source_type": "educational",
+   "publication_date": "2016-03-08",
+   "accessed_on": "2026-11-24",
+   "access_status": "full_text",
+   "reliability": "medium",
+   "reliability_note": "Long-running editing blog."
+  },
+  {
+   "key": "sb-roomtone",
+   "url": "https://www.studiobinder.com/blog/what-is-room-tone/",
+   "title": "What Is Room Tone in Film?",
+   "publisher": "StudioBinder",
+   "source_type": "educational",
+   "publication_date": "2026-04-08",
+   "accessed_on": "2026-11-24",
+   "access_status": "full_text",
+   "reliability": "medium",
+   "reliability_note": "Film-education blog."
+  },
+  {
+   "key": "lafs-silence",
+   "url": "https://www.lafilm.edu/blog/cinematic-silence/",
+   "title": "How Cinematic Silence is the Secret Weapon",
+   "publisher": "The Los Angeles Film School",
+   "source_type": "educational",
+   "publication_date": null,
+   "accessed_on": "2026-11-24",
+   "access_status": "full_text",
+   "reliability": "medium",
+   "reliability_note": "Film-school blog; no author/date."
+  },
+  {
+   "key": "bloop-12",
+   "url": "https://www.bloopanimation.com/the-12-principles-of-animation/",
+   "title": "The 12 Principles of Animation",
+   "publisher": "Bloop Animation",
+   "source_type": "educational",
+   "publication_date": null,
+   "accessed_on": "2026-11-24",
+   "access_status": "full_text",
+   "reliability": "medium",
+   "reliability_note": "Summary of Thomas & Johnston's canonical principles."
+  },
+  {
+   "key": "bloop-eyes",
+   "url": "https://www.bloopanimation.com/blinking-animation/",
+   "title": "Eye movement and blinking animation",
+   "publisher": "Bloop Animation",
+   "source_type": "educational",
+   "publication_date": null,
+   "accessed_on": "2026-11-24",
+   "access_status": "full_text",
+   "reliability": "medium",
+   "reliability_note": "Practitioner tutorial; frame counts are the site's recommendations."
+  },
+  {
+   "key": "pixar22",
+   "url": "https://www.openculture.com/2013/03/pixars_22_rules_of_good_storytelling.html",
+   "title": "Pixar's 22 Rules of Storytelling",
+   "publisher": "Open Culture (rules by Emma Coats)",
+   "source_type": "expert",
+   "publication_date": "2013-03-11",
+   "accessed_on": "2026-11-24",
+   "access_status": "full_text",
+   "reliability": "medium",
+   "reliability_note": "Personal list by a former Pixar story artist, reposted; not official Pixar doctrine."
+  },
+  {
+   "key": "csu-vertical",
+   "url": "https://social.colostate.edu/best-practices/vertical-video-and-using-composition-rules/",
+   "title": "Vertical Video and Using Composition Rules",
+   "publisher": "Colorado State University (#CSUSocial)",
+   "source_type": "educational",
+   "publication_date": "2023-02-21",
+   "accessed_on": "2026-11-24",
+   "access_status": "full_text",
+   "reliability": "medium",
+   "reliability_note": "University social-media team guidance; light technical detail."
+  },
+  {
+   "key": "ftc-health",
+   "url": "https://www.ftc.gov/business-guidance/resources/health-products-compliance-guidance",
+   "title": "Health Products Compliance Guidance",
+   "publisher": "U.S. Federal Trade Commission",
+   "source_type": "regulation",
+   "publication_date": null,
+   "accessed_on": "2026-11-24",
+   "access_status": "partial",
+   "reliability": "high",
+   "reliability_note": "Primary regulator guidance (most of the page read; spot-checked)."
+  },
+  {
+   "key": "ftc-endorse",
+   "url": "https://www.ftc.gov/business-guidance/resources/ftcs-endorsement-guides",
+   "title": "FTC's Endorsement Guides (FAQ)",
+   "publisher": "U.S. Federal Trade Commission",
+   "source_type": "regulation",
+   "publication_date": null,
+   "accessed_on": "2026-11-24",
+   "access_status": "partial",
+   "reliability": "high",
+   "reliability_note": "Regulator plain-language guidance; Guides revised 2023."
+  },
+  {
+   "key": "meta-health",
+   "url": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/health-wellness",
+   "title": "Health and Wellness (Meta Advertising Standards)",
+   "publisher": "Meta",
+   "source_type": "platform_policy",
+   "publication_date": null,
+   "accessed_on": "2026-11-24",
+   "access_status": "full_text",
+   "reliability": "high",
+   "reliability_note": "Primary platform policy; changes frequently; recheck before launch."
+  },
+  {
+   "key": "meta-attr",
+   "url": "https://transparency.meta.com/policies/ad-standards/objectionable-content/personal-attributes",
+   "title": "Personal attributes (Meta Advertising Standards)",
+   "publisher": "Meta",
+   "source_type": "platform_policy",
+   "publication_date": null,
+   "accessed_on": "2026-11-24",
+   "access_status": "search_snippet_only",
+   "reliability": "high",
+   "reliability_note": "Only search snippets seen; full page not read."
+  },
+  {
+   "key": "tt-weight",
+   "url": "https://ads.tiktok.com/help/article/tiktok-ads-policy-weight-management",
+   "title": "Weight Management and Body Image (TikTok Ads Policy)",
+   "publisher": "TikTok",
+   "source_type": "platform_policy",
+   "publication_date": "2026-09",
+   "accessed_on": "2026-11-24",
+   "access_status": "partial",
+   "reliability": "high",
+   "reliability_note": "Primary platform policy; text truncated in fetch."
+  },
+  {
+   "key": "tt-health",
+   "url": "https://ads.tiktok.com/help/article/tiktok-ads-policy-healthcare-pharmaceuticals",
+   "title": "Healthcare and Pharmaceuticals (TikTok Ads Policy)",
+   "publisher": "TikTok",
+   "source_type": "platform_policy",
+   "publication_date": "2026-09",
+   "accessed_on": "2026-11-24",
+   "access_status": "partial",
+   "reliability": "high",
+   "reliability_note": "Primary policy by market; US section not reached in fetch."
+  },
+  {
+   "key": "warc-dwtd-cannes",
+   "url": "https://www.warc.com/en/article/metro-trains:-dumb-ways-to-die-f096ffdad97945e5b2c7f4e7c3f78ae7",
+   "title": "Metro Trains: Dumb Ways to Die (Cannes Creative Effectiveness shortlist summary)",
+   "publisher": "WARC",
+   "source_type": "case_study",
+   "publication_date": "2014-06-15",
+   "accessed_on": "2026-11-24",
+   "access_status": "partial",
+   "reliability": "medium",
+   "reliability_note": "Award-entry summary (entrant-reported); full text needs sign-in (not bypassed)."
+  },
+  {
+   "key": "warc-dwtd-effie",
+   "url": "https://www.warc.com/en/article/metro%3A-dumb-ways-to-die-c9e5ad12a2c34e0bbb27fb1e6f824cb0",
+   "title": "Metro: Dumb Ways to Die (Australian Effie summary)",
+   "publisher": "WARC",
+   "source_type": "case_study",
+   "publication_date": "2013-09-04",
+   "accessed_on": "2026-11-24",
+   "access_status": "partial",
+   "reliability": "medium",
+   "reliability_note": "Effectiveness-award entry summary (self-reported)."
+  },
+  {
+   "key": "mumbrella-dwtd",
+   "url": "https://mumbrella.com.au/dumb-ways-die-stopped-dumb-behavior-around-trains-270751",
+   "title": "Has Dumb Ways to Die been effective?",
+   "publisher": "Mumbrella",
+   "source_type": "press",
+   "publication_date": "2015-01-30",
+   "accessed_on": "2026-11-24",
+   "access_status": "full_text",
+   "reliability": "medium",
+   "reliability_note": "Trade press; skeptical counterweight to award claims."
+  },
+  {
+   "key": "scarecrow",
+   "url": "https://observatorynew.squarespace.com/work/the-scarecrow",
+   "title": "The Scarecrow (Chipotle) — agency work page",
+   "publisher": "Observatory (agency)",
+   "source_type": "case_study",
+   "publication_date": null,
+   "accessed_on": "2026-11-24",
+   "access_status": "full_text",
+   "reliability": "low",
+   "reliability_note": "Agency self-promotion; figures conflict across sources."
+  },
+  {
+   "key": "olly",
+   "url": "https://tinuiti.com/work/meta-case-study-olly/",
+   "title": "OLLY Body — Meta creative case study",
+   "publisher": "Tinuiti (agency)",
+   "source_type": "case_study",
+   "publication_date": null,
+   "accessed_on": "2026-11-24",
+   "access_status": "full_text",
+   "reliability": "medium",
+   "reliability_note": "Agency-reported split test; not a supplement product; not animated."
+  },
+  {
+   "key": "yt-dwtd",
+   "url": "https://www.youtube.com/watch?v=IJNR2EpS0jw",
+   "title": "Dumb Ways to Die (official video, YouTube)",
+   "publisher": "Metro Trains Melbourne (via YouTube)",
+   "source_type": "other",
+   "publication_date": null,
+   "accessed_on": "2026-11-24",
+   "access_status": "partial",
+   "reliability": "high",
+   "reliability_note": "Primary footage; inspected by sampling 9 paused frames in the in-app browser; audio not analysed."
+  }
+ ],
+ "ads": [
+  {
+   "key": "ad-dwtd",
+   "source": "yt-dwtd",
+   "advertiser": "Metro Trains Melbourne",
+   "ad_identifier": "https://www.youtube.com/watch?v=IJNR2EpS0jw",
+   "industry": "public transport safety (PSA)",
+   "platform": "YouTube",
+   "audience": "unknown (case summaries describe young people)",
+   "ad_format": "16:9 animated music video",
+   "duration_seconds": 181.9,
+   "creative_style": "flat 2D character animation, pastel palette",
+   "inspection_level": "sampled_frames",
+   "inspection_notes": "9 paused frames sampled at 1, 8, 20, 45, 90, 150, 168, 176, 181 s via in-app browser screenshots (after skipping an unrelated pre-roll). Audio NOT analysed. YouTube auto-captions were visible but are unverified machine transcription and were not used as a transcript. Horizontal, ~3 min; not vertical, not direct-response. Success NOT inferred from its 362M+ views.",
+   "observations": [
+    {
+     "framework_section": "opening",
+     "aspect": "first_frame",
+     "start_tc": "00:01",
+     "observation": "Calm, empty pastel scene (sun, dandelion), no character, text or brand: an innocent tone set before the dark-comic premise.",
+     "inspection_method": "sampled_frame"
+    },
+    {
+     "framework_section": "cinematography",
+     "aspect": "staging",
+     "start_tc": "00:08",
+     "observation": "One simple character, centred, medium-wide, flat background and a single prop: one readable idea per frame.",
+     "inspection_method": "sampled_frame"
+    },
+    {
+     "framework_section": "performance",
+     "aspect": "character_design",
+     "start_tc": "00:20",
+     "observation": "Line-up of four characters, each with a distinct colour, silhouette and visible consequence.",
+     "inspection_method": "sampled_frame"
+    },
+    {
+     "framework_section": "editing",
+     "aspect": "visual_variety",
+     "start_tc": "00:45",
+     "observation": "Background colour changes between vignettes (teal to tan), signalling a new beat at low visual complexity.",
+     "inspection_method": "sampled_frame"
+    },
+    {
+     "framework_section": "storytelling",
+     "aspect": "repetition",
+     "start_tc": "01:30",
+     "end_tc": "02:48",
+     "observation": "Recurring ensemble line-up frames (chorus-like) at 1:30 and 2:48 recap the story world.",
+     "inspection_method": "sampled_frame"
+    },
+    {
+     "framework_section": "storytelling",
+     "aspect": "message_timing",
+     "start_tc": "02:30",
+     "observation": "Train-related vignette (level crossing) appears only near the end; the core topic is held back.",
+     "inspection_method": "sampled_frame"
+    },
+    {
+     "framework_section": "effectiveness",
+     "aspect": "brand_reveal",
+     "start_tc": "02:56",
+     "end_tc": "03:01",
+     "observation": "Metro logo and a 'safe around trains' title card appear only in the final seconds (~6 s of 182 s).",
+     "inspection_method": "sampled_frame"
+    },
+    {
+     "framework_section": "feasibility",
+     "aspect": "ai_reproducibility",
+     "observation": "Simple flat shapes, uncluttered backgrounds and few textures; plausibly easier to keep consistent across AI generations than detailed 3D characters (hypothesis, untested).",
+     "inspection_method": "sampled_frame"
+    }
+   ]
+  }
+ ],
+ "findings": [
+  {
+   "key": "f-tt-structure",
+   "source": "tt-codes",
+   "statement": "TikTok recommends a three-part structure: a hook that grabs attention early, a body that builds the story and shows the product, and a close with a call to action.",
+   "evidence_type": "expert_recommendation",
+   "confidence": "medium",
+   "topics": [
+    "hook",
+    "structure",
+    "cta"
+   ],
+   "limitations": "Platform recommendation, not performance evidence.",
+   "excerpt": "three-part structure consisting of a hook, body, and close"
+  },
+  {
+   "key": "f-tt-recall6s",
+   "source": "tt-codes",
+   "statement": "TikTok states that 90% of ad recall impact is captured within the first six seconds.",
+   "evidence_type": "platform_reported_performance",
+   "confidence": "medium",
+   "topics": [
+    "hook",
+    "first_seconds",
+    "attention"
+   ],
+   "limitations": "Metric undefined; 2020 TikTok 'Value of View' analysis; self-reported by the platform.",
+   "metric": {
+    "name": "share of ad recall impact in first 6 s",
+    "value": 90,
+    "unit": "%",
+    "definition": "not defined on page ('ad recall impact')",
+    "reported_by": "TikTok (Value of View analysis, Creative Guide 2020)",
+    "period": "2020",
+    "platform": "TikTok",
+    "limitations": ""
+   }
+  },
+  {
+   "key": "f-tt-product",
+   "source": "tt-codes",
+   "statement": "TikTok reports that showing the product on screen was associated with +65% brand affinity and +25% recall (Lumen, US SMB study, 2021).",
+   "evidence_type": "platform_reported_performance",
+   "confidence": "medium",
+   "topics": [
+    "product",
+    "branding"
+   ],
+   "limitations": "Baselines and definitions not stated; commissioned study.",
+   "metric": {
+    "name": "brand affinity lift with product on screen",
+    "value": 65,
+    "unit": "%",
+    "definition": "not defined on page; vs. no product on screen",
+    "reported_by": "TikTok citing Lumen US SMB Creative Effectiveness Study",
+    "period": "2021",
+    "platform": "TikTok",
+    "limitations": ""
+   }
+  },
+  {
+   "key": "f-tt-cta",
+   "source": "tt-codes",
+   "statement": "TikTok reports CTA cards associated with +45% recall and +19% likeability (TikTok Marketing Science, 2020).",
+   "evidence_type": "platform_reported_performance",
+   "confidence": "medium",
+   "topics": [
+    "cta",
+    "ending"
+   ],
+   "limitations": "Undefined metrics, baseline not stated.",
+   "metric": {
+    "name": "recall lift with CTA card",
+    "value": 45,
+    "unit": "%",
+    "definition": "not defined on page",
+    "reported_by": "TikTok Marketing Science",
+    "period": "2020",
+    "platform": "TikTok",
+    "limitations": ""
+   }
+  },
+  {
+   "key": "f-tt-sound",
+   "source": "tt-codes",
+   "statement": "TikTok cites a Kantar survey in which 88% of users say sound is vital to the TikTok experience.",
+   "evidence_type": "platform_reported_performance",
+   "confidence": "medium",
+   "topics": [
+    "audio",
+    "sound_on"
+   ],
+   "limitations": "Self-reported survey (2022), commissioned.",
+   "metric": {
+    "name": "users saying sound is vital",
+    "value": 88,
+    "unit": "%",
+    "definition": "survey agreement share",
+    "reported_by": "TikTok citing Kantar Sound On research",
+    "period": "2022",
+    "platform": "TikTok",
+    "limitations": ""
+   }
+  },
+  {
+   "key": "f-tt-density",
+   "source": "tt-codes",
+   "statement": "TikTok cites a Neuro-Insight study (2022) suggesting faster scene changes draw viewers in early; no figure given.",
+   "evidence_type": "platform_reported_performance",
+   "confidence": "low",
+   "topics": [
+    "pacing",
+    "visual_variety"
+   ],
+   "limitations": "No figure or method on page."
+  },
+  {
+   "key": "f-tt-production",
+   "source": "tt-codes",
+   "statement": "TikTok advises vertical, high-resolution footage, keeping key elements inside the UI safe space, and refreshing creative to counter fatigue.",
+   "evidence_type": "expert_recommendation",
+   "confidence": "medium",
+   "topics": [
+    "vertical",
+    "safe_zone",
+    "fatigue"
+   ],
+   "limitations": "Platform guidance."
+  },
+  {
+   "key": "f-meta-lib",
+   "source": "meta-lib-doc",
+   "statement": "Meta's Ad Library lists active ads across Meta products; spend and reach are documented only for social-issue, election and political ads, so commercial ads show no performance data.",
+   "evidence_type": "regulation_or_policy",
+   "confidence": "high",
+   "topics": [
+    "ad_library",
+    "evidence_quality"
+   ],
+   "limitations": "Documentation dated 2023; tool itself blocked automated access."
+  },
+  {
+   "key": "f-g-transp",
+   "source": "g-transp",
+   "statement": "Google's Ads Transparency Center shows advertisers, payer, verification and the ads they ran, but no performance metrics for commercial ads.",
+   "evidence_type": "regulation_or_policy",
+   "confidence": "high",
+   "topics": [
+    "ad_library",
+    "evidence_quality"
+   ],
+   "limitations": "Tool interface not readable to the automated fetch."
+  },
+  {
+   "key": "f-meta-reels-guide",
+   "source": "meta-reels",
+   "statement": "Meta recommends 9:16 vertical video with quality audio (Reels play sound-on by default) and key messages kept inside the Reels safe zone.",
+   "evidence_type": "expert_recommendation",
+   "confidence": "medium",
+   "topics": [
+    "vertical",
+    "safe_zone",
+    "sound_on"
+   ],
+   "limitations": "Platform guidance.",
+   "excerpt": "Reels ads with key messages in the safe zone, quality audio and vertical video see better results"
+  },
+  {
+   "key": "f-meta-reels-cpr",
+   "source": "meta-reels",
+   "statement": "Meta reports 34.5% lower cost per result for 9:16 sound-on safe-zone video vs. still-image Reels campaigns (meta-analysis of 15 split tests).",
+   "evidence_type": "platform_reported_performance",
+   "confidence": "medium",
+   "topics": [
+    "vertical",
+    "sound_on",
+    "safe_zone"
+   ],
+   "limitations": "Cost per result undefined; period not stated; platform self-reported.",
+   "metric": {
+    "name": "cost per result difference vs image ads",
+    "value": -34.5,
+    "unit": "%",
+    "definition": "not defined on page; 9:16 sound-on safe-zone video vs still image",
+    "reported_by": "Meta (meta-analysis of 15 split tests)",
+    "period": "unknown",
+    "platform": "Meta Reels",
+    "limitations": ""
+   }
+  },
+  {
+   "key": "f-meta-video15",
+   "source": "meta-video",
+   "statement": "Meta's video ad format page recommends a maximum of 15 seconds for in-stream video ads.",
+   "evidence_type": "expert_recommendation",
+   "confidence": "low",
+   "topics": [
+    "length",
+    "in_stream"
+   ],
+   "limitations": "Placement-specific (in-stream), not feeds/Reels."
+  },
+  {
+   "key": "f-abcd-attention",
+   "source": "g-abcd",
+   "statement": "Google's ABCD guidance: hook attention immediately (e.g. start mid-action or with a close-up), using audio plus bright colour, contrast and bold imagery.",
+   "evidence_type": "expert_recommendation",
+   "confidence": "medium",
+   "topics": [
+    "hook",
+    "attention",
+    "opening"
+   ],
+   "limitations": "Platform guidance (2022), not vertical-specific."
+  },
+  {
+   "key": "f-abcd-brand",
+   "source": "g-abcd",
+   "statement": "Google's ABCD guidance: work the brand in early and often through product shots, in-scene branding, voice-over or musical cues.",
+   "evidence_type": "expert_recommendation",
+   "confidence": "medium",
+   "topics": [
+    "branding",
+    "product"
+   ],
+   "limitations": "Platform guidance."
+  },
+  {
+   "key": "f-abcd-connect",
+   "source": "g-abcd",
+   "statement": "Google's ABCD guidance: connect by humanising the story, using emotional levers such as humour or surprise, and keeping the message focused.",
+   "evidence_type": "expert_recommendation",
+   "confidence": "medium",
+   "topics": [
+    "emotion",
+    "story"
+   ],
+   "limitations": "Platform guidance."
+  },
+  {
+   "key": "f-abcd-direct",
+   "source": "g-abcd",
+   "statement": "Google's ABCD guidance: give a clear, simple next step through a written CTA, graphics, audio or a story scene.",
+   "evidence_type": "expert_recommendation",
+   "confidence": "medium",
+   "topics": [
+    "cta",
+    "ending"
+   ],
+   "limitations": "Platform guidance."
+  },
+  {
+   "key": "f-abcd-lift",
+   "source": "g-abcd",
+   "statement": "Google states ABCD-following ads deliver on average a 30% lift in short-term sales likelihood and 17% in long-term brand contribution (Google/Kantar 2021).",
+   "evidence_type": "platform_reported_performance",
+   "confidence": "low",
+   "topics": [
+    "evidence_quality"
+   ],
+   "limitations": "Model-predicted by Kantar Link AI, not measured sales; no methodology on page.",
+   "metric": {
+    "name": "short-term sales likelihood lift",
+    "value": 30,
+    "unit": "%",
+    "definition": "AI-predicted (Kantar Link AI), not measured in-market sales",
+    "reported_by": "Google/Kantar",
+    "period": "2021",
+    "platform": "YouTube",
+    "limitations": ""
+   }
+  },
+  {
+   "key": "f-kantar",
+   "source": "kantar-abcd",
+   "statement": "Kantar scored 11,000+ ads on 180 creative features with an AI model; ABCD adherence correlated with predicted short-term sales and long-term equity.",
+   "evidence_type": "industry_research",
+   "confidence": "low",
+   "topics": [
+    "evidence_quality"
+   ],
+   "limitations": "Predicted outcomes, correlational, vendor case study."
+  },
+  {
+   "key": "f-gplay",
+   "source": "g-playbook",
+   "statement": "Google's 2026 YouTube playbook advises hooking in the first 5 seconds, showing a human face early, and showing and saying the brand within the first 5 seconds.",
+   "evidence_type": "expert_recommendation",
+   "confidence": "medium",
+   "topics": [
+    "hook",
+    "branding",
+    "face",
+    "first_seconds"
+   ],
+   "limitations": "Platform guidance; brand-lift cases only.",
+   "excerpt": "Show a human face, say and show your brand in the first five seconds"
+  },
+  {
+   "key": "f-teix12-emotion",
+   "source": "teix12",
+   "statement": "In a controlled lab experiment, surprise concentrated attention and joy reduced zapping; for joy, the speed of change mattered most, and rising joy helped retention more than falling joy hurt it.",
+   "evidence_type": "academic_research",
+   "confidence": "medium",
+   "topics": [
+    "emotion",
+    "retention",
+    "surprise",
+    "joy"
+   ],
+   "limitations": "58 participants, 28 thirty-second ads, desktop internet video ~2010; abstract and press summary only."
+  },
+  {
+   "key": "f-teix12-advice",
+   "source": "teix12",
+   "statement": "The authors suggest opening with a brief surprise and then sustaining attention with several successive moments of joy rather than one long stretch.",
+   "evidence_type": "expert_recommendation",
+   "confidence": "medium",
+   "topics": [
+    "hook",
+    "emotion",
+    "pacing"
+   ],
+   "limitations": "Authors' interpretation, not a separately tested format."
+  },
+  {
+   "key": "f-teix10-dispersion",
+   "source": "teix10",
+   "statement": "Attention dispersion (scattered gaze) strongly predicted ad avoidance in TV commercials.",
+   "evidence_type": "academic_research",
+   "confidence": "medium",
+   "topics": [
+    "attention",
+    "staging",
+    "retention"
+   ],
+   "limitations": "TV, ~2008 eye-tracking panel; abstract only."
+  },
+  {
+   "key": "f-teix10-pulse",
+   "source": "teix10",
+   "statement": "Placing the brand centrally increased avoidance while brand size did not; short repeated brand 'pulses' at constant total exposure reduced avoidance.",
+   "evidence_type": "academic_research",
+   "confidence": "medium",
+   "topics": [
+    "branding",
+    "product",
+    "retention"
+   ],
+   "limitations": "TV context; effect size not in abstract."
+  },
+  {
+   "key": "f-ques14",
+   "source": "ques14",
+   "statement": "In 108 Super Bowl ads, those with a full five-act dramatic structure received significantly higher consumer poll ratings.",
+   "evidence_type": "academic_research",
+   "confidence": "medium",
+   "topics": [
+    "story",
+    "structure"
+   ],
+   "limitations": "Correlational; atypical high-budget sample; ratings not business effects; press release only."
+  },
+  {
+   "key": "f-ques19",
+   "source": "ques19",
+   "statement": "Across 155 viral ad videos, fuller story development was associated with more shares and views.",
+   "evidence_type": "academic_research",
+   "confidence": "medium",
+   "topics": [
+    "story",
+    "structure",
+    "engagement"
+   ],
+   "limitations": "Already-viral sample; correlational; shares/views are engagement proxies."
+  },
+  {
+   "key": "f-binet-emotion",
+   "source": "binet",
+   "statement": "IPA databank analysis reported emotional campaigns roughly twice as efficient as rational ones, with about twice the profit effect; short-term response metrics were a poor guide to long-term success.",
+   "evidence_type": "industry_research",
+   "confidence": "medium",
+   "topics": [
+    "emotion",
+    "strategy"
+   ],
+   "limitations": "Award-entry selection bias; mostly pre-social TV; summary pages only."
+  },
+  {
+   "key": "f-system1",
+   "source": "system1",
+   "statement": "System1 measures self-reported emotional response with a pictorial scale and claims stronger emotional response links to larger business effects.",
+   "evidence_type": "industry_research",
+   "confidence": "low",
+   "topics": [
+    "emotion"
+   ],
+   "limitations": "Vendor-reported, correlational, no sample sizes."
+  },
+  {
+   "key": "f-mdive",
+   "source": "mdive",
+   "statement": "Trade press reported Facebook research that 47% of a mobile video ad's value is delivered in the first 3 seconds and 74% in the first 10.",
+   "evidence_type": "platform_reported_performance",
+   "confidence": "low",
+   "topics": [
+    "first_seconds",
+    "attention"
+   ],
+   "limitations": "'Value' undefined; ~2017 feed video; second-hand.",
+   "metric": {
+    "name": "share of ad value in first 3 s",
+    "value": 47,
+    "unit": "%",
+    "definition": "undefined 'value' (as reported second-hand)",
+    "reported_by": "Facebook via Marketing Dive",
+    "period": "~2017",
+    "platform": "Facebook mobile feed",
+    "limitations": ""
+   }
+  },
+  {
+   "key": "f-180",
+   "source": "sb-180",
+   "statement": "Keep all camera setups on one side of the line between conversing characters so screen positions stay consistent; moving subjects keep screen direction across cuts; cross only deliberately or via a neutral shot.",
+   "evidence_type": "expert_recommendation",
+   "confidence": "medium",
+   "topics": [
+    "axis",
+    "screen_direction",
+    "conversation"
+   ],
+   "limitations": "Live-action craft convention."
+  },
+  {
+   "key": "f-murch",
+   "source": "sb-murch",
+   "statement": "Murch's rule of six ranks emotion first, then story, rhythm, eye trace, screen plane and 3D space; the page attributes over half of a cut's quality to emotion.",
+   "evidence_type": "expert_recommendation",
+   "confidence": "medium",
+   "topics": [
+    "editing",
+    "emotion",
+    "pacing",
+    "eye_trace"
+   ],
+   "limitations": "Secondary summary; the >50% figure is the page's own.",
+   "excerpt": "for over 50% of what makes a great cut"
+  },
+  {
+   "key": "f-eyetrace",
+   "source": "sb-murch",
+   "statement": "Predict where the viewer's eye is before a cut and place the next important element there; rhythm should suit the emotion.",
+   "evidence_type": "expert_recommendation",
+   "confidence": "medium",
+   "topics": [
+    "eye_trace",
+    "pacing",
+    "clarity"
+   ],
+   "limitations": "Craft guidance."
+  },
+  {
+   "key": "f-reaction",
+   "source": "sb-reaction",
+   "statement": "Reaction shots tell the audience how to feel about dialogue; use them when the listener's response matters more than the line.",
+   "evidence_type": "expert_recommendation",
+   "confidence": "medium",
+   "topics": [
+    "reaction",
+    "dialogue",
+    "emotion"
+   ],
+   "limitations": "No timing rules given."
+  },
+  {
+   "key": "f-srs",
+   "source": "sb-srs",
+   "statement": "Default dialogue coverage uses matching setups (same shot size, focal length, movement) on both speakers; deviations should carry meaning.",
+   "evidence_type": "expert_recommendation",
+   "confidence": "medium",
+   "topics": [
+    "conversation",
+    "camera"
+   ],
+   "limitations": "Craft convention."
+  },
+  {
+   "key": "f-jl",
+   "source": "pb-jl",
+   "statement": "J- and L-cuts let one character's audio overlap the cut to the other, avoiding jarring back-and-forth and carrying emotion over reactions.",
+   "evidence_type": "expert_recommendation",
+   "confidence": "medium",
+   "topics": [
+    "audio_transition",
+    "dialogue",
+    "transition"
+   ],
+   "limitations": "Craft convention."
+  },
+  {
+   "key": "f-roomtone",
+   "source": "sb-roomtone",
+   "statement": "Lay consistent room tone under dialogue across cuts; gaps of digital silence feel unnatural and distract.",
+   "evidence_type": "expert_recommendation",
+   "confidence": "medium",
+   "topics": [
+    "audio",
+    "ambience",
+    "continuity"
+   ],
+   "limitations": "Live-action practice; applying to generated audio is inference."
+  },
+  {
+   "key": "f-silence",
+   "source": "lafs-silence",
+   "statement": "Silence works as a designed choice when room tone remains; a line lands harder after a beat of quiet.",
+   "evidence_type": "expert_recommendation",
+   "confidence": "medium",
+   "topics": [
+    "silence",
+    "dialogue",
+    "tension"
+   ],
+   "limitations": "Feature-film examples."
+  },
+  {
+   "key": "f-staging",
+   "source": "bloop-12",
+   "statement": "Staging: each shot's purpose should be unmistakable, with poses readable even in silhouette; anticipation can be subtle, such as eyes shifting before the head turns.",
+   "evidence_type": "expert_recommendation",
+   "confidence": "medium",
+   "topics": [
+    "staging",
+    "anticipation",
+    "expression"
+   ],
+   "limitations": "Secondary summary of Thomas & Johnston."
+  },
+  {
+   "key": "f-appeal",
+   "source": "bloop-12",
+   "statement": "Appeal comes from varied simple shapes and recognizable silhouettes; secondary actions reveal attitude without stealing focus.",
+   "evidence_type": "expert_recommendation",
+   "confidence": "medium",
+   "topics": [
+    "character",
+    "appeal",
+    "secondary_action"
+   ],
+   "limitations": "Secondary summary."
+  },
+  {
+   "key": "f-blinks",
+   "source": "bloop-eyes",
+   "statement": "Blinks accompany thought changes and head turns; quick side-to-side eye darts read as engaged listening.",
+   "evidence_type": "expert_recommendation",
+   "confidence": "medium",
+   "topics": [
+    "expression",
+    "eyes",
+    "listening"
+   ],
+   "limitations": "Frame-level timing may not be controllable in AI generation."
+  },
+  {
+   "key": "f-spine",
+   "source": "pixar22",
+   "statement": "Emma Coats's story rules: a story spine (every day… one day… because of that… until finally), active characters with opinions, clear stakes, and no coincidences that rescue the hero.",
+   "evidence_type": "expert_recommendation",
+   "confidence": "medium",
+   "topics": [
+    "story",
+    "structure",
+    "stakes",
+    "character"
+   ],
+   "limitations": "Personal list, reposted."
+  },
+  {
+   "key": "f-vertical",
+   "source": "csu-vertical",
+   "statement": "In vertical video, fill the frame with the person and place the eyes near an upper rule-of-thirds point.",
+   "evidence_type": "expert_recommendation",
+   "confidence": "medium",
+   "topics": [
+    "vertical",
+    "composition",
+    "face"
+   ],
+   "limitations": "No safe-zone specifics.",
+   "excerpt": "Eyes grab attention; place them well."
+  },
+  {
+   "key": "f-ftc-net",
+   "source": "ftc-health",
+   "statement": "The FTC judges health claims by the net impression of the whole ad; advertisers are responsible for implied claims too.",
+   "evidence_type": "regulation_or_policy",
+   "confidence": "high",
+   "topics": [
+    "claims",
+    "compliance"
+   ],
+   "limitations": "Guidance, not statute."
+  },
+  {
+   "key": "f-ftc-visual",
+   "source": "ftc-health",
+   "statement": "FTC examples show visuals can convey health claims: lab coats implying clinical proof, before/after images, protective imagery and misleading graphs.",
+   "evidence_type": "regulation_or_policy",
+   "confidence": "high",
+   "topics": [
+    "claims",
+    "visual_metaphor",
+    "compliance"
+   ],
+   "limitations": "Black garlic not specifically addressed."
+  },
+  {
+   "key": "f-ftc-testimony",
+   "source": "ftc-health",
+   "statement": "The FTC states individual experiences are not a substitute for scientific substantiation of health effects.",
+   "evidence_type": "regulation_or_policy",
+   "confidence": "high",
+   "topics": [
+    "testimonials",
+    "compliance"
+   ],
+   "limitations": "Guidance.",
+   "excerpt": "Individual experiences aren't a substitute for scientific research."
+  },
+  {
+   "key": "f-ftc-endorse",
+   "source": "ftc-endorse",
+   "statement": "FTC Endorsement Guides: endorsers must reflect honest experience; exceptional results require disclosure of generally expected results; fake reviews and engagement are deceptive.",
+   "evidence_type": "regulation_or_policy",
+   "confidence": "high",
+   "topics": [
+    "testimonials",
+    "endorsement",
+    "compliance"
+   ],
+   "limitations": "Virtual/AI endorsers not addressed in the portion read."
+  },
+  {
+   "key": "f-meta-health",
+   "source": "meta-health",
+   "statement": "Meta requires supplement ads to target 18+, forbids negative self-perception tactics, cure claims for listed incurable conditions, and health clickbait such as guaranteed results within a set time.",
+   "evidence_type": "regulation_or_policy",
+   "confidence": "high",
+   "topics": [
+    "compliance",
+    "claims",
+    "platform_policy"
+   ],
+   "limitations": "Policy changes often.",
+   "excerpt": "must be targeted to people at least 18 years or older"
+  },
+  {
+   "key": "f-meta-attr",
+   "source": "meta-attr",
+   "statement": "Meta's personal-attributes policy (snippet) restricts ads asserting or implying the viewer has a health condition, e.g. 'you/your' attribute framing.",
+   "evidence_type": "regulation_or_policy",
+   "confidence": "low",
+   "topics": [
+    "compliance",
+    "copy"
+   ],
+   "limitations": "Search snippet only."
+  },
+  {
+   "key": "f-tt-weight",
+   "source": "tt-weight",
+   "statement": "TikTok forbids implying results are easy, guaranteed or achievable without diet and exercise, body shaming, and tying happiness to appearance change; weight claims need 18+ targeting.",
+   "evidence_type": "regulation_or_policy",
+   "confidence": "high",
+   "topics": [
+    "compliance",
+    "platform_policy"
+   ],
+   "limitations": "Truncated page."
+  },
+  {
+   "key": "f-tt-health",
+   "source": "tt-health",
+   "statement": "TikTok's healthcare policy restricts supplements by market (18+, local approval, disclosures) and some markets prohibit before/after comparisons for food supplements.",
+   "evidence_type": "regulation_or_policy",
+   "confidence": "medium",
+   "topics": [
+    "compliance",
+    "platform_policy"
+   ],
+   "limitations": "US section not reached."
+  },
+  {
+   "key": "f-dwtd-approach",
+   "source": "warc-dwtd-cannes",
+   "statement": "The Dumb Ways to Die entry describes an animated music video of cartoon characters dying in silly ways, with Metro branding revealed only at the end, aiming not to be dismissed as another 'don't' message.",
+   "evidence_type": "advertiser_reported_performance",
+   "confidence": "low",
+   "topics": [
+    "story",
+    "branding",
+    "humour"
+   ],
+   "limitations": "Entrant-reported description.",
+   "excerpt": "needed to avoid being ignored as another 'don't' for young people."
+  },
+  {
+   "key": "f-dwtd-views",
+   "source": "warc-dwtd-cannes",
+   "statement": "The entry claims over 44 million views in five months plus 200+ fan covers.",
+   "evidence_type": "engagement_proxy",
+   "confidence": "low",
+   "topics": [
+    "engagement",
+    "evidence_quality"
+   ],
+   "limitations": "Views measure reach, not behaviour change.",
+   "metric": {
+    "name": "video views",
+    "value": 44000000,
+    "unit": "views",
+    "definition": "video views (definition not given)",
+    "reported_by": "entrant via WARC",
+    "period": "five months",
+    "platform": "YouTube/social",
+    "limitations": ""
+   }
+  },
+  {
+   "key": "f-dwtd-media",
+   "source": "warc-dwtd-effie",
+   "statement": "The Effie summary claims about $19.2M in earned media value in four months.",
+   "evidence_type": "advertiser_reported_performance",
+   "confidence": "low",
+   "topics": [
+    "evidence_quality"
+   ],
+   "limitations": "Self-reported, undefined method; earned media is not behaviour change.",
+   "metric": {
+    "name": "earned media value",
+    "value": 19200000,
+    "unit": "USD",
+    "definition": "not defined in visible summary",
+    "reported_by": "entrant (Effie entry via WARC)",
+    "period": "four months",
+    "platform": "multi",
+    "limitations": ""
+   }
+  },
+  {
+   "key": "f-dwtd-doubt",
+   "source": "mumbrella-dwtd",
+   "statement": "Trade press noted that despite record creative awards and reach, it remained unclear whether the campaign made people safer around trains, and it won no Cannes Creative Effectiveness metal.",
+   "evidence_type": "expert_recommendation",
+   "confidence": "medium",
+   "topics": [
+    "evidence_quality"
+   ],
+   "limitations": "No independent outcome data presented."
+  },
+  {
+   "key": "f-scarecrow",
+   "source": "scarecrow",
+   "statement": "The agency claims 650M+ media impressions and 18M film views for Chipotle's animated 'The Scarecrow'; figures conflict with other award-entry numbers.",
+   "evidence_type": "advertiser_reported_performance",
+   "confidence": "low",
+   "topics": [
+    "evidence_quality",
+    "animated_story"
+   ],
+   "limitations": "Agency self-promotion; conflicting figures.",
+   "metric": {
+    "name": "media impressions",
+    "value": 650000000,
+    "unit": "impressions",
+    "definition": "not defined",
+    "reported_by": "Observatory (agency)",
+    "period": "unknown",
+    "platform": "multi",
+    "limitations": ""
+   }
+  },
+  {
+   "key": "f-olly",
+   "source": "olly",
+   "statement": "An agency-reported 14-day Meta split test found adding 10 new Reels-native assets to 11 existing ones gave +9.7% conversions and -8.3% cost per link click at 95% confidence.",
+   "evidence_type": "advertiser_reported_performance",
+   "confidence": "medium",
+   "topics": [
+    "testing",
+    "variety",
+    "vertical"
+   ],
+   "limitations": "Not a supplement, not animated, metrics undefined, agency-reported.",
+   "metric": {
+    "name": "conversions change, test vs control cell",
+    "value": 9.7,
+    "unit": "%",
+    "definition": "not defined beyond 'conversions'",
+    "reported_by": "Tinuiti (agency)",
+    "period": "2026-02-20 to 2026-03-05",
+    "platform": "Meta",
+    "limitations": ""
+   }
+  },
+  {
+   "key": "o-dwtd-silhouette",
+   "source": "yt-dwtd",
+   "statement": "Observed: each character is a simple shape with its own colour and silhouette, readable in group line-ups.",
+   "evidence_type": "observed_creative",
+   "confidence": "medium",
+   "topics": [
+    "character",
+    "appeal",
+    "silhouette"
+   ],
+   "limitations": "Sampled frames only.",
+   "ad": "ad-dwtd"
+  },
+  {
+   "key": "o-dwtd-bg",
+   "source": "yt-dwtd",
+   "statement": "Observed: background colour changes between vignettes, marking new beats without complex scenery.",
+   "evidence_type": "observed_creative",
+   "confidence": "medium",
+   "topics": [
+    "visual_variety",
+    "pacing"
+   ],
+   "limitations": "Sampled frames only.",
+   "ad": "ad-dwtd"
+  },
+  {
+   "key": "o-dwtd-staging",
+   "source": "yt-dwtd",
+   "statement": "Observed: frames show one focal character and action on flat, uncluttered backgrounds.",
+   "evidence_type": "observed_creative",
+   "confidence": "medium",
+   "topics": [
+    "staging",
+    "clarity"
+   ],
+   "limitations": "Sampled frames only.",
+   "ad": "ad-dwtd"
+  },
+  {
+   "key": "o-dwtd-late-brand",
+   "source": "yt-dwtd",
+   "statement": "Observed: the brand and the core message card appear only in the final seconds of a 182-second video.",
+   "evidence_type": "observed_creative",
+   "confidence": "medium",
+   "topics": [
+    "branding",
+    "ending",
+    "message_timing"
+   ],
+   "limitations": "Sampled frames; brand presence earlier cannot be excluded between samples.",
+   "ad": "ad-dwtd"
+  },
+  {
+   "key": "o-dwtd-ending",
+   "source": "yt-dwtd",
+   "statement": "Observed: the ending gathers the full ensemble before a simple title card with the message and logo.",
+   "evidence_type": "observed_creative",
+   "confidence": "medium",
+   "topics": [
+    "ending",
+    "resolution"
+   ],
+   "limitations": "Sampled frames only.",
+   "ad": "ad-dwtd"
+  },
+  {
+   "key": "h-ai-simple",
+   "source": "yt-dwtd",
+   "statement": "Hypothesis: flat, simple character designs and sparse sets are likely easier to keep consistent across AI generations than detailed designs.",
+   "evidence_type": "creative_hypothesis",
+   "confidence": "low",
+   "topics": [
+    "ai_feasibility",
+    "consistency"
+   ],
+   "limitations": "Untested in this studio."
+  }
+ ],
+ "contradictions": [
+  [
+   "f-abcd-brand",
+   "f-teix10-pulse",
+   "Early/central heavy branding (platform advice) vs. evidence that central brand placement raises avoidance; brief repeated pulses reconcile both."
+  ],
+  [
+   "f-gplay",
+   "o-dwtd-late-brand",
+   "Platform advice to brand in the first 5 s vs. a famous animated story that withholds the brand until the end (its sales effect unproven)."
+  ]
+ ],
+ "principles": [
+  {
+   "playbook_area": "opening_hook_design",
+   "title": "Open on the scripted premise, already in motion",
+   "technique": "In the first 1-3 seconds show the scripted situation through an expressive close-up or an action already under way, so the opening image itself communicates the premise.",
+   "why_it_may_work": "Platforms report that early seconds carry most recall/value, and a lab study found early surprise concentrates attention.",
+   "use_cases": "The locked script opens on a situation, problem or question that can be shown visually.",
+   "avoid_when": "The script deliberately opens calmly; an action-first image would contradict the scripted tone or misrepresent the product.",
+   "implementation_guidance": "Choose the first spoken line's emotional core; stage the protagonist mid-reaction or mid-action in a tight vertical close-up; no logo-only or empty establishing frame unless scripted.",
+   "mega_context_application": "Shot S01: specify facial expression, gaze, action already in progress, framing (eyes upper third) and the exact first frame state.",
+   "qc_application": "Does frame 1 (no sound) show who, where and the emotional premise? Is anything happening in the first second?",
+   "stages": [
+    "opening_hook_planning",
+    "shot_design",
+    "post_generation_qc"
+   ],
+   "tags": [
+    "hook",
+    "opening",
+    "first_seconds",
+    "attention"
+   ],
+   "emotional_effects": [
+    "surprise",
+    "curiosity"
+   ],
+   "scene_types": [
+    "opening"
+   ],
+   "formats": [
+    "vertical_9x16"
+   ],
+   "confidence": "high",
+   "everwell_applicability": "high",
+   "everwell_note": "Everwell audience, brand voice and approved product messaging are UNKNOWN; applies as a craft default, not a confirmed preference.",
+   "generation_limitations": "Generators may add an idle lead-in; specify the action start explicitly and check the first frames.",
+   "supporting": [
+    "f-tt-recall6s",
+    "f-abcd-attention",
+    "f-gplay",
+    "f-teix12-emotion",
+    "f-mdive"
+   ],
+   "contradicting": []
+  },
+  {
+   "playbook_area": "opening_hook_design",
+   "title": "Brief surprise first, then successive small lifts",
+   "technique": "Use a short surprising beat early, then keep attention with several small positive emotional lifts spaced through the ad rather than one long emotional stretch.",
+   "why_it_may_work": "In a lab study surprise concentrated attention and rising joy reduced zapping more than falling joy increased it.",
+   "use_cases": "Stories with a light or hopeful arc; scripts with natural comic or warm moments.",
+   "avoid_when": "Serious or sensitive topics where surprise would feel manipulative; never manufacture fake urgency.",
+   "implementation_guidance": "Map the script's emotional beats; place a visual surprise at the start and design 2-3 visible positive turns (smile, relief, warm reaction) aligned to scripted lines.",
+   "mega_context_application": "Emotional timeline: mark surprise beat and each joy lift with timecode and the scripted line it supports.",
+   "qc_application": "Are emotional changes visible on faces at the planned moments? Is there an early surprising image?",
+   "stages": [
+    "opening_hook_planning",
+    "emotional_progression",
+    "retention_planning"
+   ],
+   "tags": [
+    "hook",
+    "emotion",
+    "surprise",
+    "joy",
+    "retention"
+   ],
+   "emotional_effects": [
+    "surprise",
+    "joy"
+   ],
+   "scene_types": [
+    "opening"
+   ],
+   "formats": [
+    "vertical_9x16"
+   ],
+   "confidence": "medium",
+   "everwell_applicability": "medium",
+   "everwell_note": "Everwell audience, brand voice and approved product messaging are UNKNOWN; applies as a craft default, not a confirmed preference.",
+   "generation_limitations": "Expression intensity varies by model; verify that faces actually change.",
+   "supporting": [
+    "f-teix12-emotion",
+    "f-teix12-advice",
+    "f-abcd-connect"
+   ],
+   "contradicting": []
+  },
+  {
+   "playbook_area": "opening_hook_design",
+   "title": "Make the opening frame readable on a phone screen",
+   "technique": "Compose the opening for 9:16 with the subject large, eyes near the upper third and key elements inside the platform safe zone, while treating audio as primary.",
+   "why_it_may_work": "Platform guidance stresses vertical, safe-zone placement; Meta reports better cost per result for such video (self-reported).",
+   "use_cases": "All vertical social placements.",
+   "avoid_when": "Horizontal placements (re-compose rather than crop).",
+   "implementation_guidance": "Keep faces and the product away from top/bottom UI bands; avoid tiny subjects in wide shots for the opening.",
+   "mega_context_application": "S01 framing note: subject size, eye line position, safe-zone check.",
+   "qc_application": "Is the face/product clear and unobstructed at phone size?",
+   "stages": [
+    "opening_hook_planning",
+    "shot_design",
+    "camera_direction"
+   ],
+   "tags": [
+    "vertical",
+    "safe_zone",
+    "composition",
+    "face"
+   ],
+   "emotional_effects": [],
+   "scene_types": [
+    "opening"
+   ],
+   "formats": [
+    "vertical_9x16"
+   ],
+   "confidence": "medium",
+   "everwell_applicability": "high",
+   "everwell_note": "Owner decision OD-001 sets 9:16 by default.",
+   "generation_limitations": "Exact safe-zone margins are unverified; check against current platform tools.",
+   "supporting": [
+    "f-meta-reels-guide",
+    "f-tt-production",
+    "f-vertical",
+    "f-meta-reels-cpr"
+   ],
+   "contradicting": []
+  },
+  {
+   "playbook_area": "animated_storytelling",
+   "title": "Visualise the script's story spine",
+   "technique": "Stage the scripted material so viewers can follow routine, disruption, consequences and resolution, even in a short ad.",
+   "why_it_may_work": "Ads with fuller dramatic structure were associated with higher ratings and more shares (correlational); story craft and platform structure advice agree.",
+   "use_cases": "Scripts with a narrative arc, even a compressed one.",
+   "avoid_when": "Pure demonstration or list scripts; never add story beats that need new dialogue.",
+   "implementation_guidance": "Assign each scripted line to a story-spine beat; give each beat one clear visual change (place, expression, action).",
+   "mega_context_application": "Mega context §5 and §11: label each segment with its story-spine beat and the visual change that marks it.",
+   "qc_application": "Can a viewer name the problem and the resolution from the visuals alone?",
+   "stages": [
+    "narrative_planning",
+    "script_analysis",
+    "mega_context"
+   ],
+   "tags": [
+    "story",
+    "structure",
+    "narrative",
+    "conflict"
+   ],
+   "emotional_effects": [
+    "empathy"
+   ],
+   "scene_types": [],
+   "formats": [
+    "vertical_9x16"
+   ],
+   "confidence": "high",
+   "everwell_applicability": "high",
+   "everwell_note": "Everwell audience, brand voice and approved product messaging are UNKNOWN; applies as a craft default, not a confirmed preference.",
+   "generation_limitations": "Long arcs across segments risk continuity drift; record beats in the continuity plan.",
+   "supporting": [
+    "f-ques19",
+    "f-ques14",
+    "f-spine",
+    "f-tt-structure"
+   ],
+   "contradicting": []
+  },
+  {
+   "playbook_area": "animated_storytelling",
+   "title": "The product joins the story; it does not magically fix it",
+   "technique": "Let the product appear through a believable character action within the scripted story, and never depict instant or exaggerated outcomes.",
+   "why_it_may_work": "Story craft warns against coincidences that rescue characters; the FTC judges the net impression, including implied visual outcomes.",
+   "use_cases": "Any scripted product moment.",
+   "avoid_when": "Never stage a visual payoff that implies a health outcome unless substantiated and cleared.",
+   "implementation_guidance": "Show ordinary use (opening, holding, sharing) at the scripted moment; keep the emotional resolution about the story, not a bodily change.",
+   "mega_context_application": "Product moments: describe action, packaging asset, and what the visuals must NOT imply.",
+   "qc_application": "Does any frame imply a result the claims register does not support?",
+   "stages": [
+    "product_integration",
+    "narrative_planning",
+    "post_generation_qc"
+   ],
+   "tags": [
+    "product",
+    "story",
+    "compliance"
+   ],
+   "emotional_effects": [],
+   "scene_types": [
+    "product_reveal"
+   ],
+   "formats": [
+    "vertical_9x16"
+   ],
+   "confidence": "high",
+   "everwell_applicability": "high",
+   "everwell_note": "Default to no implied outcomes.",
+   "generation_limitations": "Models sometimes add glow or sparkle effects; check and repair them.",
+   "supporting": [
+    "f-spine",
+    "f-ftc-net",
+    "f-ftc-visual"
+   ],
+   "contradicting": []
+  },
+  {
+   "playbook_area": "animated_storytelling",
+   "title": "Lead with emotion, finish with a clear next step",
+   "technique": "Let emotional storytelling carry the ad while ensuring the scripted ending gives a clear, simple next step.",
+   "why_it_may_work": "Effectiveness databank analyses favour emotional campaigns over time, while direct response still needs explicit direction.",
+   "use_cases": "Direct-response ads with a narrative.",
+   "avoid_when": "Don't stretch emotion at the expense of clarity, and don't stretch the ending.",
+   "implementation_guidance": "Plan the emotional peak before the scripted CTA; keep the CTA visually simple and on screen long enough to read.",
+   "mega_context_application": "Mark the emotional peak and the CTA moment in the segment map.",
+   "qc_application": "Is there a clear emotional moment, and is the next step unmistakable?",
+   "stages": [
+    "creative_direction",
+    "final_scene_planning",
+    "narrative_planning"
+   ],
+   "tags": [
+    "emotion",
+    "strategy",
+    "cta"
+   ],
+   "emotional_effects": [
+    "empathy",
+    "joy"
+   ],
+   "scene_types": [
+    "ending"
+   ],
+   "formats": [
+    "vertical_9x16"
+   ],
+   "confidence": "medium",
+   "everwell_applicability": "medium",
+   "everwell_note": "Everwell audience, brand voice and approved product messaging are UNKNOWN; applies as a craft default, not a confirmed preference.",
+   "generation_limitations": "Emotional nuance may be lost in generation; verify expressions.",
+   "supporting": [
+    "f-binet-emotion",
+    "f-abcd-connect",
+    "f-abcd-direct",
+    "f-system1"
+   ],
+   "contradicting": []
+  },
+  {
+   "playbook_area": "character_development",
+   "title": "Distinct silhouettes and colours for every character",
+   "technique": "Design each character with a recognisable silhouette, a colour identity and simple shape language so they read instantly, even in groups.",
+   "why_it_may_work": "Animation principles tie appeal to simple, varied shapes, and a widely seen animated ad shows instantly readable characters.",
+   "use_cases": "Character sheets; ensemble scenes.",
+   "avoid_when": "Characters that must look realistic and similar by design (e.g. family resemblance), where distinction comes from wardrobe instead.",
+   "implementation_guidance": "Character sheet brief: silhouette test, unique colour per character, one signature feature each.",
+   "mega_context_application": "Character bible: silhouette description, colour, signature feature; reference IDs.",
+   "qc_application": "In a group frame, can each character be identified at thumbnail size?",
+   "stages": [
+    "character_development",
+    "creative_direction"
+   ],
+   "tags": [
+    "character",
+    "appeal",
+    "silhouette",
+    "identity"
+   ],
+   "emotional_effects": [],
+   "scene_types": [
+    "conversation"
+   ],
+   "formats": [
+    "vertical_9x16"
+   ],
+   "confidence": "medium",
+   "everwell_applicability": "high",
+   "everwell_note": "Everwell audience, brand voice and approved product messaging are UNKNOWN; applies as a craft default, not a confirmed preference.",
+   "generation_limitations": "Strong silhouettes may also help AI identity consistency (untested).",
+   "supporting": [
+    "f-appeal",
+    "o-dwtd-silhouette",
+    "f-staging"
+   ],
+   "contradicting": []
+  },
+  {
+   "playbook_area": "character_development",
+   "title": "An active character with a visible want and stakes",
+   "technique": "Establish early what the protagonist wants and what is at stake, through expression and action consistent with the script.",
+   "why_it_may_work": "Story craft holds that passive characters lose audiences and that stakes make viewers root for someone.",
+   "use_cases": "Character-driven scripts.",
+   "avoid_when": "Scripts without a protagonist; never invent backstory that requires new lines.",
+   "implementation_guidance": "Give the protagonist a purposeful action in their first shot; reflect stakes in expression and environment details.",
+   "mega_context_application": "Character bible: want, stakes, first purposeful action (per script).",
+   "qc_application": "Is the protagonist doing something purposeful rather than idling?",
+   "stages": [
+    "character_development",
+    "narrative_planning",
+    "shot_design"
+   ],
+   "tags": [
+    "character",
+    "stakes",
+    "story"
+   ],
+   "emotional_effects": [
+    "empathy"
+   ],
+   "scene_types": [],
+   "formats": [
+    "vertical_9x16"
+   ],
+   "confidence": "medium",
+   "everwell_applicability": "medium",
+   "everwell_note": "Everwell audience, brand voice and approved product messaging are UNKNOWN; applies as a craft default, not a confirmed preference.",
+   "generation_limitations": "Purposeful micro-actions need explicit description in prompts.",
+   "supporting": [
+    "f-spine",
+    "f-ques19"
+   ],
+   "contradicting": []
+  },
+  {
+   "playbook_area": "natural_emotional_expression",
+   "title": "Eyes lead, the body follows",
+   "technique": "Show intent through anticipation: eyes shift before the head turns, blinks mark thought changes, and expressions change at motivated moments.",
+   "why_it_may_work": "Animation craft identifies subtle anticipation and blinks as cues that make characters feel alive and thinking.",
+   "use_cases": "Dialogue, reactions, realisations.",
+   "avoid_when": "Fast action where micro-detail is invisible; don't over-animate calm scenes.",
+   "implementation_guidance": "In shot descriptions, state gaze targets and when they change, and where a blink or realisation occurs relative to the line.",
+   "mega_context_application": "Per shot: gaze sequence and expression shift linked to each line ID.",
+   "qc_application": "Do eyes move purposefully? Any dead stare or random eye movement?",
+   "stages": [
+    "character_development",
+    "shot_design",
+    "emotional_progression"
+   ],
+   "tags": [
+    "expression",
+    "eyes",
+    "anticipation",
+    "performance"
+   ],
+   "emotional_effects": [
+    "empathy"
+   ],
+   "scene_types": [
+    "emotional_conversation",
+    "conversation"
+   ],
+   "formats": [
+    "vertical_9x16"
+   ],
+   "confidence": "medium",
+   "everwell_applicability": "high",
+   "everwell_note": "Everwell audience, brand voice and approved product messaging are UNKNOWN; applies as a craft default, not a confirmed preference.",
+   "generation_limitations": "Frame-level timing is unlikely to be controllable; describe in words and verify.",
+   "supporting": [
+    "f-staging",
+    "f-blinks"
+   ],
+   "contradicting": []
+  },
+  {
+   "playbook_area": "natural_emotional_expression",
+   "title": "Listeners are alive, not frozen",
+   "technique": "Give non-speaking characters engaged listening behaviour (small eye darts, nods, breath, reactions) instead of blank stares.",
+   "why_it_may_work": "Craft sources say listener reactions tell the audience how to feel and that eye darts read as engaged listening.",
+   "use_cases": "Two-character dialogue.",
+   "avoid_when": "When the listener must stay still for story reasons (shock, concealment), state that.",
+   "implementation_guidance": "Describe the listener's micro-behaviour for each line; avoid long static holds without a purpose.",
+   "mega_context_application": "Per shot: supporting-character behaviour for each line.",
+   "qc_application": "Does the listener react appropriately to what was just said?",
+   "stages": [
+    "shot_design",
+    "emotional_progression",
+    "post_generation_qc"
+   ],
+   "tags": [
+    "listening",
+    "reaction",
+    "expression",
+    "dialogue"
+   ],
+   "emotional_effects": [
+    "empathy"
+   ],
+   "scene_types": [
+    "emotional_conversation",
+    "conversation"
+   ],
+   "formats": [
+    "vertical_9x16"
+   ],
+   "confidence": "medium",
+   "everwell_applicability": "high",
+   "everwell_note": "Everwell audience, brand voice and approved product messaging are UNKNOWN; applies as a craft default, not a confirmed preference.",
+   "generation_limitations": "Models may freeze background characters; check every listener.",
+   "supporting": [
+    "f-blinks",
+    "f-reaction"
+   ],
+   "contradicting": []
+  },
+  {
+   "playbook_area": "natural_emotional_expression",
+   "title": "Secondary action shows attitude without stealing focus",
+   "technique": "Add small supporting gestures (adjusting glasses, fidgeting, a sigh) that reveal attitude while the main action stays clear.",
+   "why_it_may_work": "Animation principles use secondary action to enrich personality without distraction.",
+   "use_cases": "Character moments with time to breathe.",
+   "avoid_when": "Busy frames or product close-ups where focus must stay on the pack.",
+   "implementation_guidance": "Specify at most one secondary action per shot, linked to the character's emotional state.",
+   "mega_context_application": "Per shot: optional secondary action and its emotional reason.",
+   "qc_application": "Does the gesture support the emotion without pulling focus?",
+   "stages": [
+    "character_development",
+    "shot_design"
+   ],
+   "tags": [
+    "secondary_action",
+    "performance",
+    "appeal"
+   ],
+   "emotional_effects": [
+    "empathy"
+   ],
+   "scene_types": [],
+   "formats": [
+    "vertical_9x16"
+   ],
+   "confidence": "medium",
+   "everwell_applicability": "medium",
+   "everwell_note": "Everwell audience, brand voice and approved product messaging are UNKNOWN; applies as a craft default, not a confirmed preference.",
+   "generation_limitations": "Extra gestures add hand/prop error risk; keep them simple.",
+   "supporting": [
+    "f-appeal"
+   ],
+   "contradicting": []
+  },
+  {
+   "playbook_area": "cinematography",
+   "title": "Respect the 180-degree line in conversations",
+   "technique": "Keep camera setups on one side of the line between conversing characters and keep screen direction consistent across shots and segments.",
+   "why_it_may_work": "Consistent screen positions keep viewers oriented; crossing the line without motivation confuses.",
+   "use_cases": "Any dialogue or two-character scene, including across generated segment boundaries.",
+   "avoid_when": "A deliberate disorientation beat (rare in ads).",
+   "implementation_guidance": "Record each character's screen side per scene and keep it; if crossing, use a neutral shot or visible camera move.",
+   "mega_context_application": "Environment bible + per-shot screen direction; continuity carry-forward of screen sides.",
+   "qc_application": "Do characters keep their screen sides across cuts and segments?",
+   "stages": [
+    "camera_direction",
+    "shot_design",
+    "continuity_analysis",
+    "scene_transitions"
+   ],
+   "tags": [
+    "axis",
+    "screen_direction",
+    "conversation",
+    "continuity"
+   ],
+   "emotional_effects": [],
+   "scene_types": [
+    "conversation",
+    "emotional_conversation"
+   ],
+   "formats": [
+    "vertical_9x16"
+   ],
+   "confidence": "medium",
+   "everwell_applicability": "high",
+   "everwell_note": "Everwell audience, brand voice and approved product messaging are UNKNOWN; applies as a craft default, not a confirmed preference.",
+   "generation_limitations": "Generators may mirror shots; check every boundary.",
+   "supporting": [
+    "f-180",
+    "f-srs"
+   ],
+   "contradicting": []
+  },
+  {
+   "playbook_area": "cinematography",
+   "title": "Matching coverage unless a change means something",
+   "technique": "Cover both speakers with matching shot size, height and movement; change the pattern only to signal a shift (closer when tension rises).",
+   "why_it_may_work": "Matching setups feel neutral and balanced; deliberate changes carry meaning.",
+   "use_cases": "Dialogue scenes.",
+   "avoid_when": "Single-character monologues.",
+   "implementation_guidance": "Define a coverage pattern per conversation and the scripted moment where it intentionally tightens.",
+   "mega_context_application": "Camera plan: coverage pattern and intentional changes with reasons.",
+   "qc_application": "Are shot sizes consistent between speakers except at planned moments?",
+   "stages": [
+    "camera_direction",
+    "shot_design"
+   ],
+   "tags": [
+    "camera",
+    "conversation",
+    "coverage"
+   ],
+   "emotional_effects": [],
+   "scene_types": [
+    "conversation"
+   ],
+   "formats": [
+    "vertical_9x16"
+   ],
+   "confidence": "medium",
+   "everwell_applicability": "medium",
+   "everwell_note": "Everwell audience, brand voice and approved product messaging are UNKNOWN; applies as a craft default, not a confirmed preference.",
+   "generation_limitations": "Single-generation segments may not allow precise coverage control; describe the cut pattern explicitly.",
+   "supporting": [
+    "f-srs"
+   ],
+   "contradicting": []
+  },
+  {
+   "playbook_area": "scene_composition",
+   "title": "One clear idea per frame",
+   "technique": "Stage each shot so its purpose is unmistakable: one focal subject and action, uncluttered background, and poses readable in silhouette.",
+   "why_it_may_work": "Clear staging is a core animation principle; scattered attention predicted ad avoidance in eye-tracking research.",
+   "use_cases": "All shots, especially openings and product moments.",
+   "avoid_when": "Deliberately busy environments that the script requires.",
+   "implementation_guidance": "Limit background props to those that matter; place the focal action where the eye already is.",
+   "mega_context_application": "Per shot: focal subject, what is intentionally excluded, background simplicity.",
+   "qc_application": "Is it obvious where to look within half a second?",
+   "stages": [
+    "shot_design",
+    "creative_direction",
+    "camera_direction"
+   ],
+   "tags": [
+    "staging",
+    "clarity",
+    "composition",
+    "attention"
+   ],
+   "emotional_effects": [],
+   "scene_types": [
+    "confusing"
+   ],
+   "formats": [
+    "vertical_9x16"
+   ],
+   "confidence": "high",
+   "everwell_applicability": "high",
+   "everwell_note": "Everwell audience, brand voice and approved product messaging are UNKNOWN; applies as a craft default, not a confirmed preference.",
+   "generation_limitations": "Generators tend to add clutter; state exclusions.",
+   "supporting": [
+    "f-staging",
+    "f-teix10-dispersion",
+    "o-dwtd-staging"
+   ],
+   "contradicting": []
+  },
+  {
+   "playbook_area": "visual_pacing",
+   "title": "Every cut adds information or emotion; rhythm follows feeling",
+   "technique": "Cut when the new shot adds information, perspective, action or emotion; let rhythm follow the emotional need instead of a fixed interval.",
+   "why_it_may_work": "Editing priority puts emotion and story first; platforms report denser scene changes draw early attention, but no source supports a universal cut rate.",
+   "use_cases": "All segments; especially repairs of boring footage.",
+   "avoid_when": "Never impose a cut every N seconds; extended shots are right for emotional beats.",
+   "implementation_guidance": "For each shot write what new information it adds; merge or drop shots that add nothing; hold shots that carry emotion.",
+   "mega_context_application": "Retention section: per-shot 'new information' and intended rhythm.",
+   "qc_application": "Is there any shot that adds nothing new? Is any important beat rushed?",
+   "stages": [
+    "retention_planning",
+    "shot_design",
+    "selective_repair"
+   ],
+   "tags": [
+    "pacing",
+    "visual_variety",
+    "retention",
+    "editing"
+   ],
+   "emotional_effects": [],
+   "scene_types": [
+    "boring",
+    "too_long"
+   ],
+   "formats": [
+    "vertical_9x16"
+   ],
+   "confidence": "medium",
+   "everwell_applicability": "high",
+   "everwell_note": "Everwell audience, brand voice and approved product messaging are UNKNOWN; applies as a craft default, not a confirmed preference.",
+   "generation_limitations": "Single long generations may drift into idle motion; describe each beat's change.",
+   "supporting": [
+    "f-murch",
+    "f-tt-density"
+   ],
+   "contradicting": []
+  },
+  {
+   "playbook_area": "visual_pacing",
+   "title": "Signal new beats with cheap visual changes",
+   "technique": "Mark each new vignette or beat with a clear but simple visual change (background colour, location, framing) rather than complex new scenery.",
+   "why_it_may_work": "An observed animated ad changes background colour per vignette, keeping variety high and complexity low.",
+   "use_cases": "Multi-beat stories; montage-like sections.",
+   "avoid_when": "Continuous scenes where the environment must stay constant for continuity.",
+   "implementation_guidance": "Plan a beat-change device per beat that stays within the style bible.",
+   "mega_context_application": "Segment map: beat-change device per beat.",
+   "qc_application": "Does each new beat look new at a glance while keeping the style consistent?",
+   "stages": [
+    "retention_planning",
+    "creative_direction",
+    "scene_transitions"
+   ],
+   "tags": [
+    "visual_variety",
+    "pacing"
+   ],
+   "emotional_effects": [],
+   "scene_types": [
+    "boring"
+   ],
+   "formats": [
+    "vertical_9x16"
+   ],
+   "confidence": "low",
+   "everwell_applicability": "medium",
+   "everwell_note": "Everwell audience, brand voice and approved product messaging are UNKNOWN; applies as a craft default, not a confirmed preference.",
+   "generation_limitations": "Colour changes must not break continuity within a scene.",
+   "supporting": [
+    "o-dwtd-bg"
+   ],
+   "contradicting": []
+  },
+  {
+   "playbook_area": "audience_retention",
+   "title": "Guide the eye across cuts",
+   "technique": "Place the next shot's key element where the viewer is already looking at the end of the previous shot.",
+   "why_it_may_work": "Eye-trace is a ranked editing criterion, and concentrated attention was linked to lower avoidance.",
+   "use_cases": "Fast sequences, product reveals, cuts between speakers.",
+   "avoid_when": "Intentional jolts (rare).",
+   "implementation_guidance": "In boundary contracts, record the gaze/focal position at the last frame and the first frame of the next shot.",
+   "mega_context_application": "Boundary contract: last-frame focal position and next first-frame focal position.",
+   "qc_application": "At each cut, does the eye land on the new subject immediately?",
+   "stages": [
+    "scene_transitions",
+    "shot_design",
+    "retention_planning"
+   ],
+   "tags": [
+    "eye_trace",
+    "attention",
+    "clarity",
+    "transition"
+   ],
+   "emotional_effects": [],
+   "scene_types": [
+    "confusing"
+   ],
+   "formats": [
+    "vertical_9x16"
+   ],
+   "confidence": "high",
+   "everwell_applicability": "high",
+   "everwell_note": "Everwell audience, brand voice and approved product messaging are UNKNOWN; applies as a craft default, not a confirmed preference.",
+   "generation_limitations": "Hard to control exactly in generation; check boundary previews.",
+   "supporting": [
+    "f-eyetrace",
+    "f-teix10-dispersion"
+   ],
+   "contradicting": []
+  },
+  {
+   "playbook_area": "audience_retention",
+   "title": "Hold the payoff, not the clarity",
+   "technique": "Keep the story question open until the scripted resolution while making every moment clear; curiosity should come from 'what happens next', not confusion.",
+   "why_it_may_work": "Observed animated storytelling withholds its core message to the end; dramatic structure correlates with engagement.",
+   "use_cases": "Narrative scripts with a resolution.",
+   "avoid_when": "Do not withhold the product beyond what the script specifies or obscure required brand information.",
+   "implementation_guidance": "Identify the scripted question and its answer; plan visual hints that pose the question without answering it early.",
+   "mega_context_application": "Narrative plan: open question, where it is answered.",
+   "qc_application": "Is the story easy to follow while the outcome remains open?",
+   "stages": [
+    "narrative_planning",
+    "retention_planning"
+   ],
+   "tags": [
+    "story",
+    "curiosity",
+    "retention"
+   ],
+   "emotional_effects": [
+    "curiosity"
+   ],
+   "scene_types": [],
+   "formats": [
+    "vertical_9x16"
+   ],
+   "confidence": "medium",
+   "everwell_applicability": "medium",
+   "everwell_note": "Everwell audience, brand voice and approved product messaging are UNKNOWN; applies as a craft default, not a confirmed preference.",
+   "generation_limitations": "None specific.",
+   "supporting": [
+    "o-dwtd-late-brand",
+    "f-ques19"
+   ],
+   "contradicting": []
+  },
+  {
+   "playbook_area": "audience_retention",
+   "title": "Plan creative variety for testing",
+   "technique": "When budget allows, plan several distinct executions (different hooks or openings within the same locked script) for owner-approved testing rather than relying on one version.",
+   "why_it_may_work": "Platforms warn of creative fatigue and an agency split test found added native variants improved results (agency-reported).",
+   "use_cases": "Campaign planning after the first approved ad.",
+   "avoid_when": "Before a single ad has been approved; each variant costs generation credits within budget limits.",
+   "implementation_guidance": "Variants differ visually (opening image, framing, pacing) while dialogue stays identical to the locked script.",
+   "mega_context_application": "Creative strategy: variant list and what differs visually.",
+   "qc_application": "Do variants keep the exact same script?",
+   "stages": [
+    "advertising_research",
+    "creative_direction",
+    "final_review"
+   ],
+   "tags": [
+    "testing",
+    "variety",
+    "fatigue"
+   ],
+   "emotional_effects": [],
+   "scene_types": [],
+   "formats": [
+    "vertical_9x16",
+    "short_form"
+   ],
+   "confidence": "medium",
+   "everwell_applicability": "medium",
+   "everwell_note": "Everwell campaign data is UNKNOWN; tests need owner-authorized analytics.",
+   "generation_limitations": "Each variant multiplies generation cost.",
+   "supporting": [
+    "f-olly",
+    "f-tt-production"
+   ],
+   "contradicting": []
+  },
+  {
+   "playbook_area": "product_integration",
+   "title": "Show the product clearly, in short repeated moments",
+   "technique": "Give the approved packaging clear, legible on-screen moments; prefer several brief, natural appearances to one long, centred logo hold.",
+   "why_it_may_work": "Platforms report affinity and recall gains with product on screen; eye-tracking research found central brand placement raised avoidance while short pulses reduced it.",
+   "use_cases": "Any ad featuring the product.",
+   "avoid_when": "Do not invent label details; never use a distorted pack; respect the script's product mentions.",
+   "implementation_guidance": "Plan 2-3 product moments at scripted mentions; keep the label facing camera and legible; avoid long static centred packshots.",
+   "mega_context_application": "Product appearance moments: timecode, framing, asset ID, legibility requirement.",
+   "qc_application": "Is the pack accurate and readable each time it appears?",
+   "stages": [
+    "product_integration",
+    "shot_design",
+    "post_generation_qc"
+   ],
+   "tags": [
+    "product",
+    "branding",
+    "packaging",
+    "product_appearance"
+   ],
+   "emotional_effects": [],
+   "scene_types": [
+    "product_reveal"
+   ],
+   "formats": [
+    "vertical_9x16"
+   ],
+   "confidence": "high",
+   "everwell_applicability": "high",
+   "everwell_note": "Approved Everwell packaging assets are not yet supplied.",
+   "generation_limitations": "Labels are often distorted by generators; use approved references and inspect close-ups.",
+   "supporting": [
+    "f-tt-product",
+    "f-abcd-brand",
+    "f-teix10-pulse"
+   ],
+   "contradicting": [
+    "o-dwtd-late-brand"
+   ]
+  },
+  {
+   "playbook_area": "product_integration",
+   "title": "In-scene branding over hard packshot cuts",
+   "technique": "Integrate the product into the scene through a character's natural action rather than cutting away to an isolated packshot, unless the script calls for one.",
+   "why_it_may_work": "Platform guidance lists in-scene branding among effective branding methods; story craft favours organic integration.",
+   "use_cases": "Story-driven ads.",
+   "avoid_when": "Scripts that end on a scripted packshot or CTA card.",
+   "implementation_guidance": "Describe how the character handles the product at the scripted moment, with packaging orientation.",
+   "mega_context_application": "Per product shot: action, hands, orientation, lighting match.",
+   "qc_application": "Does the product moment feel like part of the story?",
+   "stages": [
+    "product_integration",
+    "shot_design"
+   ],
+   "tags": [
+    "product",
+    "branding",
+    "story"
+   ],
+   "emotional_effects": [],
+   "scene_types": [
+    "product_reveal"
+   ],
+   "formats": [
+    "vertical_9x16"
+   ],
+   "confidence": "medium",
+   "everwell_applicability": "high",
+   "everwell_note": "Everwell audience, brand voice and approved product messaging are UNKNOWN; applies as a craft default, not a confirmed preference.",
+   "generation_limitations": "Hand-product interactions are error-prone; keep them simple.",
+   "supporting": [
+    "f-abcd-brand",
+    "f-spine"
+   ],
+   "contradicting": []
+  },
+  {
+   "playbook_area": "dialogue_delivery",
+   "title": "Reaction shots carry the emotion of a line",
+   "technique": "When the listener's response matters more than the words, show the listener while the speaker's line continues (an L-cut).",
+   "why_it_may_work": "Craft guidance says reactions tell viewers how to feel; overlapping audio smooths dialogue cutting.",
+   "use_cases": "Emotional conversations, reveals.",
+   "avoid_when": "Lines whose lip-sync must be visible for clarity.",
+   "implementation_guidance": "In the shot plan, mark which lines play over a reaction and whose face the viewer sees.",
+   "mega_context_application": "Per line: on-screen face (speaker or listener) and audio overlap.",
+   "qc_application": "Does the reaction match the line it responds to, in timing and emotion?",
+   "stages": [
+    "shot_design",
+    "emotional_progression",
+    "scene_transitions"
+   ],
+   "tags": [
+    "reaction",
+    "dialogue",
+    "emotion",
+    "audio_transition"
+   ],
+   "emotional_effects": [
+    "empathy"
+   ],
+   "scene_types": [
+    "emotional_conversation"
+   ],
+   "formats": [
+    "vertical_9x16"
+   ],
+   "confidence": "high",
+   "everwell_applicability": "high",
+   "everwell_note": "Everwell audience, brand voice and approved product messaging are UNKNOWN; applies as a craft default, not a confirmed preference.",
+   "generation_limitations": "Single-generation segments may limit precise overlap; may need editing in assembly.",
+   "supporting": [
+    "f-reaction",
+    "f-jl"
+   ],
+   "contradicting": []
+  },
+  {
+   "playbook_area": "dialogue_delivery",
+   "title": "A beat of quiet before the key line",
+   "technique": "Before a scripted key line, allow a short purposeful pause (with ambience continuing) so the line lands.",
+   "why_it_may_work": "Craft sources describe lines landing harder after quiet when room tone keeps the moment natural.",
+   "use_cases": "Turning points, realisations.",
+   "avoid_when": "Fast comedic exchanges; never insert long silence or filler.",
+   "implementation_guidance": "Mark the key line and allow a natural pause in timing estimates; describe the character's expression during the pause.",
+   "mega_context_application": "Timing: pause before key line ID, expression during pause.",
+   "qc_application": "Does the pause feel intentional (not a gap or error)?",
+   "stages": [
+    "emotional_progression",
+    "shot_design"
+   ],
+   "tags": [
+    "silence",
+    "dialogue",
+    "tension",
+    "pacing"
+   ],
+   "emotional_effects": [
+    "tension"
+   ],
+   "scene_types": [
+    "emotional_conversation"
+   ],
+   "formats": [
+    "vertical_9x16"
+   ],
+   "confidence": "medium",
+   "everwell_applicability": "medium",
+   "everwell_note": "Everwell audience, brand voice and approved product messaging are UNKNOWN; applies as a craft default, not a confirmed preference.",
+   "generation_limitations": "Generators may cut pauses or add dead air; verify timing.",
+   "supporting": [
+    "f-silence",
+    "f-roomtone"
+   ],
+   "contradicting": []
+  },
+  {
+   "playbook_area": "audio_design",
+   "title": "One continuous ambience bed per scene",
+   "technique": "Keep a consistent room tone or ambience under each scene across cuts and generated-segment joins; never drop into digital silence.",
+   "why_it_may_work": "Room tone keeps cuts invisible; dead silence reads as a technical fault.",
+   "use_cases": "Every scene, especially at segment boundaries.",
+   "avoid_when": "Rare intentional silence for effect (still keep a subtle bed).",
+   "implementation_guidance": "Define ambience per location in the audio direction; check boundary previews for ambience jumps; plan a unifying bed in assembly.",
+   "mega_context_application": "Audio direction: ambience per location and its continuity across segments.",
+   "qc_application": "Any ambience jump or dead silence at cuts or joins?",
+   "stages": [
+    "scene_transitions",
+    "post_generation_qc",
+    "final_review"
+   ],
+   "tags": [
+    "audio",
+    "ambience",
+    "continuity",
+    "transition"
+   ],
+   "emotional_effects": [],
+   "scene_types": [
+    "conversation"
+   ],
+   "formats": [
+    "vertical_9x16"
+   ],
+   "confidence": "high",
+   "everwell_applicability": "high",
+   "everwell_note": "Everwell audience, brand voice and approved product messaging are UNKNOWN; applies as a craft default, not a confirmed preference.",
+   "generation_limitations": "Each generated clip may carry different background audio; may require post-production audio work.",
+   "supporting": [
+    "f-roomtone",
+    "f-silence"
+   ],
+   "contradicting": []
+  },
+  {
+   "playbook_area": "audio_design",
+   "title": "Design for sound-on, with visuals reinforcing speech",
+   "technique": "Treat voice, music and effects as primary channels on social platforms, and make visuals reinforce what is being said.",
+   "why_it_may_work": "Platforms describe their feeds as largely sound-on and report better results for audio-forward video (self-reported).",
+   "use_cases": "Social placements.",
+   "avoid_when": "Placements known to autoplay muted (verify per platform).",
+   "implementation_guidance": "Ensure each spoken line has a supporting visual; plan music/SFX only if approved.",
+   "mega_context_application": "Audio direction + per-line visual support.",
+   "qc_application": "Does each line have a visual that supports it? Is audio clear?",
+   "stages": [
+    "creative_direction",
+    "shot_design",
+    "post_generation_qc"
+   ],
+   "tags": [
+    "audio",
+    "sound_on",
+    "dialogue"
+   ],
+   "emotional_effects": [],
+   "scene_types": [],
+   "formats": [
+    "vertical_9x16"
+   ],
+   "confidence": "high",
+   "everwell_applicability": "high",
+   "everwell_note": "Everwell audience, brand voice and approved product messaging are UNKNOWN; applies as a craft default, not a confirmed preference.",
+   "generation_limitations": "Voice consistency across generations is a known risk.",
+   "supporting": [
+    "f-tt-sound",
+    "f-meta-reels-guide",
+    "f-abcd-attention"
+   ],
+   "contradicting": []
+  },
+  {
+   "playbook_area": "transition_design",
+   "title": "Motivate cuts with sound or gaze",
+   "technique": "Transition on a motivation: a look, a sound, or a spoken moment that leads into the next shot; use audio overlap to smooth transitions.",
+   "why_it_may_work": "Craft sources describe off-screen sound motivating a look and a cut, and overlapping audio hiding transitions.",
+   "use_cases": "Dialogue and scene changes.",
+   "avoid_when": "Hard cuts intended to shock.",
+   "implementation_guidance": "In boundary contracts, name the motivation for each transition (gaze, sound, line).",
+   "mega_context_application": "Boundary contract: transition motivation.",
+   "qc_application": "Does each transition have a visible or audible reason?",
+   "stages": [
+    "scene_transitions",
+    "shot_design"
+   ],
+   "tags": [
+    "transition",
+    "audio_transition",
+    "eye_trace"
+   ],
+   "emotional_effects": [],
+   "scene_types": [],
+   "formats": [
+    "vertical_9x16"
+   ],
+   "confidence": "medium",
+   "everwell_applicability": "medium",
+   "everwell_note": "Everwell audience, brand voice and approved product messaging are UNKNOWN; applies as a craft default, not a confirmed preference.",
+   "generation_limitations": "Motivations across generated-segment joins require planning both ends.",
+   "supporting": [
+    "f-jl",
+    "f-eyetrace"
+   ],
+   "contradicting": []
+  },
+  {
+   "playbook_area": "transition_design",
+   "title": "Generated-segment joins follow the same continuity rules as cuts",
+   "technique": "Treat each boundary between generated segments as a cut: keep screen direction, gaze, ambience and emotional state continuous unless a change is planned.",
+   "why_it_may_work": "Continuity conventions (axis, room tone) apply to any cut; AI segments are separate generations prone to drift.",
+   "use_cases": "Every segment boundary.",
+   "avoid_when": "Planned scene or day changes (use an establishing cue instead).",
+   "implementation_guidance": "Use the accepted observed ending to plan the next opening; check screen sides and ambience.",
+   "mega_context_application": "Segment map boundary contracts; continuity records.",
+   "qc_application": "Review the combined boundary preview for jumps.",
+   "stages": [
+    "scene_transitions",
+    "continuity_analysis"
+   ],
+   "tags": [
+    "transition",
+    "continuity",
+    "axis",
+    "ambience"
+   ],
+   "emotional_effects": [],
+   "scene_types": [
+    "conversation"
+   ],
+   "formats": [
+    "vertical_9x16"
+   ],
+   "confidence": "medium",
+   "everwell_applicability": "high",
+   "everwell_note": "Directly addresses owner-reported Cowork problem P-02 (segments not sequencing).",
+   "generation_limitations": "Requires the Phase 9 boundary preview tool.",
+   "supporting": [
+    "f-180",
+    "f-roomtone"
+   ],
+   "contradicting": []
+  },
+  {
+   "playbook_area": "advertisement_endings",
+   "title": "End on one clear, readable next step",
+   "technique": "Finish with the scripted call to action presented simply and legibly, supported visually, and held just long enough to read.",
+   "why_it_may_work": "Platforms recommend a clear close/CTA and report recall gains for CTA cards (self-reported).",
+   "use_cases": "Direct-response endings.",
+   "avoid_when": "Do not repeat the CTA, add lines, or stretch the final segment (OD-009).",
+   "implementation_guidance": "Pair the scripted CTA line with one simple supporting visual; keep the final segment as short as its content allows.",
+   "mega_context_application": "Final segment plan: CTA line, supporting visual, end state.",
+   "qc_application": "Is the next step unmistakable? Is the ending free of padding?",
+   "stages": [
+    "final_scene_planning",
+    "shot_design"
+   ],
+   "tags": [
+    "cta",
+    "ending",
+    "direction"
+   ],
+   "emotional_effects": [],
+   "scene_types": [
+    "ending"
+   ],
+   "formats": [
+    "vertical_9x16"
+   ],
+   "confidence": "high",
+   "everwell_applicability": "high",
+   "everwell_note": "The Everwell CTA is UNKNOWN until supplied.",
+   "generation_limitations": "Avoid generated on-screen text; any text must be added deliberately and approved.",
+   "supporting": [
+    "f-abcd-direct",
+    "f-tt-cta",
+    "f-tt-structure"
+   ],
+   "contradicting": []
+  },
+  {
+   "playbook_area": "advertisement_endings",
+   "title": "A brief resolution image before the brand moment",
+   "technique": "Before the final brand/CTA moment, show a short resolution image that recaps the story world emotionally.",
+   "why_it_may_work": "Observed in an animated ad that gathers its ensemble before the closing title card.",
+   "use_cases": "Story ads with a satisfying resolution.",
+   "avoid_when": "Short ads where time is better spent on the CTA.",
+   "implementation_guidance": "Plan a 1-2 s resolution frame consistent with the script, then the scripted CTA.",
+   "mega_context_application": "Final scene: resolution image then CTA.",
+   "qc_application": "Does the ending feel resolved without dragging?",
+   "stages": [
+    "final_scene_planning"
+   ],
+   "tags": [
+    "ending",
+    "resolution"
+   ],
+   "emotional_effects": [],
+   "scene_types": [
+    "ending"
+   ],
+   "formats": [
+    "vertical_9x16"
+   ],
+   "confidence": "low",
+   "everwell_applicability": "medium",
+   "everwell_note": "Everwell audience, brand voice and approved product messaging are UNKNOWN; applies as a craft default, not a confirmed preference.",
+   "generation_limitations": "Ensemble frames are hard to keep consistent.",
+   "supporting": [
+    "o-dwtd-ending"
+   ],
+   "contradicting": []
+  },
+  {
+   "playbook_area": "compliance_boundaries",
+   "title": "Visual metaphors count as claims",
+   "technique": "Never use imagery that implies an unsubstantiated benefit: protective shields, glowing organs, lab coats implying clinical proof, before-and-after comparisons, or graphs suggesting causation.",
+   "why_it_may_work": "The FTC judges the net impression of the whole ad, including what visuals imply.",
+   "use_cases": "Every mega context and every QC review.",
+   "avoid_when": "Not applicable: this boundary always applies unless a specific representation is substantiated and cleared.",
+   "implementation_guidance": "Review each product-adjacent visual against the claims register; prefer neutral, everyday imagery.",
+   "mega_context_application": "Product and claim rules section: list prohibited implied visuals.",
+   "qc_application": "Does any visual imply a health effect?",
+   "stages": [
+    "mega_context",
+    "shot_design",
+    "post_generation_qc",
+    "final_review"
+   ],
+   "tags": [
+    "compliance",
+    "claim_accuracy",
+    "visual_metaphor"
+   ],
+   "emotional_effects": [],
+   "scene_types": [],
+   "formats": [
+    "vertical_9x16"
+   ],
+   "confidence": "high",
+   "everwell_applicability": "high",
+   "everwell_note": "Owner decision OD-005 applies.",
+   "generation_limitations": "Generators add metaphorical effects spontaneously; inspect every frame sample.",
+   "supporting": [
+    "f-ftc-visual",
+    "f-ftc-net",
+    "f-meta-health"
+   ],
+   "contradicting": []
+  },
+  {
+   "playbook_area": "compliance_boundaries",
+   "title": "No testimonial-style outcome statements from characters",
+   "technique": "Characters must not present personal results as proof of the product's effect; endorsements must reflect honest, typical experience.",
+   "why_it_may_work": "The FTC says individual experiences are not substantiation and atypical results require disclosure.",
+   "use_cases": "Any character speaking about the product.",
+   "avoid_when": "Not applicable: always applies; the script is never edited, but flagged lines are held for review.",
+   "implementation_guidance": "Flag scripted lines that sound like outcome testimonials in the claims register; keep visuals neutral.",
+   "mega_context_application": "Script interpretation: flag testimonial-style lines with claim IDs.",
+   "qc_application": "Is any character presented as proof of results?",
+   "stages": [
+    "script_analysis",
+    "mega_context",
+    "post_generation_qc"
+   ],
+   "tags": [
+    "compliance",
+    "testimonials",
+    "endorsement"
+   ],
+   "emotional_effects": [],
+   "scene_types": [],
+   "formats": [
+    "vertical_9x16"
+   ],
+   "confidence": "high",
+   "everwell_applicability": "high",
+   "everwell_note": "Owner decision OD-005 applies.",
+   "generation_limitations": "None specific.",
+   "supporting": [
+    "f-ftc-testimony",
+    "f-ftc-endorse"
+   ],
+   "contradicting": []
+  },
+  {
+   "playbook_area": "compliance_boundaries",
+   "title": "Avoid health-clickbait framing and assumed conditions",
+   "technique": "Avoid sensational promises, guaranteed or timed results, negative self-perception, body shaming, and visuals or framing that assume the viewer has a condition.",
+   "why_it_may_work": "Meta and TikTok policies prohibit these patterns for health and supplement ads.",
+   "use_cases": "All Everwell ads.",
+   "avoid_when": "Not applicable: always applies.",
+   "implementation_guidance": "Check each visual and on-screen element against current platform policies before generation.",
+   "mega_context_application": "Product and claim rules: platform policy checklist.",
+   "qc_application": "Any sensational, shaming or condition-assuming element?",
+   "stages": [
+    "mega_context",
+    "post_generation_qc",
+    "final_review"
+   ],
+   "tags": [
+    "compliance",
+    "platform_policy"
+   ],
+   "emotional_effects": [],
+   "scene_types": [],
+   "formats": [
+    "vertical_9x16"
+   ],
+   "confidence": "high",
+   "everwell_applicability": "high",
+   "everwell_note": "Ads must target 18+ on Meta; recheck policies before launch.",
+   "generation_limitations": "None specific.",
+   "supporting": [
+    "f-meta-health",
+    "f-tt-weight",
+    "f-meta-attr"
+   ],
+   "contradicting": []
+  },
+  {
+   "playbook_area": "common_creative_mistakes",
+   "title": "Never infer success from popularity",
+   "technique": "Do not treat views, awards, ad-library presence or longevity as proof that a technique sells; use them only as signs of attention.",
+   "why_it_may_work": "A famous animated campaign had huge reach and awards, yet its effectiveness remained unclear in trade analysis; ad libraries show no commercial performance.",
+   "use_cases": "Advertising research and creative strategy.",
+   "avoid_when": "Not applicable: always applies.",
+   "implementation_guidance": "Record evidence type for every example; seek measured outcomes before calling a technique effective.",
+   "mega_context_application": "Creative strategy: evidence type per reference.",
+   "qc_application": "Are any claims of 'what works' based only on views or awards?",
+   "stages": [
+    "advertising_research",
+    "creative_direction"
+   ],
+   "tags": [
+    "evidence_quality"
+   ],
+   "emotional_effects": [],
+   "scene_types": [],
+   "formats": [
+    "vertical_9x16"
+   ],
+   "confidence": "high",
+   "everwell_applicability": "high",
+   "everwell_note": "Everwell campaign data is UNKNOWN until imported.",
+   "generation_limitations": "None.",
+   "supporting": [
+    "f-dwtd-doubt",
+    "f-meta-lib",
+    "f-dwtd-views",
+    "f-g-transp"
+   ],
+   "contradicting": []
+  },
+  {
+   "playbook_area": "ai_generation_feasibility",
+   "title": "Favour simple designs and sparse sets for consistency",
+   "technique": "Prefer flat or simply shaded character designs and uncluttered environments when the style allows, to reduce identity drift across generations.",
+   "why_it_may_work": "Hypothesis from observed simple animation and animation appeal principles; untested in this studio.",
+   "use_cases": "Style decisions before the character sheet.",
+   "avoid_when": "When the owner's reference style is detailed; the reference style always wins.",
+   "implementation_guidance": "Discuss style complexity with the owner when approving the character sheet; record outcomes as lessons.",
+   "mega_context_application": "Style bible: complexity level and rationale.",
+   "qc_application": "Track identity drift per style in QC and lessons.",
+   "stages": [
+    "creative_direction",
+    "character_development"
+   ],
+   "tags": [
+    "ai_feasibility",
+    "consistency",
+    "style"
+   ],
+   "emotional_effects": [],
+   "scene_types": [],
+   "formats": [
+    "vertical_9x16"
+   ],
+   "confidence": "low",
+   "everwell_applicability": "unknown",
+   "everwell_note": "The Everwell reference style is not yet supplied.",
+   "generation_limitations": "Unverified; requires production experience.",
+   "supporting": [
+    "h-ai-simple",
+    "f-appeal"
+   ],
+   "contradicting": []
+  },
+  {
+   "playbook_area": "ai_generation_feasibility",
+   "title": "Describe micro-performance in words, verify in QC",
+   "technique": "Because frame-level timing is unlikely to be controllable, describe gaze targets, blinks and expression changes in prompts by moment and line, then verify them in QC.",
+   "why_it_may_work": "Animation craft depends on precise timing that generators may not expose.",
+   "use_cases": "Dialogue and reaction shots.",
+   "avoid_when": "Wide shots where micro-performance is invisible.",
+   "implementation_guidance": "Record performance notes for each line ID; keep each shot's required micro-actions few.",
+   "mega_context_application": "Per shot: performance notes tied to line IDs.",
+   "qc_application": "Did the specified expression and gaze changes happen?",
+   "stages": [
+    "prompt_preparation",
+    "post_generation_qc"
+   ],
+   "tags": [
+    "expression",
+    "eyes",
+    "ai_feasibility"
+   ],
+   "emotional_effects": [],
+   "scene_types": [
+    "emotional_conversation"
+   ],
+   "formats": [
+    "vertical_9x16"
+   ],
+   "confidence": "low",
+   "everwell_applicability": "high",
+   "everwell_note": "Everwell audience, brand voice and approved product messaging are UNKNOWN; applies as a craft default, not a confirmed preference.",
+   "generation_limitations": "Model capability unverified (Phase 8).",
+   "supporting": [
+    "f-blinks",
+    "f-staging"
+   ],
+   "contradicting": []
+  }
+ ]
+}

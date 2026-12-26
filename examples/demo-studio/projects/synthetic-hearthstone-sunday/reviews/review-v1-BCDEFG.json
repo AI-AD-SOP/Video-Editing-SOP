@@ -1,0 +1,200 @@
+{
+  "plan_version": 1,
+  "plan_sha256": "375a67523accba3fd2ce1b2165d2a24583b6cd4f0b782610073f00b992869ba0",
+  "reviewer": "plan-reviewer",
+  "reviewed_at": "2026-11-24",
+  "note": "SYNTHETIC demo review. Subjective passes B-G only; deterministic checks (pass A, IDs, wardrobe registry, chronology, transitions present, holding states) were not repeated. 'pass' would mean no material problem found, never approval.",
+  "passes": {
+    "B": {
+      "result": "issues",
+      "findings": [
+        {
+          "ref": "S12",
+          "severity": "MAJOR",
+          "issue": "The hand action contradicts itself and can't physically happen. The kettle is 'set aside' so both hands can swirl the teapot, yet the shot ends with the kettle still in her hand.",
+          "evidence": "actions: ['a small splash poured', 'kettle set aside', 'teapot swirled with both hands']; end action: 'teapot settled, kettle in hand'; state out holding: ['KETTLE']; boundary last state: 'teapot swirled, kettle still in hand'",
+          "suggestion": "Choose one version. Simplest: pour a splash, then swirl the pot one-handed by its handle while she keeps the kettle in the other hand, so the state-out holding [KETTLE] is true. Or set the kettle down, swirl with both hands, and change the state out to holding []."
+        },
+        {
+          "ref": "S07",
+          "severity": "MAJOR",
+          "issue": "Both hands are on the tin while the lid is also being lifted. The shot also packs four hand actions into 3.5 s.",
+          "evidence": "hand gestures: 'both hands cradle the tin'; object handling: 'both hands; the lid lifts a few centimetres'; actions: reach behind jar, bring down, lift lid and glance in, speak; duration ~3.5s",
+          "suggestion": "Start S07 with the tin already coming down from the shelf. Hold it in one hand and ease the loose lid up with the thumb of the other. If the retrieval must be seen, drop the lid lift and let her tilt the tin to look in."
+        },
+        {
+          "ref": "S09/S10",
+          "severity": "MINOR",
+          "issue": "Otis's motivation is muddled. In S09 he is 'expectant', waiting in the doorway, freshly shaved because 'he expected her this time'. S10 then begins with him 'surprised' and plays the line as disbelief. S09 also already ends with his mouth twitching toward a smile, so starting S10 on surprise steps his performance backwards.",
+          "evidence": "S09 Otis emotional state: 'expectant'; S09 intentional change: 'he expected her this time'; S10 begin action: 'surprised'; S10 actions: 'the surprise melts into a broad smile'",
+          "suggestion": "Define him as hopeful but not sure (dressed and waiting, half-believing). Start S10 on the suppressed smile S09 ends with, and let L012's warmth be relief that his hope came true, not surprise."
+        },
+        {
+          "ref": "S05/S06",
+          "severity": "MINOR",
+          "issue": "Maya sits in her grandmother's seat on 'with you', the turning point, and gets up again about 4 s later at the end of S06. The 'take her seat' image is undone almost immediately. The plan doesn't treat this as a choice.",
+          "evidence": "S05: 'sits on with you'; S06 supporting behavior: 'Maya's chair scrapes softly as she rises on the last words'",
+          "suggestion": "This is acceptable, because the tin errand needs her up, but make it deliberate. Hold Maya seated through S06 (heard only) and let the chair scrape over the S06->S07 cut, as planned. Note that S14's rhyme carries the 'seat taken' payoff. Don't add any extra sitting or standing."
+        }
+      ]
+    },
+    "C": {
+      "result": "issues",
+      "findings": [
+        {
+          "ref": "S02",
+          "severity": "MAJOR",
+          "issue": "The camera position contradicts its own framing and the axis. Seen from the back-right corner (by the window wall, on Otis's side), the left-wall doorway would be screen-right and Otis screen-left. The shelf on the right wall would be beside or behind the camera, not 'upper right'. Since this shot 'sets the axis', a generator following the position literally could flip the whole scene.",
+          "evidence": "angle: 'eye level from the back-right corner'; framing: 'doorway left third, table centre, Otis right third; shelf with flour jar visible upper right'; LOC_KITCHEN: master faces the back wall; window on back wall; shelf on right wall",
+          "suggestion": "Change the position to the front of the room facing the back wall (the master orientation), or the front-right corner. Keep the framing as written."
+        },
+        {
+          "ref": "S02, S05, S09, S14",
+          "severity": "MAJOR",
+          "issue": "The key relationship shots are staged side by side, which fits a horizontal frame, not a 9:16 vertical one. S05 and S14 are 'side angle across the table' two-shots and S02 and S09 put the characters in the left and right thirds. At 480x854 this either makes both faces small or crowds the frame edges. S14, the payoff rhyme, and S05, the turning point, carry most of the emotion.",
+          "evidence": "S05/S14 angle: 'side angle across the table'; S09 framing: 'path and steps left, door right'; S02 framing: 'doorway left third ... Otis right third'; format 9:16, 480p",
+          "suggestion": "Use depth instead of width. Shoot the table two-shots on a three-quarter diagonal, one character nearer and lower, the other further and higher, with faces in the upper third. Use the height difference (Maya a head taller) vertically. For S09, stage the path from bottom-left to the door at upper-right so the push-in brings them up the frame. S14 must still rhyme with S05, so change both together."
+        },
+        {
+          "ref": "S04",
+          "severity": "MINOR",
+          "issue": "The camera height can't match the shot. Maya is standing and Otis is seated, so a reverse over her shoulder can't be at seated eye level. Her shoulder would be above the frame, or the shot becomes a high angle down onto Otis. S01 is similar, with a 'slight high angle' at 'seated eye level'.",
+          "evidence": "S04 angle: 'reverse over Maya's shoulder'; height: 'seated eye level'; Maya state: standing. S01 angle: 'slight high angle'; height: 'seated eye level'",
+          "suggestion": "For S04, either accept a gentle high angle over her standing shoulder, which fits his diminished state, or make it a clean single without her shoulder. For S01, state one camera height, slightly above seated eye level."
+        },
+        {
+          "ref": "S13",
+          "severity": "MINOR",
+          "issue": "The shot-size intent contradicts itself. The rationale says S13 mirrors S08's close framing, but the shot is a medium close-up 'matches S10 size', and S08 is a close-up.",
+          "evidence": "S13 framing: 'matches S10 size'; rationale: 'Mirrors S08's close framing but in bright light'; S08 shot size: 'close-up'",
+          "suggestion": "If the grief-to-warmth rhyme is the point, match S08: close-up, eyes in the upper third, the same three-quarter-left orientation. Otherwise remove the S08 claim from the rationale."
+        }
+      ]
+    },
+    "D": {
+      "result": "issues",
+      "findings": [
+        {
+          "ref": "S01",
+          "severity": "MINOR",
+          "issue": "The hook depends on the viewer seeing that the violet cup is 'untouched'. With the sound off, a full cup in soft focus in the foreground looks like any cup, and 'full, no steam: gone cold' can't be seen next to a mug that also has no stated visual cue.",
+          "evidence": "props visible: 'violet cup (full, no steam: gone cold), white enamel mug in Otis's hands'; advertising purpose: 'the untouched cup poses a question in the first second'",
+          "suggestion": "Add a cheap contrast: a light wisp of steam from Otis's mug only (keep it light per LES-000003), and an unused spoon resting dry on the violet saucer. Optionally a faint ring line on the violet cup showing it was poured long ago. No new props beyond the saucer and spoon."
+        },
+        {
+          "ref": "S15 / CP-00006",
+          "severity": "MINOR",
+          "issue": "The call to action is spoken only. The plan excludes CP-00006 ('keep the CTA ... on screen long enough to read') on the grounds that 'no extra change needed', but nothing on screen shows where to go. A spoken 'dot example' URL is easy to miss on a muted or noisy feed. The no-text rule appears as a plan restriction, not a recorded owner decision.",
+          "evidence": "S15 prohibited: 'no on-screen URL or text'; Section 12: CP-00006 'excluded'; owner_decisions.json has no captions or on-screen text decision",
+          "suggestion": "Flag for the owner: confirm whether no on-screen text is a firm owner rule. If an end card or URL overlay is allowed, add it in assembly, not in generation. If not, record the exclusion reason honestly (owner constraint) instead of 'no change needed'."
+        },
+        {
+          "ref": "SEG01",
+          "severity": "MINOR",
+          "issue": "This is an opinion on pacing. The first 30 s of a 60 s vertical ad is one quiet, music-free, mostly static conversation in low light. Every shot is static except Maya's entrance. The dialogue is locked, but the visuals add little energy, so drop-off risk before the joyful second half is real.",
+          "evidence": "Style bible: 'mostly static'; every SC1 shot movement type: 'static'; SC1 audio: 'no music'",
+          "suggestion": "Add no cuts and no dialogue. Use one very slow motivated push on S08 instead of a static close-up, and keep S01 in motion (the head turn starting by frame 12). Raise optional music with the owner rather than assuming none."
+        }
+      ]
+    },
+    "E": {
+      "result": "issues",
+      "findings": [
+        {
+          "ref": "S10",
+          "severity": "MAJOR",
+          "issue": "The porch shot has the wrong ambience. S10 is on LOC_PORCH but its audio is the kitchen room tone, while the transitions table expects porch birdsong to continue and cross-fade at S10->S11. A brief compiled from this field would put fridge hum on the porch.",
+          "evidence": "S10 environment: LOC_PORCH; audio ambience: 'quiet kitchen room tone: fridge hum, distant clock tick'; S10->S11 audio: 'birdsong cross-fades to the brighter kitchen room tone'",
+          "suggestion": "Set S10 ambience to 'outdoor morning: birdsong, light breeze' to match S09. Also give S11-S15 the Day 8 kitchen bed from Section 9 ('window ajar, faint birds') rather than the Day 1 copy, so the day change holds inside the kitchen."
+        },
+        {
+          "ref": "S13->S14 (SEG02->SEG03)",
+          "severity": "MAJOR",
+          "issue": "The join is labelled 'continuity_extension' but it is a time ellipsis. Otis goes from standing at the counter to both seated at the table with full cups, and the teapot and tin have moved. If the pipeline seeds SEG03 from SEG02's last frame, or QC expects a seamless match, this will fail or produce a morph. The plan also gives no device for the jump.",
+          "evidence": "S13 last state: 'Otis smiling and nodding' at the counter; S14 first state: 'both seated with full cups'; transition kind: 'continuity_extension'; may change: positions, cups full, tin on table",
+          "suggestion": "Reclassify it as an elliptical (motivated) cut within the same scene. Don't use last-frame conditioning. Give SEG03 its own explicit first frame. Let the 1 s hold and nod after L015 be the cut point, and start S14 on the cups already rising."
+        },
+        {
+          "ref": "S07/S08",
+          "severity": "MAJOR",
+          "issue": "The S07/S08 shots break the stated 'Maya left / Otis right' axis without acknowledging it. At the right-wall shelf Maya stands screen-right of Otis, and she looks 'off-screen left' to him. Both shots still claim 'carry forward: screen sides'. In S08 Otis 'looks away screen-right' after the confession, which is exactly where Maya now stands, so 'looking away' will read as looking at her. Also, a camera 'from the table side' facing the shelf would have Otis in or near frame, yet he is excluded.",
+          "evidence": "S07 position: 'at the shelf above the counter, right'; S07 gaze: 'toward Otis off-screen left'; S08 actions: 'looks away screen-right after the line'; S07 and S08 carry forward: 'screen sides'; S07 excluded: 'Otis'",
+          "suggestion": "Accept the inversion for this beat but state it as an intentional change. Have Otis look down and to screen-left, toward the violet cup and away from Maya, at the end of S08 so the avoidance reads. Place the S07 camera at the counter end facing the shelf, so excluding Otis is believable. Make sure SEG01's end state matches the exact gaze direction."
+        },
+        {
+          "ref": "S14/S15",
+          "severity": "MINOR",
+          "issue": "The new tin's position at the table is undefined in S14, so it may pop into S15's foreground. S14 lists only cups and teapot, and S15 suddenly has the tin 'sharp in the right foreground'.",
+          "evidence": "S14 props visible: 'both cups now full and in use; teapot on the table'; S15 framing: 'new tin sharp in the right foreground'",
+          "suggestion": "In S14, place the tin on the table nearest camera, out of frame or soft at the frame edge. Add TIN_NEW to the S13->S14 must-match list ('on the table, label toward the S15 camera')."
+        },
+        {
+          "ref": "S01-S15 light direction",
+          "severity": "MINOR",
+          "issue": "The light direction is copied word for word into every kitchen shot whatever the camera faces ('back-left window, soft shadows falling screen-right'). For reverses such as S03 (OTS from Otis's side, looking left) the window would sit screen-right. Generators follow screen-relative wording literally, so light will flip with the camera and break continuity.",
+          "evidence": "Identical 'light direction' in S01-S08 and S11-S15 despite different camera orientations (S02 master, S03 OTS from Otis's side, S07 facing the right wall)",
+          "suggestion": "State light in room terms ('from the back-wall window behind Maya's side of the table') plus a per-shot screen side worked out from the camera orientation."
+        },
+        {
+          "ref": "S10",
+          "severity": "MINOR",
+          "issue": "The state out doesn't match the action. Otis 'steps aside' and his 'hand slips from the door frame', but the state out still has him in the doorway with 'one hand on the door frame'.",
+          "evidence": "S10 end action: 'stepping aside to let her in'; state out posture: 'upright, one hand on the door frame'",
+          "suggestion": "Update the state out to 'stepping back inside the doorway, hand off the frame'."
+        }
+      ]
+    },
+    "F": {
+      "result": "issues",
+      "findings": [
+        {
+          "ref": "SEG02, SEG03 (S09, S11, S15)",
+          "severity": "BLOCKER",
+          "issue": "The product can't be generated. AST_PRODUCT_V1 is a synthetic placeholder and every packaging detail is 'unknown', yet three shots require the tin to 'match AST_PRODUCT_V1 exactly' with the 'label legible'. The plan's Risks section already says this. It is listed here so the plan gate doesn't treat it as advisory.",
+          "evidence": "Section 7: container_shape ... typography all 'unknown'; Risks: 'product details are unknown, so product shots cannot be generated'",
+          "suggestion": "Block SEG02 and SEG03 until real product images are supplied and approved. SEG01 has no product and could proceed separately if the owner wants."
+        },
+        {
+          "ref": "SEG01",
+          "severity": "MAJOR",
+          "issue": "SEG01 asks one generation for 8 shots and 7 internal cuts in 30.5 s. It mixes an off-screen voice, two on-screen speakers with lip sync, an entrance, a sit-down, a cross-room move, fine prop work (S04 mug down, S07 tin and lid) and a strict axis. Multi-shot single-request generation of this length and complexity is not shown as a verified provider capability anywhere in the plan, and identity or axis drift grows with each internal cut.",
+          "evidence": "SEG01: 'single_request', shots S01-S08, 30.5s; Risks section does not mention multi-shot capability",
+          "suggestion": "Verify the selected model's maximum duration and multi-shot behaviour before committing. Pre-plan a fallback split at natural joins (after S04 and after S06, or S01-S05 / S06-S08) with boundary contracts. Consider merging S03+S04 into one OTS-free two-shot to remove a cut."
+        },
+        {
+          "ref": "S09, S15",
+          "severity": "MAJOR",
+          "issue": "The label can't be legible as planned. S09 is a wide shot at 480p with the tin small in Maya's hands, and its QC requires 'product accurate and legible'. Separately, 'label toward camera' conflicts with the natural gesture of offering the tin to Otis, who stands screen-right. S15 relies on a rack focus, which no generator capability check supports, and its camera 'excluded: text, logos' may lead the generator to strip the tin label.",
+          "evidence": "S09 shot size: 'wide' to 'medium-wide'; QC: 'product accurate and legible'; object handling: 'label toward camera'; S15 movement: 'slow focus pull'; S15 excluded: 'text, logos'",
+          "suggestion": "Accept the tin as recognisable but not legible in S09 (shape, colour) and make S15 the one legible moment. Angle Maya's offer three-quarter so the label faces both Otis and the camera. In S15, reword the exclusion to 'no on-screen text or logos other than the approved tin label', and allow a static tin-sharp frame as a fallback if the focus pull fails."
+        },
+        {
+          "ref": "S12",
+          "severity": "MINOR",
+          "issue": "The wardrobe wording could confuse the generator. The parenthetical 'denim cuff visible' is attached to Otis's outfit in a hands-only insert where only Maya's hands appear. This risks a denim cuff on Otis or an extra pair of hands, and 'exactly two hands' is already a QC criterion.",
+          "evidence": "critical instructions: 'Otis grey cardigan over pale blue shirt (denim cuff visible)'",
+          "suggestion": "Change it to 'Maya's light-wash denim jacket cuff visible; Otis not in frame'. Drop Otis's wardrobe from this insert's brief or mark it as not visible."
+        }
+      ]
+    },
+    "G": {
+      "result": "issues",
+      "findings": [
+        {
+          "ref": "SC1 vs SC2-SC3 (S08->S09, S14)",
+          "severity": "MINOR",
+          "issue": "This is an opinion and a flag for the owner. The ad has an implied before/after shape. Day 1 has no product: stubble, grief, warm low light. Day 8 has the product arriving with brighter light, Otis shaved and smiling, and 'healing'. The plan correctly says the cause is Maya, not the tea, but the product's entrance coincides exactly with the transformation, which sits close to the plan's own 'no before/after or transformation imagery' rule.",
+          "evidence": "Prohibited representations: 'no before/after or transformation imagery'; S09 intentional change: 'freshly shaved ... (narrative, not a product effect)'; S14 timing: 'cups lift on Hearthstone Tea'",
+          "suggestion": "Keep the visual cause on Maya. In S10, keep the tin out of frame (as planned). Show Otis's smile as a reaction to her face, not the tin. Don't time the cup lift exactly to the brand name in S14; let the lift start before the narration and land on 'rituals'. Ask the owner to confirm the structure is acceptable."
+        },
+        {
+          "ref": "S06/S09 (L007, L011)",
+          "severity": "MINOR",
+          "issue": "There is an implied product heritage or quality inference. The grandmother's 'good tin' is followed by Maya's 'new tin', which is Hearthstone, so viewers may infer that Hearthstone was the grandmother's 'good' tea, an implied endorsement or quality comparison. The plan mitigates this by making the old tin unbranded and unlike the product. That is the right call and must survive generation.",
+          "evidence": "TIN_OLD: 'unbranded (NOT the product)'; S07 prohibited: 'the old tin must not resemble the Hearthstone product tin'",
+          "suggestion": "Keep the mitigation as a hard QC check on SEG01. Don't let SEG02 visuals echo the old tin's copper colour or shape on the new tin beyond what the real packaging has. Note the inference in the claims register for the owner. The dialogue is unchanged."
+        }
+      ]
+    }
+  }
+}

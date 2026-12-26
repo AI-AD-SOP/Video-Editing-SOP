@@ -1,0 +1,15 @@
+{
+ "plan_version": 3,
+ "plan_sha256": "ba825d6cb2a822e3badfd9c3f8b06d5dac1a6d5a23599853d4cbe4c153e911ef",
+ "pass": "G",
+ "result": "pass",
+ "findings": [
+  {
+   "ref": "claims/register.json CLM-IMPLIED-01",
+   "severity": "MINOR",
+   "issue": "The heritage-implication entry cites the wrong line. 'the good tin' is in L007 (\"She'd insist on the good tin. Top shelf, behind the flour.\"), not L008 (\"It's nearly empty, Grandpa.\"). Whoever reviews the register for compliance would be pointed at the wrong line. The entries are otherwise sound: they are marked needs_compliance_review, are not approved, and are not turned into claims to be made.",
+   "evidence": "register CLM-IMPLIED-01 line_ids: ['L008', 'L011']; ledger L007 text: \"She'd insist on the good tin. Top shelf, behind the flour.\"",
+   "suggestion": "Change line_ids to ['L007', 'L011'] (L008 may stay as context). No dialogue change."
+  }
+ ]
+}

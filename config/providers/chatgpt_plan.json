@@ -1,0 +1,112 @@
+{
+ "provider": "openai_plan",
+ "label": "ChatGPT plan usage via the official Sign in with ChatGPT (SIWC)",
+ "registry_version": 1,
+ "verified_on": "2026-11-24",
+ "verification": "documentation (2026-11-24) + LIVE verification 2026-11-24 with fictional material, 5 requests (docs/production/PHASE10_LIVE_VERIFICATION.md)",
+ "enabled": true,
+ "live_authorized_by_owner": true,
+ "primary_gpt_connection": true,
+ "owner_preferences": {
+  "model": "gpt-6.2-sol",
+  "reasoning_effort": "medium",
+  "recorded": "2026-11-24 (owner decision)",
+  "substitution": "never: if the model is not in the account's discovered list the request is refused"
+ },
+ "auth": {
+  "authorize_url": "https://auth.openai.com/api/accounts/authorize",
+  "token_url": "https://auth.openai.com/api/accounts/oauth/token",
+  "openid_configuration": "https://auth.openai.com/.well-known/openid-configuration",
+  "redirect_uri": "http://127.0.0.1:1455/auth/callback",
+  "dynamic_client_id": "dynamic_agent_client",
+  "agent_name_hint": "AI Ad Studio (local)",
+  "scopes": [
+   "openid",
+   "profile",
+   "email",
+   "offline_access",
+   "resource.invoke",
+   "chatgpt.tokens.use.direct"
+  ],
+  "required_scope": "chatgpt.tokens.use.direct",
+  "resource": "https://api.openai.com/v1",
+  "access_token_seconds_documented": 3600,
+  "refresh_token_days_documented": 30
+ },
+ "endpoints": {
+  "responses": "https://api.openai.com/v1/responses",
+  "models": "https://api.openai.com/v1/models"
+ },
+ "request_rules": {
+  "required": {
+   "store": false,
+   "stream": true
+  },
+  "rejected_fields": [
+   "background",
+   "conversation",
+   "max_output_tokens",
+   "max_tool_calls",
+   "metadata",
+   "moderation",
+   "multi_agent",
+   "prompt",
+   "prompt_cache_retention",
+   "safety_identifier",
+   "temperature",
+   "top_logprobs",
+   "top_p",
+   "truncation",
+   "user",
+   "previous_response_id",
+   "service_tier"
+  ],
+  "system_role_messages": "rejected: use instructions",
+  "inputs": "text and images (when the model accepts them); no audio, no video, no file uploads",
+  "completion": "only on a response.completed event"
+ },
+ "capabilities": {
+  "account_models": "live: 10 listed incl. gpt-6.2-sol (state/chatgpt_plan_models.json)",
+  "reasoning_effort": "live: 'medium' accepted by the endpoint on 5 completed requests (effect not measurable); account metadata lists low/medium/high/xhigh/max/ultra, default low",
+  "json_schema_output": "live: strict json_schema accepted on 5 completed requests; answers also validated locally",
+  "image_input": "live: PNG frames accepted (7 and 17 per request)",
+  "streaming": "live: response.completed received; usage reported",
+  "token_refresh": "offline-tested only (no expiry during the live test)",
+  "usage_limit": "offline-tested only (no limit reached; OpenAI publishes no Plus numbers)"
+ },
+ "send": {
+  "reasoning_effort": true,
+  "json_schema": true
+ },
+ "usage_policy": {
+  "max_calls_per_day": 150,
+  "max_calls_per_project_per_day": 100,
+  "max_concurrent": 1,
+  "note": "STUDIO SAFEGUARDS, owner-configurable (studio reasoning chatgpt-limits). They are NOT OpenAI's limits: Plus has its own five-hour usage limit shared with the owner's ChatGPT use (numbers not published by OpenAI). The studio pauses on OpenAI's documented usage-limit error and never switches to paid API billing or another model."
+ },
+ "eligibility": {
+  "documented": "open-source projects, personal projects that run locally, and selected private apps; eligible ChatGPT Plus and Pro users",
+  "studio": "a personal project that runs locally (not sold, not hosted)",
+  "commercial_production_use": "NOT confirmed by the documentation. Real (non-synthetic) projects need the owner's recorded confirmation (data grant category commercial_use_confirmed) after checking OpenAI's terms and the brand's permission."
+ },
+ "live_authorization": {
+  "date": "2026-11-24",
+  "owner_decision": "live integration test authorized: a limited series of tests using fictional material only",
+  "scope": "fictional projects only (synthetic-hearthstone-sunday in examples/demo-studio, smoke-paper-boat in examples/smoke-studio); at most 6 inference requests for the initial verification; no Everwell material"
+ },
+ "live_results": {
+  "date": "2026-11-24",
+  "requests": 5,
+  "model": "gpt-6.2-sol",
+  "effort": "medium",
+  "latency_seconds": [
+   114.76,
+   86.48,
+   367.25,
+   42.64,
+   39.62
+  ],
+  "api_charges_usd": 0,
+  "everwell_material": false
+ }
+}

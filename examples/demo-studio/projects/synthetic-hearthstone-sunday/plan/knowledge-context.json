@@ -1,0 +1,962 @@
+{
+ "project": "synthetic-hearthstone-sunday",
+ "generated_at": "2026-11-24T00:58:08-05:00",
+ "tasks": [
+  {
+   "task_uid": "TASK-000015",
+   "stage": "script_analysis",
+   "facts": {},
+   "lessons": 1,
+   "research": 2
+  },
+  {
+   "task_uid": "TASK-000016",
+   "stage": "narrative_planning",
+   "facts": {},
+   "lessons": 0,
+   "research": 5
+  },
+  {
+   "task_uid": "TASK-000017",
+   "stage": "creative_direction",
+   "facts": {},
+   "lessons": 0,
+   "research": 6
+  },
+  {
+   "task_uid": "TASK-000018",
+   "stage": "character_development",
+   "facts": {
+    "interactions": [
+     "conversation"
+    ]
+   },
+   "lessons": 2,
+   "research": 6
+  },
+  {
+   "task_uid": "TASK-000019",
+   "stage": "opening_hook_planning",
+   "facts": {
+    "scene_type": "opening"
+   },
+   "lessons": 0,
+   "research": 3
+  },
+  {
+   "task_uid": "TASK-000020",
+   "stage": "shot_design",
+   "facts": {
+    "interactions": [
+     "emotional_conversation"
+    ]
+   },
+   "lessons": 3,
+   "research": 6
+  },
+  {
+   "task_uid": "TASK-000021",
+   "stage": "camera_direction",
+   "facts": {
+    "interactions": [
+     "two_characters"
+    ]
+   },
+   "lessons": 1,
+   "research": 4
+  },
+  {
+   "task_uid": "TASK-000022",
+   "stage": "emotional_progression",
+   "facts": {
+    "emotional_effect": [
+     "empathy",
+     "joy"
+    ]
+   },
+   "lessons": 1,
+   "research": 6
+  },
+  {
+   "task_uid": "TASK-000023",
+   "stage": "scene_transitions",
+   "facts": {
+    "shot_tags": [
+     "continuation"
+    ]
+   },
+   "lessons": 2,
+   "research": 6
+  },
+  {
+   "task_uid": "TASK-000024",
+   "stage": "retention_planning",
+   "facts": {
+    "creative_problem": "boring"
+   },
+   "lessons": 0,
+   "research": 5
+  },
+  {
+   "task_uid": "TASK-000025",
+   "stage": "product_integration",
+   "facts": {
+    "scene_type": "product_reveal",
+    "product_visibility": "high"
+   },
+   "lessons": 1,
+   "research": 4
+  },
+  {
+   "task_uid": "TASK-000026",
+   "stage": "final_scene_planning",
+   "facts": {
+    "scene_type": "ending"
+   },
+   "lessons": 0,
+   "research": 3
+  },
+  {
+   "task_uid": "TASK-000027",
+   "stage": "continuity_analysis",
+   "facts": {
+    "shot_tags": [
+     "continuation",
+     "new_day"
+    ]
+   },
+   "lessons": 2,
+   "research": 3
+  },
+  {
+   "task_uid": "TASK-000028",
+   "stage": "prompt_preparation",
+   "facts": {},
+   "lessons": 2,
+   "research": 1
+  },
+  {
+   "task_uid": "TASK-000029",
+   "stage": "mega_context",
+   "facts": {},
+   "lessons": 1,
+   "research": 4
+  },
+  {
+   "task_uid": "TASK-000030",
+   "stage": "post_generation_qc",
+   "facts": {},
+   "lessons": 0,
+   "research": 6
+  }
+ ],
+ "notice": "Advisory knowledge. Cite only these items. Research shapes visual presentation only; it never changes the script, authorizes claims or overrides the SOP/owner decisions. Phase 5 inspected only one real ad, by 9 sampled frames; most research is platform guidance, craft convention or abstracts.",
+ "items": [
+  {
+   "uid": "CP-00001",
+   "kind": "research",
+   "title": "Open on the scripted premise, already in motion",
+   "guidance": "Choose the first spoken line's emotional core; stage the protagonist mid-reaction or mid-action in a tight vertical close-up; no logo-only or empty establishing frame unless scripted.",
+   "area": "opening_hook_design",
+   "confidence": "high",
+   "mega_context": "Shot S01: specify facial expression, gaze, action already in progress, framing (eyes upper third) and the exact first frame state.",
+   "qc": "Does frame 1 (no sound) show who, where and the emotional premise? Is anything happening in the first second?",
+   "avoid_when": "The script deliberately opens calmly; an action-first image would contradict the scripted tone or misrepresent the product.",
+   "sources": [
+    "SRC-00002",
+    "SRC-00009",
+    "SRC-00011",
+    "SRC-00012",
+    "SRC-00018"
+   ],
+   "must_address": false,
+   "tasks": [
+    "TASK-000019",
+    "TASK-000030"
+   ],
+   "warnings": [
+    "some supporting findings are contested or need revalidation"
+   ]
+  },
+  {
+   "uid": "CP-00002",
+   "kind": "research",
+   "title": "Brief surprise first, then successive small lifts",
+   "guidance": "Map the script's emotional beats; place a visual surprise at the start and design 2-3 visible positive turns (smile, relief, warm reaction) aligned to scripted lines.",
+   "area": "opening_hook_design",
+   "confidence": "medium",
+   "mega_context": "Emotional timeline: mark surprise beat and each joy lift with timecode and the scripted line it supports.",
+   "qc": "Are emotional changes visible on faces at the planned moments? Is there an early surprising image?",
+   "avoid_when": "Serious or sensitive topics where surprise would feel manipulative; never manufacture fake urgency.",
+   "sources": [
+    "SRC-00009",
+    "SRC-00012"
+   ],
+   "must_address": false,
+   "tasks": [
+    "TASK-000019",
+    "TASK-000022",
+    "TASK-000024"
+   ],
+   "warnings": []
+  },
+  {
+   "uid": "CP-00003",
+   "kind": "research",
+   "title": "Make the opening frame readable on a phone screen",
+   "guidance": "Keep faces and the product away from top/bottom UI bands; avoid tiny subjects in wide shots for the opening.",
+   "area": "opening_hook_design",
+   "confidence": "medium",
+   "mega_context": "S01 framing note: subject size, eye line position, safe-zone check.",
+   "qc": "Is the face/product clear and unobstructed at phone size?",
+   "avoid_when": "Horizontal placements (re-compose rather than crop).",
+   "sources": [
+    "SRC-00002",
+    "SRC-00005",
+    "SRC-00029"
+   ],
+   "must_address": false,
+   "tasks": [
+    "TASK-000019",
+    "TASK-000020",
+    "TASK-000021"
+   ],
+   "warnings": []
+  },
+  {
+   "uid": "CP-00004",
+   "kind": "research",
+   "title": "Visualise the script's story spine",
+   "guidance": "Assign each scripted line to a story-spine beat; give each beat one clear visual change (place, expression, action).",
+   "area": "animated_storytelling",
+   "confidence": "high",
+   "mega_context": "Mega context §5 and §11: label each segment with its story-spine beat and the visual change that marks it.",
+   "qc": "Can a viewer name the problem and the resolution from the visuals alone?",
+   "avoid_when": "Pure demonstration or list scripts; never add story beats that need new dialogue.",
+   "sources": [
+    "SRC-00002",
+    "SRC-00014",
+    "SRC-00015",
+    "SRC-00028"
+   ],
+   "must_address": false,
+   "tasks": [
+    "TASK-000015",
+    "TASK-000016",
+    "TASK-000029"
+   ],
+   "warnings": []
+  },
+  {
+   "uid": "CP-00005",
+   "kind": "research",
+   "title": "The product joins the story; it does not magically fix it",
+   "guidance": "Show ordinary use (opening, holding, sharing) at the scripted moment; keep the emotional resolution about the story, not a bodily change.",
+   "area": "animated_storytelling",
+   "confidence": "high",
+   "mega_context": "Product moments: describe action, packaging asset, and what the visuals must NOT imply.",
+   "qc": "Does any frame imply a result the claims register does not support?",
+   "avoid_when": "Never stage a visual payoff that implies a health outcome unless substantiated and cleared.",
+   "sources": [
+    "SRC-00028",
+    "SRC-00030"
+   ],
+   "must_address": false,
+   "tasks": [
+    "TASK-000016",
+    "TASK-000025",
+    "TASK-000030"
+   ],
+   "warnings": []
+  },
+  {
+   "uid": "CP-00006",
+   "kind": "research",
+   "title": "Lead with emotion, finish with a clear next step",
+   "guidance": "Plan the emotional peak before the scripted CTA; keep the CTA visually simple and on screen long enough to read.",
+   "area": "animated_storytelling",
+   "confidence": "medium",
+   "mega_context": "Mark the emotional peak and the CTA moment in the segment map.",
+   "qc": "Is there a clear emotional moment, and is the next step unmistakable?",
+   "avoid_when": "Don't stretch emotion at the expense of clarity, and don't stretch the ending.",
+   "sources": [
+    "SRC-00009",
+    "SRC-00016",
+    "SRC-00017"
+   ],
+   "must_address": false,
+   "tasks": [
+    "TASK-000016",
+    "TASK-000017",
+    "TASK-000022",
+    "TASK-000026"
+   ],
+   "warnings": []
+  },
+  {
+   "uid": "CP-00007",
+   "kind": "research",
+   "title": "Distinct silhouettes and colours for every character",
+   "guidance": "Character sheet brief: silhouette test, unique colour per character, one signature feature each.",
+   "area": "character_development",
+   "confidence": "medium",
+   "mega_context": "Character bible: silhouette description, colour, signature feature; reference IDs.",
+   "qc": "In a group frame, can each character be identified at thumbnail size?",
+   "avoid_when": "Characters that must look realistic and similar by design (e.g. family resemblance), where distinction comes from wardrobe instead.",
+   "sources": [
+    "SRC-00026",
+    "SRC-00041"
+   ],
+   "must_address": false,
+   "tasks": [
+    "TASK-000017",
+    "TASK-000018"
+   ],
+   "warnings": []
+  },
+  {
+   "uid": "CP-00008",
+   "kind": "research",
+   "title": "An active character with a visible want and stakes",
+   "guidance": "Give the protagonist a purposeful action in their first shot; reflect stakes in expression and environment details.",
+   "area": "character_development",
+   "confidence": "medium",
+   "mega_context": "Character bible: want, stakes, first purposeful action (per script).",
+   "qc": "Is the protagonist doing something purposeful rather than idling?",
+   "avoid_when": "Scripts without a protagonist; never invent backstory that requires new lines.",
+   "sources": [
+    "SRC-00015",
+    "SRC-00028"
+   ],
+   "must_address": false,
+   "tasks": [
+    "TASK-000016",
+    "TASK-000018"
+   ],
+   "warnings": []
+  },
+  {
+   "uid": "CP-00009",
+   "kind": "research",
+   "title": "Eyes lead, the body follows",
+   "guidance": "In shot descriptions, state gaze targets and when they change, and where a blink or realisation occurs relative to the line.",
+   "area": "natural_emotional_expression",
+   "confidence": "medium",
+   "mega_context": "Per shot: gaze sequence and expression shift linked to each line ID.",
+   "qc": "Do eyes move purposefully? Any dead stare or random eye movement?",
+   "avoid_when": "Fast action where micro-detail is invisible; don't over-animate calm scenes.",
+   "sources": [
+    "SRC-00026",
+    "SRC-00027"
+   ],
+   "must_address": false,
+   "tasks": [
+    "TASK-000018",
+    "TASK-000020",
+    "TASK-000022"
+   ],
+   "warnings": []
+  },
+  {
+   "uid": "CP-00010",
+   "kind": "research",
+   "title": "Listeners are alive, not frozen",
+   "guidance": "Describe the listener's micro-behaviour for each line; avoid long static holds without a purpose.",
+   "area": "natural_emotional_expression",
+   "confidence": "medium",
+   "mega_context": "Per shot: supporting-character behaviour for each line.",
+   "qc": "Does the listener react appropriately to what was just said?",
+   "avoid_when": "When the listener must stay still for story reasons (shock, concealment), state that.",
+   "sources": [
+    "SRC-00021",
+    "SRC-00027"
+   ],
+   "must_address": false,
+   "tasks": [
+    "TASK-000018",
+    "TASK-000020",
+    "TASK-000022"
+   ],
+   "warnings": []
+  },
+  {
+   "uid": "CP-00011",
+   "kind": "research",
+   "title": "Secondary action shows attitude without stealing focus",
+   "guidance": "Specify at most one secondary action per shot, linked to the character's emotional state.",
+   "area": "natural_emotional_expression",
+   "confidence": "medium",
+   "mega_context": "Per shot: optional secondary action and its emotional reason.",
+   "qc": "Does the gesture support the emotion without pulling focus?",
+   "avoid_when": "Busy frames or product close-ups where focus must stay on the pack.",
+   "sources": [
+    "SRC-00026"
+   ],
+   "must_address": false,
+   "tasks": [
+    "TASK-000018"
+   ],
+   "warnings": []
+  },
+  {
+   "uid": "CP-00012",
+   "kind": "research",
+   "title": "Respect the 180-degree line in conversations",
+   "guidance": "Record each character's screen side per scene and keep it; if crossing, use a neutral shot or visible camera move.",
+   "area": "cinematography",
+   "confidence": "medium",
+   "mega_context": "Environment bible + per-shot screen direction; continuity carry-forward of screen sides.",
+   "qc": "Do characters keep their screen sides across cuts and segments?",
+   "avoid_when": "A deliberate disorientation beat (rare in ads).",
+   "sources": [
+    "SRC-00019",
+    "SRC-00022"
+   ],
+   "must_address": false,
+   "tasks": [
+    "TASK-000018",
+    "TASK-000021",
+    "TASK-000023",
+    "TASK-000027"
+   ],
+   "warnings": []
+  },
+  {
+   "uid": "CP-00013",
+   "kind": "research",
+   "title": "Matching coverage unless a change means something",
+   "guidance": "Define a coverage pattern per conversation and the scripted moment where it intentionally tightens.",
+   "area": "cinematography",
+   "confidence": "medium",
+   "mega_context": "Camera plan: coverage pattern and intentional changes with reasons.",
+   "qc": "Are shot sizes consistent between speakers except at planned moments?",
+   "avoid_when": "Single-character monologues.",
+   "sources": [
+    "SRC-00022"
+   ],
+   "must_address": false,
+   "tasks": [
+    "TASK-000021"
+   ],
+   "warnings": []
+  },
+  {
+   "uid": "CP-00014",
+   "kind": "research",
+   "title": "One clear idea per frame",
+   "guidance": "Limit background props to those that matter; place the focal action where the eye already is.",
+   "area": "scene_composition",
+   "confidence": "high",
+   "mega_context": "Per shot: focal subject, what is intentionally excluded, background simplicity.",
+   "qc": "Is it obvious where to look within half a second?",
+   "avoid_when": "Deliberately busy environments that the script requires.",
+   "sources": [
+    "SRC-00013",
+    "SRC-00026",
+    "SRC-00041"
+   ],
+   "must_address": false,
+   "tasks": [
+    "TASK-000017",
+    "TASK-000020",
+    "TASK-000021",
+    "TASK-000025"
+   ],
+   "warnings": []
+  },
+  {
+   "uid": "CP-00015",
+   "kind": "research",
+   "title": "Every cut adds information or emotion; rhythm follows feeling",
+   "guidance": "For each shot write what new information it adds; merge or drop shots that add nothing; hold shots that carry emotion.",
+   "area": "visual_pacing",
+   "confidence": "medium",
+   "mega_context": "Retention section: per-shot 'new information' and intended rhythm.",
+   "qc": "Is there any shot that adds nothing new? Is any important beat rushed?",
+   "avoid_when": "Never impose a cut every N seconds; extended shots are right for emotional beats.",
+   "sources": [
+    "SRC-00002",
+    "SRC-00020"
+   ],
+   "must_address": false,
+   "tasks": [
+    "TASK-000024"
+   ],
+   "warnings": []
+  },
+  {
+   "uid": "CP-00016",
+   "kind": "research",
+   "title": "Signal new beats with cheap visual changes",
+   "guidance": "Plan a beat-change device per beat that stays within the style bible.",
+   "area": "visual_pacing",
+   "confidence": "low",
+   "mega_context": "Segment map: beat-change device per beat.",
+   "qc": "Does each new beat look new at a glance while keeping the style consistent?",
+   "avoid_when": "Continuous scenes where the environment must stay constant for continuity.",
+   "sources": [
+    "SRC-00041"
+   ],
+   "must_address": false,
+   "tasks": [
+    "TASK-000024"
+   ],
+   "warnings": [
+    "low confidence: hypothesis to test, not a rule"
+   ]
+  },
+  {
+   "uid": "CP-00017",
+   "kind": "research",
+   "title": "Guide the eye across cuts",
+   "guidance": "In boundary contracts, record the gaze/focal position at the last frame and the first frame of the next shot.",
+   "area": "audience_retention",
+   "confidence": "high",
+   "mega_context": "Boundary contract: last-frame focal position and next first-frame focal position.",
+   "qc": "At each cut, does the eye land on the new subject immediately?",
+   "avoid_when": "Intentional jolts (rare).",
+   "sources": [
+    "SRC-00013",
+    "SRC-00020"
+   ],
+   "must_address": false,
+   "tasks": [
+    "TASK-000023",
+    "TASK-000024"
+   ],
+   "warnings": []
+  },
+  {
+   "uid": "CP-00018",
+   "kind": "research",
+   "title": "Hold the payoff, not the clarity",
+   "guidance": "Identify the scripted question and its answer; plan visual hints that pose the question without answering it early.",
+   "area": "audience_retention",
+   "confidence": "medium",
+   "mega_context": "Narrative plan: open question, where it is answered.",
+   "qc": "Is the story easy to follow while the outcome remains open?",
+   "avoid_when": "Do not withhold the product beyond what the script specifies or obscure required brand information.",
+   "sources": [
+    "SRC-00015",
+    "SRC-00041"
+   ],
+   "must_address": false,
+   "tasks": [
+    "TASK-000016",
+    "TASK-000024"
+   ],
+   "warnings": [
+    "some supporting findings are contested or need revalidation"
+   ]
+  },
+  {
+   "uid": "CP-00020",
+   "kind": "research",
+   "title": "Show the product clearly, in short repeated moments",
+   "guidance": "Plan 2-3 product moments at scripted mentions; keep the label facing camera and legible; avoid long static centred packshots.",
+   "area": "product_integration",
+   "confidence": "high",
+   "mega_context": "Product appearance moments: timecode, framing, asset ID, legibility requirement.",
+   "qc": "Is the pack accurate and readable each time it appears?",
+   "avoid_when": "Do not invent label details; never use a distorted pack; respect the script's product mentions.",
+   "sources": [
+    "SRC-00002",
+    "SRC-00009",
+    "SRC-00013",
+    "SRC-00041"
+   ],
+   "must_address": false,
+   "tasks": [
+    "TASK-000025"
+   ],
+   "warnings": [
+    "status contested: weigh with care",
+    "contradicting evidence exists",
+    "some supporting findings are contested or need revalidation"
+   ]
+  },
+  {
+   "uid": "CP-00021",
+   "kind": "research",
+   "title": "In-scene branding over hard packshot cuts",
+   "guidance": "Describe how the character handles the product at the scripted moment, with packaging orientation.",
+   "area": "product_integration",
+   "confidence": "medium",
+   "mega_context": "Per product shot: action, hands, orientation, lighting match.",
+   "qc": "Does the product moment feel like part of the story?",
+   "avoid_when": "Scripts that end on a scripted packshot or CTA card.",
+   "sources": [
+    "SRC-00009",
+    "SRC-00028"
+   ],
+   "must_address": false,
+   "tasks": [
+    "TASK-000025"
+   ],
+   "warnings": [
+    "some supporting findings are contested or need revalidation"
+   ]
+  },
+  {
+   "uid": "CP-00022",
+   "kind": "research",
+   "title": "Reaction shots carry the emotion of a line",
+   "guidance": "In the shot plan, mark which lines play over a reaction and whose face the viewer sees.",
+   "area": "dialogue_delivery",
+   "confidence": "high",
+   "mega_context": "Per line: on-screen face (speaker or listener) and audio overlap.",
+   "qc": "Does the reaction match the line it responds to, in timing and emotion?",
+   "avoid_when": "Lines whose lip-sync must be visible for clarity.",
+   "sources": [
+    "SRC-00021",
+    "SRC-00023"
+   ],
+   "must_address": false,
+   "tasks": [
+    "TASK-000020",
+    "TASK-000022",
+    "TASK-000023"
+   ],
+   "warnings": []
+  },
+  {
+   "uid": "CP-00023",
+   "kind": "research",
+   "title": "A beat of quiet before the key line",
+   "guidance": "Mark the key line and allow a natural pause in timing estimates; describe the character's expression during the pause.",
+   "area": "dialogue_delivery",
+   "confidence": "medium",
+   "mega_context": "Timing: pause before key line ID, expression during pause.",
+   "qc": "Does the pause feel intentional (not a gap or error)?",
+   "avoid_when": "Fast comedic exchanges; never insert long silence or filler.",
+   "sources": [
+    "SRC-00024",
+    "SRC-00025"
+   ],
+   "must_address": false,
+   "tasks": [
+    "TASK-000020",
+    "TASK-000022"
+   ],
+   "warnings": []
+  },
+  {
+   "uid": "CP-00024",
+   "kind": "research",
+   "title": "One continuous ambience bed per scene",
+   "guidance": "Define ambience per location in the audio direction; check boundary previews for ambience jumps; plan a unifying bed in assembly.",
+   "area": "audio_design",
+   "confidence": "high",
+   "mega_context": "Audio direction: ambience per location and its continuity across segments.",
+   "qc": "Any ambience jump or dead silence at cuts or joins?",
+   "avoid_when": "Rare intentional silence for effect (still keep a subtle bed).",
+   "sources": [
+    "SRC-00024",
+    "SRC-00025"
+   ],
+   "must_address": false,
+   "tasks": [
+    "TASK-000023",
+    "TASK-000027",
+    "TASK-000030"
+   ],
+   "warnings": []
+  },
+  {
+   "uid": "CP-00025",
+   "kind": "research",
+   "title": "Design for sound-on, with visuals reinforcing speech",
+   "guidance": "Ensure each spoken line has a supporting visual; plan music/SFX only if approved.",
+   "area": "audio_design",
+   "confidence": "high",
+   "mega_context": "Audio direction + per-line visual support.",
+   "qc": "Does each line have a visual that supports it? Is audio clear?",
+   "avoid_when": "Placements known to autoplay muted (verify per platform).",
+   "sources": [
+    "SRC-00002",
+    "SRC-00005",
+    "SRC-00009"
+   ],
+   "must_address": false,
+   "tasks": [
+    "TASK-000017",
+    "TASK-000030"
+   ],
+   "warnings": []
+  },
+  {
+   "uid": "CP-00026",
+   "kind": "research",
+   "title": "Motivate cuts with sound or gaze",
+   "guidance": "In boundary contracts, name the motivation for each transition (gaze, sound, line).",
+   "area": "transition_design",
+   "confidence": "medium",
+   "mega_context": "Boundary contract: transition motivation.",
+   "qc": "Does each transition have a visible or audible reason?",
+   "avoid_when": "Hard cuts intended to shock.",
+   "sources": [
+    "SRC-00020",
+    "SRC-00023"
+   ],
+   "must_address": false,
+   "tasks": [
+    "TASK-000023"
+   ],
+   "warnings": []
+  },
+  {
+   "uid": "CP-00027",
+   "kind": "research",
+   "title": "Generated-segment joins follow the same continuity rules as cuts",
+   "guidance": "Use the accepted observed ending to plan the next opening; check screen sides and ambience.",
+   "area": "transition_design",
+   "confidence": "medium",
+   "mega_context": "Segment map boundary contracts; continuity records.",
+   "qc": "Review the combined boundary preview for jumps.",
+   "avoid_when": "Planned scene or day changes (use an establishing cue instead).",
+   "sources": [
+    "SRC-00019",
+    "SRC-00024"
+   ],
+   "must_address": false,
+   "tasks": [
+    "TASK-000023",
+    "TASK-000027"
+   ],
+   "warnings": []
+  },
+  {
+   "uid": "CP-00028",
+   "kind": "research",
+   "title": "End on one clear, readable next step",
+   "guidance": "Pair the scripted CTA line with one simple supporting visual; keep the final segment as short as its content allows.",
+   "area": "advertisement_endings",
+   "confidence": "high",
+   "mega_context": "Final segment plan: CTA line, supporting visual, end state.",
+   "qc": "Is the next step unmistakable? Is the ending free of padding?",
+   "avoid_when": "Do not repeat the CTA, add lines, or stretch the final segment (OD-009).",
+   "sources": [
+    "SRC-00002",
+    "SRC-00009"
+   ],
+   "must_address": false,
+   "tasks": [
+    "TASK-000026"
+   ],
+   "warnings": []
+  },
+  {
+   "uid": "CP-00029",
+   "kind": "research",
+   "title": "A brief resolution image before the brand moment",
+   "guidance": "Plan a 1-2 s resolution frame consistent with the script, then the scripted CTA.",
+   "area": "advertisement_endings",
+   "confidence": "low",
+   "mega_context": "Final scene: resolution image then CTA.",
+   "qc": "Does the ending feel resolved without dragging?",
+   "avoid_when": "Short ads where time is better spent on the CTA.",
+   "sources": [
+    "SRC-00041"
+   ],
+   "must_address": false,
+   "tasks": [
+    "TASK-000026"
+   ],
+   "warnings": [
+    "low confidence: hypothesis to test, not a rule"
+   ]
+  },
+  {
+   "uid": "CP-00030",
+   "kind": "research",
+   "title": "Visual metaphors count as claims",
+   "guidance": "Review each product-adjacent visual against the claims register; prefer neutral, everyday imagery.",
+   "area": "compliance_boundaries",
+   "confidence": "high",
+   "mega_context": "Product and claim rules section: list prohibited implied visuals.",
+   "qc": "Does any visual imply a health effect?",
+   "avoid_when": "Not applicable: this boundary always applies unless a specific representation is substantiated and cleared.",
+   "sources": [
+    "SRC-00030",
+    "SRC-00032"
+   ],
+   "must_address": false,
+   "tasks": [
+    "TASK-000029",
+    "TASK-000030"
+   ],
+   "warnings": []
+  },
+  {
+   "uid": "CP-00031",
+   "kind": "research",
+   "title": "No testimonial-style outcome statements from characters",
+   "guidance": "Flag scripted lines that sound like outcome testimonials in the claims register; keep visuals neutral.",
+   "area": "compliance_boundaries",
+   "confidence": "high",
+   "mega_context": "Script interpretation: flag testimonial-style lines with claim IDs.",
+   "qc": "Is any character presented as proof of results?",
+   "avoid_when": "Not applicable: always applies; the script is never edited, but flagged lines are held for review.",
+   "sources": [
+    "SRC-00030",
+    "SRC-00031"
+   ],
+   "must_address": false,
+   "tasks": [
+    "TASK-000015",
+    "TASK-000029",
+    "TASK-000030"
+   ],
+   "warnings": []
+  },
+  {
+   "uid": "CP-00032",
+   "kind": "research",
+   "title": "Avoid health-clickbait framing and assumed conditions",
+   "guidance": "Check each visual and on-screen element against current platform policies before generation.",
+   "area": "compliance_boundaries",
+   "confidence": "high",
+   "mega_context": "Product and claim rules: platform policy checklist.",
+   "qc": "Any sensational, shaming or condition-assuming element?",
+   "avoid_when": "Not applicable: always applies.",
+   "sources": [
+    "SRC-00032",
+    "SRC-00033",
+    "SRC-00034"
+   ],
+   "must_address": false,
+   "tasks": [
+    "TASK-000029"
+   ],
+   "warnings": []
+  },
+  {
+   "uid": "CP-00033",
+   "kind": "research",
+   "title": "Never infer success from popularity",
+   "guidance": "Record evidence type for every example; seek measured outcomes before calling a technique effective.",
+   "area": "common_creative_mistakes",
+   "confidence": "high",
+   "mega_context": "Creative strategy: evidence type per reference.",
+   "qc": "Are any claims of 'what works' based only on views or awards?",
+   "avoid_when": "Not applicable: always applies.",
+   "sources": [
+    "SRC-00004",
+    "SRC-00007",
+    "SRC-00036",
+    "SRC-00038"
+   ],
+   "must_address": false,
+   "tasks": [
+    "TASK-000017"
+   ],
+   "warnings": []
+  },
+  {
+   "uid": "CP-00034",
+   "kind": "research",
+   "title": "Favour simple designs and sparse sets for consistency",
+   "guidance": "Discuss style complexity with the owner when approving the character sheet; record outcomes as lessons.",
+   "area": "ai_generation_feasibility",
+   "confidence": "low",
+   "mega_context": "Style bible: complexity level and rationale.",
+   "qc": "Track identity drift per style in QC and lessons.",
+   "avoid_when": "When the owner's reference style is detailed; the reference style always wins.",
+   "sources": [
+    "SRC-00026",
+    "SRC-00041"
+   ],
+   "must_address": false,
+   "tasks": [
+    "TASK-000017"
+   ],
+   "warnings": [
+    "low confidence: hypothesis to test, not a rule"
+   ]
+  },
+  {
+   "uid": "CP-00035",
+   "kind": "research",
+   "title": "Describe micro-performance in words, verify in QC",
+   "guidance": "Record performance notes for each line ID; keep each shot's required micro-actions few.",
+   "area": "ai_generation_feasibility",
+   "confidence": "low",
+   "mega_context": "Per shot: performance notes tied to line IDs.",
+   "qc": "Did the specified expression and gaze changes happen?",
+   "avoid_when": "Wide shots where micro-performance is invisible.",
+   "sources": [
+    "SRC-00026",
+    "SRC-00027"
+   ],
+   "must_address": false,
+   "tasks": [
+    "TASK-000028"
+   ],
+   "warnings": [
+    "low confidence: hypothesis to test, not a rule"
+   ]
+  },
+  {
+   "uid": "LES-000001",
+   "kind": "lesson",
+   "title": "SYNTHETIC: restate wardrobe in every segment",
+   "guidance": "Restate each character's exact wardrobe state in every segment brief and shot; generators drift clothing between separately generated segments",
+   "scope": "project",
+   "status": "proposed",
+   "confidence": "medium",
+   "must_address": true,
+   "tasks": [
+    "TASK-000018",
+    "TASK-000020",
+    "TASK-000023",
+    "TASK-000027",
+    "TASK-000028",
+    "TASK-000029"
+   ],
+   "warnings": [
+    "UNVERIFIED (proposed): treat as a hypothesis",
+    "root cause is a hypothesis"
+   ]
+  },
+  {
+   "uid": "LES-000002",
+   "kind": "lesson",
+   "title": "SYNTHETIC: keep the listener alive in two-shots",
+   "guidance": "In two-character dialogue give the listener a specific reaction behaviour; frozen listeners were rejected in a previous demo",
+   "scope": "project",
+   "status": "proposed",
+   "confidence": "medium",
+   "must_address": false,
+   "tasks": [
+    "TASK-000015",
+    "TASK-000018",
+    "TASK-000020",
+    "TASK-000021",
+    "TASK-000022"
+   ],
+   "warnings": [
+    "UNVERIFIED (proposed): treat as a hypothesis"
+   ]
+  },
+  {
+   "uid": "LES-000003",
+   "kind": "lesson",
+   "title": "SYNTHETIC: avoid steam-heavy close-ups",
+   "guidance": "Dense steam close-ups produced warped hands and cups in a previous demo generation; keep steam light and hands simple",
+   "scope": "project",
+   "status": "proposed",
+   "confidence": "low",
+   "must_address": false,
+   "tasks": [
+    "TASK-000020",
+    "TASK-000023",
+    "TASK-000025",
+    "TASK-000027",
+    "TASK-000028"
+   ],
+   "warnings": [
+    "UNVERIFIED (proposed): treat as a hypothesis"
+   ]
+  }
+ ]
+}

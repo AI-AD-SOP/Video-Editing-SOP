@@ -1,0 +1,44 @@
+[
+ {
+  "ref": "S10",
+  "severity": "MAJOR",
+  "issue": "The porch shot has the wrong ambience. S10 is on LOC_PORCH but its audio is the kitchen room tone, while the transitions table expects porch birdsong to continue and cross-fade at S10->S11. A brief compiled from this field would put fridge hum on the porch.",
+  "evidence": "S10 environment: LOC_PORCH; audio ambience: 'quiet kitchen room tone: fridge hum, distant clock tick'; S10->S11 audio: 'birdsong cross-fades to the brighter kitchen room tone'",
+  "suggestion": "Set S10 ambience to 'outdoor morning: birdsong, light breeze' to match S09. Also give S11-S15 the Day 8 kitchen bed from Section 9 ('window ajar, faint birds') rather than the Day 1 copy, so the day change holds inside the kitchen."
+ },
+ {
+  "ref": "S13->S14 (SEG02->SEG03)",
+  "severity": "MAJOR",
+  "issue": "The join is labelled 'continuity_extension' but it is a time ellipsis. Otis goes from standing at the counter to both seated at the table with full cups, and the teapot and tin have moved. If the pipeline seeds SEG03 from SEG02's last frame, or QC expects a seamless match, this will fail or produce a morph. The plan also gives no device for the jump.",
+  "evidence": "S13 last state: 'Otis smiling and nodding' at the counter; S14 first state: 'both seated with full cups'; transition kind: 'continuity_extension'; may change: positions, cups full, tin on table",
+  "suggestion": "Reclassify it as an elliptical (motivated) cut within the same scene. Don't use last-frame conditioning. Give SEG03 its own explicit first frame. Let the 1 s hold and nod after L015 be the cut point, and start S14 on the cups already rising."
+ },
+ {
+  "ref": "S07/S08",
+  "severity": "MAJOR",
+  "issue": "The S07/S08 shots break the stated 'Maya left / Otis right' axis without acknowledging it. At the right-wall shelf Maya stands screen-right of Otis, and she looks 'off-screen left' to him. Both shots still claim 'carry forward: screen sides'. In S08 Otis 'looks away screen-right' after the confession, which is exactly where Maya now stands, so 'looking away' will read as looking at her. Also, a camera 'from the table side' facing the shelf would have Otis in or near frame, yet he is excluded.",
+  "evidence": "S07 position: 'at the shelf above the counter, right'; S07 gaze: 'toward Otis off-screen left'; S08 actions: 'looks away screen-right after the line'; S07 and S08 carry forward: 'screen sides'; S07 excluded: 'Otis'",
+  "suggestion": "Accept the inversion for this beat but state it as an intentional change. Have Otis look down and to screen-left, toward the violet cup and away from Maya, at the end of S08 so the avoidance reads. Place the S07 camera at the counter end facing the shelf, so excluding Otis is believable. Make sure SEG01's end state matches the exact gaze direction."
+ },
+ {
+  "ref": "S14/S15",
+  "severity": "MINOR",
+  "issue": "The new tin's position at the table is undefined in S14, so it may pop into S15's foreground. S14 lists only cups and teapot, and S15 suddenly has the tin 'sharp in the right foreground'.",
+  "evidence": "S14 props visible: 'both cups now full and in use; teapot on the table'; S15 framing: 'new tin sharp in the right foreground'",
+  "suggestion": "In S14, place the tin on the table nearest camera, out of frame or soft at the frame edge. Add TIN_NEW to the S13->S14 must-match list ('on the table, label toward the S15 camera')."
+ },
+ {
+  "ref": "S01-S15 light direction",
+  "severity": "MINOR",
+  "issue": "The light direction is copied word for word into every kitchen shot whatever the camera faces ('back-left window, soft shadows falling screen-right'). For reverses such as S03 (OTS from Otis's side, looking left) the window would sit screen-right. Generators follow screen-relative wording literally, so light will flip with the camera and break continuity.",
+  "evidence": "Identical 'light direction' in S01-S08 and S11-S15 despite different camera orientations (S02 master, S03 OTS from Otis's side, S07 facing the right wall)",
+  "suggestion": "State light in room terms ('from the back-wall window behind Maya's side of the table') plus a per-shot screen side worked out from the camera orientation."
+ },
+ {
+  "ref": "S10",
+  "severity": "MINOR",
+  "issue": "The state out doesn't match the action. Otis 'steps aside' and his 'hand slips from the door frame', but the state out still has him in the doorway with 'one hand on the door frame'.",
+  "evidence": "S10 end action: 'stepping aside to let her in'; state out posture: 'upright, one hand on the door frame'",
+  "suggestion": "Update the state out to 'stepping back inside the doorway, hand off the frame'."
+ }
+]

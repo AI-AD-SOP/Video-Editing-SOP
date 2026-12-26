@@ -1,0 +1,506 @@
+{
+ "_comment": "Structured copy of the owner's 'EverWell Black — AI Voice Pronunciation Guide' (sop/supplements/EverWell_Black_AI_Voice_Pronunciation_Guide.pdf, SHA-256 d2e4a2e2…5ad1c4, 5 pages), transcribed 2026-11-24. The PDF is authoritative; this file is what code reads. 'prompt' = the respelling the owner says to paste inside the quoted dialogue (Seedance). 'status': proven = came from fixes in past packs; first_try = listen to the first take. 'apply': always | only_if_wrong. Respelling inside dialogue prompts is enabled only by owner decision OD-014 (see docs/sop/POLICY_AMENDMENTS.md PA-003).",
+ "guide_version": "1",
+ "source_pdf": "sop/supplements/EverWell_Black_AI_Voice_Pronunciation_Guide.pdf",
+ "source_sha256": "d2e4a2e2f1bc9c24d243d4210e6b6743bada354547ed2c33437e4d6e3f5ad1c4",
+ "rules": [
+  "Respell inside the line, never in a separate note: a line plus a 'pronounce it as...' note gives Seedance two versions and it blends them into a made-up word.",
+  "Use real words and syllables ('Sistine' works for cysteine); invented spellings like 'sis tin' or 'alil' make it guess again.",
+  "Use commas for the pauses ('ess, Al-ill, Sistine').",
+  "Keep the real spelling in captions and on-screen text; only the spoken line gets respelled.",
+  "Write numbers, units and slashes as words ('two hundred milligrams', 'one twenty-eight over seventy-nine').",
+  "Put hard words on an off-screen or cutaway shot when you can, so a wrong take can be swapped in the edit without lip-sync problems.",
+  "Still wrong after two tries: use the backup spelling, or record the word and run it through a voice changer in the character's voice.",
+  "Suno: use the same respellings in the lyrics; a faster tempo (around 108 BPM instead of 66) helps word clarity.",
+  "Drug names in a row: leave a comma or a full stop between them so each is said on its own.",
+  "Voices drifting to a British accent: put AMERICAN ACCENT and NO BRITISH ACCENT in every voice prompt; use American spelling and words in the dialogue.",
+  "Last word cut off: fewer words per clip, a 'finish every word' rule in the prompt, and a short laugh or breath after the last word.",
+  "Capitalized syllable in a respelling = stressed; full caps avoided because some voice models shout them."
+ ],
+ "voice_directives": [
+  "American accent, no British accent, for every voice (unless the plan gives a character a different accent).",
+  "Finish every word of every line clearly; never cut off the last word; leave a short natural breath after the final line."
+ ],
+ "terms": [
+  {
+   "term": "S-allyl cysteine",
+   "aliases": [
+    "S-Allylcysteine",
+    "S-allylcysteine",
+    "S allyl cysteine"
+   ],
+   "say_it_like": "ess AL-il SIS-teen",
+   "prompt": "ess-alley-sis-teen",
+   "backup": "ess-AL-il-SIS-teen",
+   "category": "ingredient",
+   "status": "proven",
+   "apply": "always",
+   "guide_prompt": "ess, Al-ill, Sistine",
+   "guide_backup": "ess, alley, Sistine",
+   "override": "owner decision OD-050 (2026-12-01): said as ONE fluent word, hyphens instead of the guide's commas (the commas made it slow and broken up); the guide PDF's own spelling is kept in guide_prompt/guide_backup"
+  },
+  {
+   "term": "SAC",
+   "aliases": [],
+   "case_sensitive": true,
+   "say_it_like": "ess-ay-SEE",
+   "prompt": "S. A. C.",
+   "category": "abbreviation",
+   "status": "proven",
+   "apply": "always"
+  },
+  {
+   "term": "CoQ10",
+   "aliases": [
+    "Co Q10",
+    "CoQ 10"
+   ],
+   "say_it_like": "koh-kyoo-TEN",
+   "prompt": "co Q ten",
+   "category": "ingredient",
+   "status": "proven",
+   "apply": "always"
+  },
+  {
+   "term": "Ubiquinol",
+   "aliases": [],
+   "say_it_like": "yoo-BIK-wih-nol",
+   "prompt": "you-Bick-win-all",
+   "category": "ingredient",
+   "status": "first_try",
+   "apply": "always"
+  },
+  {
+   "term": "Melanoidins",
+   "aliases": [
+    "melanoidin"
+   ],
+   "say_it_like": "mel-uh-NOY-dinz",
+   "prompt": "mella-Noy-dins",
+   "category": "ingredient",
+   "status": "first_try",
+   "apply": "always"
+  },
+  {
+   "term": "Hydrogen sulfide",
+   "aliases": [],
+   "say_it_like": "HY-druh-jun SUL-fyde",
+   "prompt": "hydrogen Sull-fide",
+   "category": "science",
+   "status": "first_try",
+   "apply": "always"
+  },
+  {
+   "term": "Nitric oxide",
+   "aliases": [],
+   "say_it_like": "NY-trik OK-syde",
+   "prompt": "Nye-trick oxide",
+   "category": "science",
+   "status": "first_try",
+   "apply": "always"
+  },
+  {
+   "term": "Endothelium",
+   "aliases": [],
+   "say_it_like": "en-doh-THEE-lee-um",
+   "prompt": "en-doh-Thee-lee-um",
+   "category": "science",
+   "status": "first_try",
+   "apply": "always"
+  },
+  {
+   "term": "Endothelial",
+   "aliases": [],
+   "say_it_like": "en-doh-THEE-lee-ul",
+   "prompt": "en-doh-Thee-lee-ul",
+   "category": "science",
+   "status": "first_try",
+   "apply": "always"
+  },
+  {
+   "term": "Maillard reaction",
+   "aliases": [],
+   "say_it_like": "my-YARD",
+   "prompt": "my-Yard reaction",
+   "category": "science",
+   "status": "first_try",
+   "apply": "always"
+  },
+  {
+   "term": "Nattokinase",
+   "aliases": [],
+   "say_it_like": "NAT-oh-KY-nayz",
+   "prompt": "Nat-oh-Kye-nace",
+   "category": "ingredient",
+   "status": "first_try",
+   "apply": "always"
+  },
+  {
+   "term": "Shilajit",
+   "aliases": [],
+   "say_it_like": "SHIL-uh-jeet",
+   "prompt": "Shill-uh-jeet",
+   "category": "ingredient",
+   "status": "first_try",
+   "apply": "always"
+  },
+  {
+   "term": "Thermogenic",
+   "aliases": [],
+   "say_it_like": "thur-moh-JEN-ik",
+   "prompt": "thur-mo-Jen-ick",
+   "category": "science",
+   "status": "first_try",
+   "apply": "always"
+  },
+  {
+   "term": "Polyphenols",
+   "aliases": [
+    "polyphenol"
+   ],
+   "say_it_like": "pol-ee-FEE-nolz",
+   "prompt": "polly-Fee-nalls",
+   "category": "science",
+   "status": "first_try",
+   "apply": "always"
+  },
+  {
+   "term": "Antioxidants",
+   "aliases": [],
+   "say_it_like": "an-tee-OK-sih-dunts",
+   "prompt": "anti-Ox-ih-dents",
+   "category": "science",
+   "status": "first_try",
+   "apply": "always"
+  },
+  {
+   "term": "Vitamin K2",
+   "aliases": [],
+   "say_it_like": "VY-tuh-min kay TOO",
+   "prompt": "vitamin K two",
+   "category": "ingredient",
+   "status": "first_try",
+   "apply": "always"
+  },
+  {
+   "term": "Cholesterol",
+   "aliases": [],
+   "say_it_like": "kuh-LES-tuh-rawl",
+   "prompt": "ko-Less-ter-all",
+   "category": "health",
+   "status": "first_try",
+   "apply": "always"
+  },
+  {
+   "term": "Plaque",
+   "aliases": [],
+   "say_it_like": "PLAK (rhymes with back)",
+   "prompt": "plack",
+   "category": "health",
+   "status": "first_try",
+   "apply": "always"
+  },
+  {
+   "term": "Prostate",
+   "aliases": [],
+   "say_it_like": "PROS-tayt (no R after the T)",
+   "prompt": "Pross-tate",
+   "category": "health",
+   "status": "first_try",
+   "apply": "always"
+  },
+  {
+   "term": "Erectile dysfunction",
+   "aliases": [],
+   "say_it_like": "ih-REK-tyle dis-FUNK-shun",
+   "prompt": "ee-Reck-tile dis-Funk-shun",
+   "category": "health",
+   "status": "first_try",
+   "apply": "always"
+  },
+  {
+   "term": "Hypertension",
+   "aliases": [],
+   "say_it_like": "hy-per-TEN-shun",
+   "prompt": "hyper-Ten-shun",
+   "category": "health",
+   "status": "first_try",
+   "apply": "always"
+  },
+  {
+   "term": "Dialysis",
+   "aliases": [],
+   "say_it_like": "dy-AL-uh-sis",
+   "prompt": "dye-Al-ih-sis",
+   "category": "health",
+   "status": "first_try",
+   "apply": "always"
+  },
+  {
+   "term": "Testosterone",
+   "aliases": [],
+   "say_it_like": "tes-TOS-tuh-rone",
+   "prompt": "tess-Toss-ter-own",
+   "category": "health",
+   "status": "first_try",
+   "apply": "always"
+  },
+  {
+   "term": "Viscosity",
+   "aliases": [],
+   "say_it_like": "vis-KOS-ih-tee",
+   "prompt": "vis-Koss-ih-tee",
+   "category": "health",
+   "status": "first_try",
+   "apply": "always"
+  },
+  {
+   "term": "Urologist",
+   "aliases": [],
+   "say_it_like": "yoo-ROL-uh-jist",
+   "prompt": "your-All-oh-jist",
+   "category": "health",
+   "status": "first_try",
+   "apply": "always"
+  },
+  {
+   "term": "Cardiologist",
+   "aliases": [],
+   "say_it_like": "kar-dee-OL-uh-jist",
+   "prompt": "car-dee-All-oh-jist",
+   "category": "health",
+   "status": "first_try",
+   "apply": "always"
+  },
+  {
+   "term": "Inflammation",
+   "aliases": [],
+   "say_it_like": "in-fluh-MAY-shun",
+   "prompt": "in-fla-May-shun",
+   "category": "health",
+   "status": "first_try",
+   "apply": "always"
+  },
+  {
+   "term": "Arteries",
+   "aliases": [],
+   "say_it_like": "AR-tuh-reez",
+   "prompt": "Are-ter-ees",
+   "category": "health",
+   "status": "first_try",
+   "apply": "only_if_wrong"
+  },
+  {
+   "term": "Lisinopril",
+   "aliases": [],
+   "say_it_like": "ly-SIN-uh-pril",
+   "prompt": "lie-Sin-oh-prill",
+   "category": "medication",
+   "status": "first_try",
+   "apply": "always"
+  },
+  {
+   "term": "Amlodipine",
+   "aliases": [],
+   "say_it_like": "am-LOH-dih-peen",
+   "prompt": "am-Low-dih-peen",
+   "category": "medication",
+   "status": "first_try",
+   "apply": "always"
+  },
+  {
+   "term": "Statins",
+   "aliases": [],
+   "say_it_like": "STAT-inz",
+   "prompt": "Stat-ins",
+   "category": "medication",
+   "status": "first_try",
+   "apply": "always"
+  },
+  {
+   "term": "Viagra",
+   "aliases": [],
+   "say_it_like": "vy-AG-ruh",
+   "prompt": "vye-Ag-ruh",
+   "category": "medication",
+   "status": "first_try",
+   "apply": "always"
+  },
+  {
+   "term": "Cialis",
+   "aliases": [],
+   "say_it_like": "see-AL-is",
+   "prompt": "see-Al-iss",
+   "category": "medication",
+   "status": "first_try",
+   "apply": "always"
+  },
+  {
+   "term": "Levitra",
+   "aliases": [],
+   "say_it_like": "luh-VEE-truh",
+   "prompt": "leh-Vee-truh",
+   "category": "medication",
+   "status": "first_try",
+   "apply": "always"
+  },
+  {
+   "term": "Hawthorn",
+   "aliases": [],
+   "say_it_like": "HAW-thorn",
+   "prompt": "Haw-thorn",
+   "category": "ingredient",
+   "status": "first_try",
+   "apply": "always"
+  },
+  {
+   "term": "Beetroot",
+   "aliases": [],
+   "say_it_like": "BEET-root",
+   "prompt": "Beet-root",
+   "category": "ingredient",
+   "status": "first_try",
+   "apply": "always"
+  },
+  {
+   "term": "ED",
+   "aliases": [],
+   "case_sensitive": true,
+   "say_it_like": "E. D.",
+   "prompt": "E. D.",
+   "category": "abbreviation",
+   "status": "first_try",
+   "apply": "always"
+  },
+  {
+   "term": "BP",
+   "aliases": [],
+   "case_sensitive": true,
+   "say_it_like": "blood pressure",
+   "prompt": "blood pressure",
+   "category": "abbreviation",
+   "status": "first_try",
+   "apply": "always"
+  },
+  {
+   "term": "GLP-1",
+   "aliases": [
+    "GLP1"
+   ],
+   "case_sensitive": true,
+   "say_it_like": "G. L. P. one",
+   "prompt": "G. L. P. one",
+   "category": "abbreviation",
+   "status": "first_try",
+   "apply": "always"
+  },
+  {
+   "term": "K2",
+   "aliases": [],
+   "case_sensitive": true,
+   "say_it_like": "K two",
+   "prompt": "K two",
+   "category": "abbreviation",
+   "status": "first_try",
+   "apply": "always"
+  },
+  {
+   "term": "FDA",
+   "aliases": [],
+   "case_sensitive": true,
+   "say_it_like": "F. D. A.",
+   "prompt": "F. D. A.",
+   "category": "abbreviation",
+   "status": "first_try",
+   "apply": "always"
+  },
+  {
+   "term": "USA",
+   "aliases": [],
+   "case_sensitive": true,
+   "say_it_like": "U. S. A.",
+   "prompt": "U. S. A.",
+   "category": "abbreviation",
+   "status": "first_try",
+   "apply": "always"
+  },
+  {
+   "term": "Dr.",
+   "aliases": [],
+   "case_sensitive": true,
+   "say_it_like": "Doctor",
+   "prompt": "Doctor",
+   "category": "abbreviation",
+   "status": "first_try",
+   "apply": "always"
+  },
+  {
+   "term": "a.m.",
+   "aliases": [
+    "A.M."
+   ],
+   "say_it_like": "A. M.",
+   "prompt": "A. M.",
+   "category": "abbreviation",
+   "status": "first_try",
+   "apply": "always"
+  },
+  {
+   "term": "garlic",
+   "aliases": [],
+   "say_it_like": "GAR-lick (hard K at the end)",
+   "prompt": "gar-lick",
+   "backup": "gar, lick",
+   "category": "ingredient",
+   "status": "first_try",
+   "apply": "always",
+   "source": "owner decision OD-048 (2026-12-01): not in the guide PDF; added after Seedance mispronounced 'garlic' in 4 of 5 Skeleton SEG01 takes; 2026-12-01 owner FB-000066: 'garlick' came out soft, prompt changed to 'gar-lick'"
+  },
+  {
+   "term": "softgels",
+   "aliases": [
+    "softgel",
+    "soft gels",
+    "soft gel"
+   ],
+   "say_it_like": "SOFT-jelz (soft G, like 'jelly')",
+   "prompt": "soft-jells",
+   "backup": "soft, jells",
+   "category": "product",
+   "status": "first_try",
+   "apply": "always",
+   "source": "owner decision OD-052 (2026-12-01): not in the guide PDF; added after hearing 'softgels' mispronounced in Skeleton SEG03 v5 (FB-000068); owner 2026-12-01 after SEG03 v8: the g was hard, must be soft -> 'soft-jells'",
+   "alias_prompts": {
+    "softgel": "soft-jell",
+    "soft gel": "soft-jell"
+   },
+   "alias_prompts_note": "2026-12-05: singular forms keep the owner's soft-G sound (OD-052) without adding a plural s, so the spoken word matches the script (everwell-black-eli5 L017 'a softgel')"
+  }
+ ],
+ "number_patterns": [
+  {
+   "example": "200mg, 5 MG",
+   "write": "two hundred milligrams, five milligrams"
+  },
+  {
+   "example": "128/79",
+   "write": "one twenty-eight over seventy-nine"
+  },
+  {
+   "example": "250 to 620 (lab numbers)",
+   "write": "two fifty to six twenty"
+  },
+  {
+   "example": "90-day",
+   "write": "ninety-day"
+  },
+  {
+   "example": "1910, 1997",
+   "write": "nineteen-ten, nineteen ninety-seven"
+  },
+  {
+   "example": "68-year-old, 19 kids",
+   "write": "sixty-eight-year-old, nineteen kids"
+  }
+ ]
+}

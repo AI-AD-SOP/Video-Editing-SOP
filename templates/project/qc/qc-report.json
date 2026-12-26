@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "content_sha256": "<sha256 of the exact version reviewed>",
+  "reviewer": {"type": "deterministic | ai | human", "id": "<tool or reviewer>"},
+  "checks": [
+    {"check_id": "QC-script_adherence-1", "category": "script_adherence", "status": "UNVERIFIED",
+     "method": "deterministic", "evidence": [], "notes": "<what was checked and how much was sampled>"}
+  ],
+  "_categories": ["script_adherence", "character_consistency", "voice_consistency", "facial_expressions", "physical_realism",
+                  "wardrobe", "chronology", "product_appearance", "animation_style", "camera_continuity", "audience_engagement",
+                  "shot_pacing", "audio_sync", "visual_artifacts", "technical_properties", "segment_transitions",
+                  "repair_boundaries", "claim_accuracy"],
+  "_rules": "PASS/FAIL need evidence; FAIL needs severity; NOT_APPLICABLE needs a reason; UNVERIFIED is never a pass; do not declare 'overall' unless it matches the computed outcome."
+}

@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "project_id": "synthetic-hearthstone-sunday",
+  "assets": [
+    {
+      "asset_id": "AST_SCRIPT_V1",
+      "type": "script",
+      "path": "inputs/hearthstone-sunday-script.txt",
+      "sha256": "c2b18a516a68ecde37143781b0b9a6f53da82d34e337b7529050b5c377d6d665",
+      "version": 1,
+      "source": "owner",
+      "permission_to_use": "granted",
+      "approval_status": "pending",
+      "purpose": "final locked script",
+      "derived_from": null,
+      "role": null
+    },
+    {
+      "asset_id": "AST_CHARSHEET_V1",
+      "type": "character_sheet",
+      "path": "inputs/SYNTHETIC-character-sheet-placeholder.png",
+      "sha256": "f6c9170cf7ec646a231ad2b1eb6564952470332c36d649d15a292332c827d340",
+      "version": 1,
+      "source": "owner",
+      "permission_to_use": "granted",
+      "approval_status": "approved",
+      "purpose": "SYNTHETIC character sheet placeholder (Maya, Otis) [SYNTHETIC DEMO: approval simulated for demonstration; real projects need owner approval]",
+      "derived_from": null,
+      "role": null
+    },
+    {
+      "asset_id": "AST_PRODUCT_V1",
+      "type": "packaging_image",
+      "path": "inputs/SYNTHETIC-hearthstone-tin-placeholder.png",
+      "sha256": "9063ab16ba9a22bb4df1de67ee79273d6627e88959b5ce776c5b6888c59a44f6",
+      "version": 1,
+      "source": "owner",
+      "permission_to_use": "granted",
+      "approval_status": "approved",
+      "purpose": "SYNTHETIC fictional tea tin placeholder [SYNTHETIC DEMO: approval simulated for demonstration; real projects need owner approval]",
+      "derived_from": null,
+      "role": null
+    }
+  ]
+}

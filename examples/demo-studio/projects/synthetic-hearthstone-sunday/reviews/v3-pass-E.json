@@ -1,0 +1,15 @@
+{
+ "plan_version": 3,
+ "plan_sha256": "ba825d6cb2a822e3badfd9c3f8b06d5dac1a6d5a23599853d4cbe4c153e911ef",
+ "pass": "E",
+ "result": "pass",
+ "findings": [
+  {
+   "ref": "S04 -> S05 fallback must-match",
+   "severity": "MINOR",
+   "issue": "The new fallback must-match list covers wardrobe, identities, positions, cups and light, but not grooming. Maya's loose low bun and Otis's grey stubble and flattened hair are Day 1 states that are neither part of the wardrobe IDs nor part of the identity-preservation lists. A split segment could drift on exactly these.",
+   "evidence": "S04->S05 must match: 'Day 1 wardrobe (WARD_MAYA_D1, WARD_OTIS_D1)', 'identities (AST_CHARSHEET_V1)', ...; S05 grooming: 'hair in a loose low bun' / 'grey stubble, white hair a little flattened on one side'; character variable states: 'hairstyle: bun on Day 1', 'grooming: stubble on Day 1'",
+   "suggestion": "Add 'Day 1 grooming: Maya's loose low bun; Otis's grey stubble' to the S04->S05 must match. Also add 'Otis's fingertips resting on the mug' as the S04 end / S05 start hand state."
+  }
+ ]
+}

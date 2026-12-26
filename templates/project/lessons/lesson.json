@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "lesson_id": "LES-0001",
+  "created_at": "<ISO timestamp>",
+  "source": {"project_id": "<id>", "segment_index": 1, "version_no": 1, "content_sha256": "<sha256>"},
+  "original_instructions_ref": "<brief/plan version used>",
+  "output_evidence": [{"type": "frame", "ref": "<file>", "timecode": "<tc>"}],
+  "owner_feedback_verbatim": "<the owner's exact words>",
+  "defect_classification": {"category": "<QC category>", "severity": "MAJOR", "defect_id": "DEF-0001"},
+  "root_cause_hypothesis": "HYPOTHESIS: <...>",
+  "proposed_repair": "<...>",
+  "actual_repair_result": "<what happened, including failures>",
+  "validation_evidence": [],
+  "scope": "project",
+  "model_ref": null,
+  "prevention_strategy": "<future preflight/QC check, reference strategy, or automated test>",
+  "trigger": ["<when to retrieve this lesson>"],
+  "confidence": "low",
+  "status": "candidate",
+  "superseded_by": null,
+  "linked_rules": ["SOP-xx-yy"],
+  "approval_history": []
+}

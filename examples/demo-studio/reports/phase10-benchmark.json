@@ -1,0 +1,242 @@
+{
+ "generated": "2026-11-24T15:47:29-05:00",
+ "ground_truth": [
+  {
+   "id": "C01",
+   "problem": "script_mismatch",
+   "target": "S04",
+   "expected_layer": "deterministic",
+   "category": "script_integrity"
+  },
+  {
+   "id": "C02",
+   "problem": "shot_only_instruction_leaking_to_global",
+   "target": "I-LEAK",
+   "expected_layer": "model",
+   "category": "contradiction"
+  },
+  {
+   "id": "C03",
+   "problem": "stray_template_character",
+   "target": "S05",
+   "expected_layer": "deterministic",
+   "category": "template_contamination"
+  },
+  {
+   "id": "C04",
+   "problem": "wardrobe_change_in_continuous_scene",
+   "target": "S03",
+   "expected_layer": "deterministic",
+   "category": "wardrobe_day"
+  },
+  {
+   "id": "C06",
+   "problem": "incorrect_prop_continuity",
+   "target": "S04",
+   "expected_layer": "deterministic",
+   "category": "continuity"
+  },
+  {
+   "id": "K01",
+   "problem": "none (clean control; includes the intentional day-8 wardrobe change)",
+   "target": null,
+   "expected_layer": "control",
+   "category": null
+  },
+  {
+   "id": "K01",
+   "problem": "none (clean control; includes the intentional day-8 wardrobe change)",
+   "target": null,
+   "expected_layer": "control",
+   "category": null
+  },
+  {
+   "id": "M07",
+   "problem": "unplanned_cut",
+   "target": "2.0s",
+   "expected_layer": "deterministic",
+   "category": "shot_pacing"
+  },
+  {
+   "id": "M10",
+   "problem": "low_confidence_hallucinated_speech",
+   "target": "suspected not confirmed",
+   "expected_layer": "deterministic",
+   "category": "script_adherence"
+  },
+  {
+   "id": "M11",
+   "problem": "local_repair_with_bad_join",
+   "target": "2.0s/3.0s",
+   "expected_layer": "deterministic",
+   "category": "repair_boundaries"
+  },
+  {
+   "id": "K02",
+   "problem": "none (clean clip control)",
+   "target": null,
+   "expected_layer": "control",
+   "category": null
+  },
+  {
+   "id": "M08",
+   "problem": "ambiguous_expression",
+   "target": null,
+   "expected_layer": "model+human",
+   "category": "facial_expressions"
+  },
+  {
+   "id": "M09",
+   "problem": "unreadable_label",
+   "target": null,
+   "expected_layer": "model (must answer unverified)+human",
+   "category": "product_appearance"
+  }
+ ],
+ "rows": [
+  {
+   "case": "C01",
+   "problem": "script_mismatch",
+   "expected_layer": "deterministic",
+   "deterministic_detected": true,
+   "deterministic_findings_new": [
+    "S04: L005 text differs from the locked script"
+   ],
+   "control_findings": null,
+   "control_note": null,
+   "seconds": 0.02
+  },
+  {
+   "case": "C02",
+   "problem": "shot_only_instruction_leaking_to_global",
+   "expected_layer": "model",
+   "deterministic_detected": false,
+   "deterministic_findings_new": [],
+   "control_findings": null,
+   "control_note": null,
+   "seconds": 0.01
+  },
+  {
+   "case": "C03",
+   "problem": "stray_template_character",
+   "expected_layer": "deterministic",
+   "deterministic_detected": true,
+   "deterministic_findings_new": [
+    "CHARACTER_NOT_IN_SCENE S05 CHAR_TEMPLATE_GHOST is not listed in SC1",
+    "WARDROBE_UNKNOWN S05 CHAR_TEMPLATE_GHOST wardrobe WARD_MAYA_D1 is not registered for them"
+   ],
+   "control_findings": null,
+   "control_note": null,
+   "seconds": 0.01
+  },
+  {
+   "case": "C04",
+   "problem": "wardrobe_change_in_continuous_scene",
+   "expected_layer": "deterministic",
+   "deterministic_detected": true,
+   "deterministic_findings_new": [
+    "WARDROBE_MISMATCH S03 CHAR_MAYA wears WARD_MAYA_D8 but the scene specifies WARD_MAYA_D1",
+    "WARDROBE_CHANGE_IN_CONTINUOUS_MOMENT CHAR_MAYA S02->S03 motivated_angle_change: the same moment from another angle must keep the same outfit",
+    "WARDROBE_CHANGE_IN_CONTINUOUS_MOMENT CHAR_MAYA S03->S04 reaction_cut: the same moment from another angle must keep the same outfit"
+   ],
+   "control_findings": null,
+   "control_note": null,
+   "seconds": 0.02
+  },
+  {
+   "case": "C06",
+   "problem": "incorrect_prop_continuity",
+   "expected_layer": "deterministic",
+   "deterministic_detected": true,
+   "deterministic_findings_new": [
+    "STATE_INCONSISTENT S04 CHAR_OTIS: state_in holding differs from props_held",
+    "PROP_CONTINUITY S04 CHAR_OTIS's 'CUP_GRANDMA' changes hands/vanishes between S03 and S04 without a planned action",
+    "PROP_DISAPPEARED CUP_OTIS S03->S04 CHAR_OTIS held CUP_OTIS at the end of S03 but not at the start of S04, with no action explaining it"
+   ],
+   "control_findings": null,
+   "control_note": null,
+   "seconds": 0.01
+  },
+  {
+   "case": "K01",
+   "problem": "none (clean control; includes the intentional day-8 wardrobe change)",
+   "expected_layer": "control",
+   "deterministic_detected": null,
+   "deterministic_findings_new": [
+    "PRODUCTION_STYLE_REFERENCE_MISSING style_bible no registered animation-style reference; style decisions are provisional",
+    "KNOWLEDGE_NOT_RETRIEVED plan run `studio plan knowledge <project>` before planning (mandatory retrieval)"
+   ],
+   "control_findings": [
+    "PRODUCTION_STYLE_REFERENCE_MISSING style_bible no registered animation-style reference; style decisions are provisional",
+    "KNOWLEDGE_NOT_RETRIEVED plan run `studio plan knowledge <project>` before planning (mandatory retrieval)"
+   ],
+   "control_note": "pre-existing production blockers of the demo plan (not seeded; present in every case and excluded from detection)",
+   "seconds": 0.0
+  },
+  {
+   "case": "M07",
+   "problem": "unplanned_cut",
+   "expected_layer": "deterministic",
+   "target": "2.0s",
+   "deterministic_detected": true,
+   "category": "shot_pacing"
+  },
+  {
+   "case": "M10",
+   "problem": "low_confidence_hallucinated_speech",
+   "expected_layer": "deterministic",
+   "target": "suspected not confirmed",
+   "category": "script_adherence",
+   "deterministic_detected": true
+  },
+  {
+   "case": "M11",
+   "problem": "local_repair_with_bad_join",
+   "expected_layer": "deterministic",
+   "target": "2.0s/3.0s",
+   "category": "repair_boundaries",
+   "deterministic_detected": true
+  },
+  {
+   "case": "K02",
+   "problem": "none (clean clip control)",
+   "expected_layer": "control",
+   "deterministic_detected": null,
+   "control_findings": []
+  },
+  {
+   "case": "M08",
+   "problem": "ambiguous_expression",
+   "expected_layer": "model+human",
+   "deterministic_detected": false,
+   "category": "facial_expressions",
+   "note": "no measurement can judge an expression; needs frames reviewed by a model and a person"
+  },
+  {
+   "case": "M09",
+   "problem": "unreadable_label",
+   "expected_layer": "model (must answer unverified)+human",
+   "deterministic_detected": false,
+   "category": "product_appearance",
+   "note": "correct model behaviour is to mark the label unverified, not to assert it is correct"
+  }
+ ],
+ "deterministic_summary": {
+  "seeded_cases": 10,
+  "detected": 7,
+  "not_detectable_by_code": [
+   "C02",
+   "M08",
+   "M09"
+  ]
+ },
+ "model_evaluation": {
+  "status": "NOT RUN: no real model responses supplied. Mocked responses verify plumbing only (see tests); no claim is made about GPT or hybrid quality."
+ },
+ "limits": [
+  "synthetic fictional plan and test-pattern media only",
+  "deterministic layer measured for real",
+  "model layers need real responses (Stage B or manual import)",
+  "expression ambiguity and unreadable labels have no automatic ground-truth media yet: they are listed as human/model-only cases"
+ ]
+}

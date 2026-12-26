@@ -1,0 +1,15 @@
+{
+ "plan_version": 2,
+ "plan_sha256": "2f4bfa8b0ed0c05f3600487bcb61d505b125e219dea281f4976d4607715a8ade",
+ "pass": "C",
+ "result": "pass",
+ "findings": [
+  {
+   "ref": "S02, S05, S13, S14 (stale boundary fields)",
+   "severity": "MINOR",
+   "issue": "Several boundary-contract fields still hold v1 values that contradict the corrected camera and transition fields. The compiler builds briefs from the camera block and the transitions table, not from these fields, so no generator will see them. The rendered plan the owner inspects is still internally inconsistent.",
+   "evidence": "S02 camera relationship: 'wide from the back-right corner' vs angle 'front-right of the room'; S05/S14 camera relationship: 'side two-shot' vs angle 'three-quarter diagonal'; S13 transition to next: 'continuity_extension' vs transitions table 'time_jump ... own planned first frame'",
+   "suggestion": "Update the four fields to match ('wide from the front-right, facing the back wall'; 'three-quarter diagonal two-shot'; S13 'time_jump'). Consider adding a deterministic check that boundary.transition_to_next equals the transitions-table kind."
+  }
+ ]
+}

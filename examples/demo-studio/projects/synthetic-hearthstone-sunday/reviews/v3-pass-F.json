@@ -1,0 +1,29 @@
+{
+ "plan_version": 3,
+ "plan_sha256": "ba825d6cb2a822e3badfd9c3f8b06d5dac1a6d5a23599853d4cbe4c153e911ef",
+ "pass": "F",
+ "result": "pass",
+ "findings": [
+  {
+   "ref": "S10 -> S11 (SEG02 fallback split)",
+   "severity": "MINOR",
+   "issue": "The SEG02 fallback split at S10 -> S11 is now recorded, but that transition still has no must-match or may-change list. The S04 -> S05 fallback got one. If the split is used, the second request (S11-S13) would start without a boundary plan across a location change, while the tin moves from Maya's hands to the counter and both characters change position.",
+   "evidence": "SEG02 rationale: 'owner-approved split at S10 -> S11'; transitions S10->S11 must_match: [], may_change: []; S11 intentional changes: location, Otis at the counter, TIN_NEW on the counter",
+   "suggestion": "Pre-write must match (Day 8 wardrobe and grooming, identities, screen sides Maya left / Otis right, kitchen layout identical to Day 1, the tin per AST_PRODUCT_V1) and may change (location porch -> kitchen, positions now at the counter, the tin now on the counter label toward camera, light: bright kitchen window light)."
+  },
+  {
+   "ref": "SEG02, SEG03 briefs (shot-only scoping side effect)",
+   "severity": "MINOR",
+   "issue": "The new scoping fixes the v2 MAJOR but has a small side effect. An instruction that applies everywhere but is missing from one shot is now labelled as shot-only. In SEG02, S12 (hands insert) has no identity or Day 8 wardrobe line, so these become 'S09 only', 'S10 only', 'S11 only', 'S13 only', and the whole-segment list says '(none beyond per-shot items)'. In SEG03, identity becomes 'S14 only' although both characters are visible (soft) in S15. The rules still appear in 'Wardrobe now', 'Characters and identity' and the style rules, so the risk is low. But 'only' tells the model the rule is exclusive, which slightly contradicts those sections and weakens how the critical lesson LES-000001 is restated.",
+   "evidence": "SEG02 brief: 'S09 only — critical: Day 8 wardrobe: ...'; 'S09 only — critical: Maya and Otis must match AST_CHARSHEET_V1 exactly'; 'Critical instructions (whole segment) - (none beyond per-shot items)'. SEG03 brief: 'S14 only — critical: Maya and Otis must match AST_CHARSHEET_V1 exactly'; S15 has no identity line.",
+   "suggestion": "Plan fix: add the Day 8 wardrobe line to S12's critical instructions (the cuff is visible), and add the identity line to S15, so both are promoted to whole-segment. Optional tooling fix for the main session: label per-shot items 'S09:' instead of 'S09 only', or never demote identity and wardrobe items to shot scope."
+  },
+  {
+   "ref": "S14 product flag",
+   "severity": "MINOR",
+   "issue": "The new tin is visible in S14 ('at the front-right corner of the table, label to camera') and is on the S13 -> S14 must-match list, but S14 has product.appears false, AST_PRODUCT_V1 is not in its essential refs, and nothing about the tin appears on the S14 line of the SEG03 brief. Single-request SEG03 still gets the product reference and rules at segment level because of S15, so this is unlikely to hurt generation. It could, however, leave S14's tin outside product QC and claim checks.",
+   "evidence": "S14 props visible: 'the new tin at the front-right corner of the table, label to camera'; S14 product: {'appears': false, 'asset_ids': []}; S14 essential refs: ['AST_CHARSHEET_V1']; S13->S14 must match: 'the new tin at the front-right corner of the table'",
+   "suggestion": "Set S14 product.appears true with AST_PRODUCT_V1, add 'the new tin matches AST_PRODUCT_V1; no label redesign' to S14, and add 'tin recognisable, label toward camera' to its QC criteria. The tin stays a static background prop; no action syncs to the brand words."
+  }
+ ]
+}

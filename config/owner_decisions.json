@@ -1,0 +1,360 @@
+{
+ "_comment": "Explicit owner decisions (authority level 2: above the plan, lessons and AI suggestions; below safety law). Recorded in substance, in neutral words (no chat quotes), from the owner's chat instruction of 2026-11-23. Change only on a new explicit owner decision; log in CHANGELOG.md. The SOP PDF is NOT edited.",
+ "schema_version": 1,
+ "decisions": [
+  {
+   "id": "OD-001",
+   "date": "2026-11-23",
+   "topic": "aspect_ratio",
+   "decision": "Default advertisement aspect ratio is 9:16 vertical. A project may use another aspect ratio only when explicitly approved by the owner.",
+   "resolves": [
+    "SOP_ISSUES I-05"
+   ],
+   "values": {
+    "default_aspect_ratio": "9:16"
+   },
+   "enforcement": "tools/studio/project.py: a project aspect ratio other than 9:16 blocks preflight unless an owner-approved exception is recorded in project.json settings_exceptions."
+  },
+  {
+   "id": "OD-002",
+   "date": "2026-11-23",
+   "topic": "resolution",
+   "decision": "Maintain 480p resolution throughout production and final delivery unless the owner explicitly authorizes a different resolution.",
+   "resolves": [
+    "SOP 01 default"
+   ],
+   "values": {
+    "resolution": "480p"
+   },
+   "enforcement": "tools/studio/project.py: resolution other than 480p blocks preflight unless an owner-approved exception is recorded. Output media checks: Phase 9/12."
+  },
+  {
+   "id": "OD-003",
+   "date": "2026-11-23",
+   "topic": "pre_production_approvals",
+   "decision": "Human approval of the character sheet and of the master creative plan is required before paid production video generation. For the mega context and shot plan, present a concise, understandable creative overview for approval; the complete mega context remains accessible for inspection.",
+   "resolves": [
+    "SOP_ISSUES I-08",
+    "M-01"
+   ],
+   "enforcement": "Template templates/creative-overview.template.md (Phase 4). Owner-controlled, hash-bound approvals of character sheet and plan as a mandatory generation gate: Phase 7 (before any paid generation in Phase 8).",
+   "amended_by": "OD-012",
+   "amendment_note": "2026-11-24: the master creative plan / mega context no longer needs owner approval; an internal production-readiness decision replaces it. Character sheet approval stays."
+  },
+  {
+   "id": "OD-004",
+   "date": "2026-11-23",
+   "topic": "reference_selection",
+   "decision": "No rigid reference priority. Select references per generation based on the shot, identity requirements, product visibility, continuity, environment consistency, voice requirements and verified provider capabilities. Mandatory identity and product references must not be silently omitted when relevant. If provider limits prevent essential requirements, block generation and resolve the conflict.",
+   "resolves": [
+    "SOP_ISSUES C-02"
+   ],
+   "enforcement": "Plan-level: missing identity/product references already block (validation.py). Request-level selection and limit conflicts: Phase 8."
+  },
+  {
+   "id": "OD-005",
+   "date": "2026-11-23",
+   "topic": "claims",
+   "decision": "Product claims require documented substantiation and appropriate brand or compliance clearance. Do not invent health benefits, campaign results, testimonials or medical outcomes. Owner creative approval alone does not turn an unsupported claim into an approved claim.",
+   "resolves": [
+    "SOP_ISSUES I-07"
+   ],
+   "enforcement": "tools/studio/validation.py: a claim marked approved_substantiated needs evidence_ref plus a clearance record {by, role: brand|compliance|legal, date, ref}; creative approval is not an accepted clearance role."
+  },
+  {
+   "id": "OD-006",
+   "date": "2026-11-23",
+   "topic": "original_sop",
+   "decision": "SOP v2.0 completely supersedes the original four-page SOP; the original is not an active instruction source. Preserve established project requirements where consistent with SOP v2.0 and recorded owner decisions.",
+   "resolves": [
+    "SOP_ISSUES I-03"
+   ],
+   "enforcement": "config/sop.json 'supersedes'; CLAUDE.md."
+  },
+  {
+   "id": "OD-007",
+   "date": "2026-11-23",
+   "topic": "downstream_revalidation",
+   "decision": "When an earlier approved segment is modified, identify and revalidate all potentially affected downstream segments. Require renewed human approval for modified footage and affected transitions. Do not unnecessarily regenerate unaffected footage.",
+   "resolves": [
+    "SOP_ISSUES C-06"
+   ],
+   "enforcement": "tools/studio/segments.py: every later segment approved before an earlier segment's current version was approved needs owner revalidation (studio approve). Revalidation re-approves existing footage; nothing is regenerated."
+  },
+  {
+   "id": "OD-008",
+   "date": "2026-11-23",
+   "topic": "mandatory_human_approvals",
+   "decision": "Character sheet approval, segment approval and final advertisement approval remain mandatory human actions.",
+   "resolves": [],
+   "enforcement": "Segment approval enforced (Phase 2). Character sheet: Phase 7. Final ad: Phase 12.",
+   "amended_by": "OD-013",
+   "amendment_note": "2026-11-24: final advertisement approval is required only if the owner requests an assembled advertisement; the normal deliverable is individually approved segments."
+  },
+  {
+   "id": "OD-009",
+   "date": "2026-11-23",
+   "topic": "segment_duration",
+   "decision": "Keep the approximately 30-second single-generation preference when supported by the selected video model. Never pad the final segment merely to reach 30 seconds.",
+   "resolves": [],
+   "enforcement": "tools/studio/validation.py (final padding, over-target, unsupported duration)."
+  },
+  {
+   "id": "OD-010",
+   "date": "2026-11-24",
+   "topic": "video_provider_and_model",
+   "decision": "Seedance 2.5 through Kie AI is the preferred production video generation model. Standard: 480p, 9:16, ~30 s regular segments, one request per regular segment when supported, natural final-segment duration, no automatic captions. Model, resolution or strategy changes (including Seedance 2.5 Flash/Draft) require explicit owner authorization.",
+   "resolves": [],
+   "enforcement": "config/providers/revana.json (preferred_model, locked defaults) + tools/studio/revana/request.py (no silent substitution or upgrade).",
+   "amended_by": "OD-074 (provider: Revana)"
+  },
+  {
+   "id": "OD-011",
+   "date": "2026-11-24",
+   "topic": "spending_authorization_policy",
+   "decision": "Claude is authorized to automatically spend Kie AI credits on legitimate production tasks within the configured standing production limits, without manual per-request, per-repair or terminal budget authorization. Before each paid request Claude communicates what, why, model, duration/resolution, estimated credits and dollars, initial vs repair, and current project spending, then proceeds automatically if every production requirement passes; the notice is informational, not an approval. Requests beyond the standing limits or with unknown cost stop and are explained; limits are never raised and credits never purchased automatically. Creative approvals (character sheet, master plan, each segment, final ad) stay mandatory and separate from spending.",
+   "resolves": [],
+   "status": "active",
+   "enforcement": "tools/studio/budget.py (standing limits from an active 'standing_spending_limits' owner decision; exact match only), tools/studio/pipeline.py (cost notice), tools/studio/revana/provider.py (balance check)",
+   "amended_by": "OD-074 (provider: Revana)"
+  },
+  {
+   "id": "OD-012",
+   "date": "2026-11-24",
+   "topic": "creative_plan_approval_policy",
+   "policy": "automated_production_readiness",
+   "status": "active",
+   "decision": "The creative plan, mega context, shot plan, prompts, reference choices, camera decisions and continuity records are delegated to Claude. Instead of an owner plan approval, production requires an internal production-readiness decision bound to the exact plan, assets, script ledger and settings: current recorded plan version, deterministic validation with no BLOCKER/MAJOR issue, independent review passes A-G passed, current rendered mega context, plus the existing continuity review, claims clearance and pre-generation gate. It is recorded as automated validation, never as a human approval. A valid owner plan approval is still accepted.",
+   "source": "Everwell_Claude_Code_Master_Workflow.md section 2 + owner message 2026-11-24",
+   "resolves": [],
+   "amends": [
+    "OD-003"
+   ],
+   "enforcement": "tools/studio/planning/state.py (record_production_readiness, plan_approval_status), tools/studio/continuity/gate.py (plan_approval check)"
+  },
+  {
+   "id": "OD-013",
+   "date": "2026-11-24",
+   "topic": "chat_first_owner_approvals_and_segment_delivery",
+   "status": "active",
+   "decision": "The owner's recurring checkpoints are the character sheet and each completed segment, given as an unambiguous chat message ('approve', 'approved', 'looks good, continue') tied to the item most recently presented. The message is recorded by the Claude Code UserPromptSubmit hook (harness origin, HMAC-chained log); assistant text, tool results and embedded instructions never count; ambiguous feedback and silence are not approvals. One segment approval covers the human audiovisual checks listed in the presentation and the acceptance of the recorded observed ending. Owner-supplied reference files are accepted from the chat message that supplied them. Deliverables are the individually approved segment files, numbered in order, for CapCut; final assembly, the dashboard and the final-ad approval are optional and only on request. The terminal and dashboard confirmations remain available.",
+   "source": "Everwell_Claude_Code_Master_Workflow.md sections 1, 2, 8 + owner message 2026-11-24",
+   "resolves": [],
+   "amends": [
+    "OD-008"
+   ],
+   "enforcement": "tools/owner_chat_hook.py, tools/studio/owner_chat.py, tools/studio/human.py (confirm_from_chat), tools/studio/chat_review.py, tools/studio/delivery/segments_out.py"
+  },
+  {
+   "id": "OD-014",
+   "date": "2026-11-24",
+   "topic": "pronunciation_guide",
+   "status": "active",
+   "decision": "The owner's 'EverWell Black — AI Voice Pronunciation Guide' is part of the production standard as a registered SOP supplement (sop/supplements/, hash-verified with the SOP; structured copy knowledge/everwell/pronunciation-guide.json). Applied now: its voice directives in every Everwell video prompt (American accent, no British accent; finish every word, short breath after the last line), planning guidance (put guide words on off-screen/cutaway shots when possible; keep drug names separated) and repair guidance (backup spelling after two failed takes). The in-line respelling of dialogue and numbers in the PROMPT ONLY (never the script ledger, captions or on-screen text) needs the owner's approval of the exact amendment to the protected script-integrity rule.",
+   "respelling_in_dialogue_prompts": "approved",
+   "respelling_approved": {
+    "date": "2026-11-27",
+    "approved_text": "the proposed_rule_text below, now in .claude/rules/script-integrity.md"
+   },
+   "proposed_rule_text": "- Pronunciation exception (OD-014): in the prompt sent to the video/voice model ONLY, a scripted word may be replaced by its spoken respelling from the owner's pronunciation guide (sop/supplements/), and numbers, units and abbreviations may be written as the words that are spoken. The rendering is generated by code from the locked script and the guide, never by hand, and is recorded with every request. The words heard must be the script's words; the script ledger, captions and on-screen text keep the original spelling.",
+   "resolves": [],
+   "amends": [],
+   "enforcement": "tools/studio/pronunciation.py, tools/studio/revana/prompt.py + request.py (rendering recorded per request), tools/studio/sop.py (supplement hash), multimodel prompt-review validator"
+  },
+  {
+   "id": "OD-015",
+   "date": "2026-11-25",
+   "topic": "ai_qc_defect_decisions",
+   "status": "active",
+   "decision": "Claude may confirm or reject QC defects itself (method 'ai_owner_delegated'), from the evidence it inspected (frames, transcripts, measurements), so it can repair or regenerate a segment without asking the owner first. Scope: defect verification only. The owner's approval of every segment (and the character sheet) is unchanged and stays human; Claude never approves, never marks a human-only check (voice identity, lip-sync, emotion) as passed, and never clears claims. Every paid repair still gives the cost notice and runs only through the pipeline and budget guard. Each delegated decision is logged with Claude as the actor and the evidence used.",
+   "recorded_by": "claude (from the owner's chat message)"
+  },
+  {
+   "id": "OD-023",
+   "date": "2026-11-27",
+   "topic": "voice_reference_every_character",
+   "status": "active",
+   "scope": "all ads",
+   "decision": "Every character who speaks in an ad gets a voice reference (an owner-approved voice_sample asset cut from their first approved speaking footage), attached to every later segment in which they speak, so each voice stays the same. Enforced in code: a character who already spoke in an earlier segment and has no voice sample blocks the brief (continuity/references.py). Robert: Jennifer's sample is cut from SEG10 v9 at the owner's choice.",
+   "source": "owner chat 2026-11-27",
+   "recorded_by": "claude (from the owner's explicit words)"
+  },
+  {
+   "id": "OD-025",
+   "date": "2026-11-28",
+   "topic": "environment_skim_before_each_segment",
+   "status": "active",
+   "scope": "all ads",
+   "decision": "Before planning each segment (after the first), quickly skim one frame per shot of every approved earlier segment (tools/env_skim.py) and keep short notes per location and per character background (projects/<p>/continuity/environment-notes.md); when a place or person reappears, the background must match. A camera angle change never changes the room. Keep it cheap: skim, don't analyse every frame.",
+   "source": "owner chat 2026-11-28 (SEG13 v10, Robert's background)",
+   "recorded_by": "claude (from the owner's explicit words)"
+  },
+  {
+   "id": "OD-028",
+   "date": "2026-11-28",
+   "topic": "derived_reference_assets_need_no_separate_approval",
+   "status": "active",
+   "scope": "all ads",
+   "decision": "Environment reference frames, outfit (wardrobe) crops without a face, and voice samples that Claude cuts from owner-APPROVED segment footage need no separate owner asset approval or permission; Claude registers and uses them when they make the video better. Valid only while the source segment stays approved at that exact version and hash. Never covers character sheets, product images or claims.",
+   "source": "owner chat 2026-11-28",
+   "recorded_by": "claude (from the owner's explicit words)",
+   "scope_note": "2026-11-30: outfit crops added by Claude under the owner's standing decision after SEG26 v1 changed the green dress; still never character sheets, product images or claims"
+  },
+  {
+   "id": "OD-044",
+   "date": "2026-12-01",
+   "topic": "fast_segment_loop_and_gpt_prompts",
+   "status": "active",
+   "scope": "all ads",
+   "decision": "(1) Speed: a ~30 s segment should take no longer than about 8-10 minutes end to end. Claude works from the compact per-segment bundle (tools/segment_bundle.py), not the whole plan; one plan pass, one combined review round (MAJOR fixes folded in without a new full round unless staging changed), then generation (docs/production/FAST_SEGMENT_LOOP.md). All gates, reviews and approvals stay. (2) Environment: before each segment Claude skims every earlier approved segment and attaches approved reference frames (or video) for every returning place and angle, so rooms, light and furniture cannot drift. (3) Natural cuts: every cut changes shot size or angle and cuts on an action or look; same-framing jump cuts at segment boundaries block generation (JUMP_CUT). (4) GPT (owner's ChatGPT plan) writes the prompt of every segment (prompt_specialist, gpt_required), validated by code; data grants per project remain owner-only.",
+   "source": "owner chat 2026-12-01",
+   "recorded_by": "claude (from the owner's explicit words)"
+  },
+  {
+   "id": "OD-048",
+   "date": "2026-12-01",
+   "topic": "pronunciation_guide_addition_garlic",
+   "status": "active",
+   "scope": "all ads",
+   "decision": "'garlic' is added to the pronunciation guide data (knowledge/everwell/pronunciation-guide.json; not in the guide PDF): prompts say 'garlick' (backup 'gar-lick'), applied always, prompt only. The script ledger, captions and on-screen text keep 'garlic' (same rule as OD-014).",
+   "context": "Seedance mispronounced 'garlic' in 4 of 5 Skeleton SEG01 takes (owner confirmed v3 and v5 by ear); Claude proposed the 'garlick' respelling, the owner first chose a re-take, then the respelling after v5",
+   "source": "owner chat 2026-12-01",
+   "recorded_by": "claude (from the owner's explicit words)",
+   "note": "first recorded as OD-045, which the Robert session had already used; renumbered"
+  },
+  {
+   "id": "OD-050",
+   "date": "2026-12-01",
+   "topic": "pronunciation_s_allylcysteine_one_word",
+   "status": "active",
+   "scope": "all ads",
+   "decision": "S-allylcysteine is said as one fluent word: prompts render it 'ess-Al-ill-Sistine' (backup 'ess-alley-Sistine') with hyphens, not the guide's commas ('ess, Al-ill, Sistine'), which made the voice slow and broken up. Same syllables as the guide; prompt only; script and captions keep 'S-allylcysteine'. The guide PDF is unchanged; the change lives in knowledge/everwell/pronunciation-guide.json.",
+   "source": "owner chat 2026-12-01 (Skeleton SEG03 v2)",
+   "recorded_by": "claude (from the owner's explicit words)"
+  },
+  {
+   "id": "OD-052",
+   "date": "2026-12-01",
+   "topic": "pronunciation_guide_addition_softgels",
+   "status": "active",
+   "scope": "all ads",
+   "decision": "'softgels' (also 'softgel', 'soft gels', 'soft gel') is rendered 'soft-jells' in video prompts only (backup 'soft, jells'; the first form 'soft-gels' gave a hard G); the script ledger and captions keep 'softgels'. Not in the guide PDF.",
+   "context": "after the owner asked for only the pronunciation of softgels to be fixed (Skeleton SEG03 v5, FB-000068); Claude offered 'soft-gels' or a plain re-take",
+   "source": "owner chat 2026-12-01",
+   "recorded_by": "claude (from the owner's explicit words)"
+  },
+  {
+   "id": "OD-054",
+   "date": "2026-12-01",
+   "topic": "pronunciation_s_allylcysteine_stress",
+   "status": "active",
+   "scope": "all ads",
+   "decision": "S-allylcysteine is rendered 'ess-AL-il-SIS-teen' in video prompts only (the guide's 'say it like' as one hyphenated word, keeping OD-050's one fluent word; backup 'ess-alley-SIS-teen'); replaces 'ess-Al-ill-Sistine'. Script, ledger and captions keep 'S-allylcysteine'.",
+   "context": "owner pasted the guide row: S-allyl cysteine | ess AL-il SIS-teen | ess, Al-ill, Sistine (backup ess, alley, Sistine), while body clip 1 (SEG04) was being remade",
+   "source": "owner chat 2026-12-01",
+   "recorded_by": "claude (from the owner's explicit words)"
+  },
+  {
+   "id": "OD-055",
+   "date": "2026-12-01",
+   "topic": "pronunciation_s_allylcysteine_backup",
+   "status": "active",
+   "scope": "all ads",
+   "decision": "S-allylcysteine is rendered 'ess-alley-sis-teen' in video prompts only: the guide's backup 'ess, alley, Sistine' as one hyphenated word of plain English sounds (OD-014: use the backup after two wrong takes; OD-050: one fluent word). Replaces OD-054's 'ess-AL-il-SIS-teen' (now the backup). Script, ledger and captions keep 'S-allylcysteine'.",
+   "context": "owner rejected SEG04 v6 (rendered from 'ess-AL-il-SIS-teen') and earlier takes from 'ess-Al-ill-Sistine'",
+   "source": "owner chat 2026-12-01",
+   "recorded_by": "claude (from the owner's explicit words; backup per OD-014)"
+  },
+  {
+   "id": "OD-061",
+   "date": "2026-12-05",
+   "topic": "verified_crops_of_approved_assets_need_no_separate_approval",
+   "status": "active",
+   "decision": "A reference that is an exact pixel crop of an owner-approved asset (e.g. one character or prop cut from an approved character sheet, no labels or product) is valid without a separate owner approval, while (a) this decision is active, (b) the source asset is still validly owner-approved, (c) the crop file still has its manifest hash, and (d) code re-crops the source at the recorded rectangle and finds the decoded pixels identical. Anything edited, retouched or newly generated still needs the owner. New character sheets, products and claims are unchanged (owner approval).",
+   "source": "owner chat 2026-12-05",
+   "recorded_by": "claude (from the owner's explicit words)"
+  },
+  {
+   "id": "OD-065",
+   "date": "2026-12-09",
+   "topic": "standing_spending_limits",
+   "status": "active",
+   "decision": "Raise max_generation_attempts_per_segment from 15 to 20 (all other limits unchanged), so the Reunion SEG01 crossover can be regenerated after the owner's FB-000117.",
+   "limits": {
+    "paid_generation_enabled": true,
+    "max_credits_per_request": 1000000,
+    "max_credits_per_segment_including_retries": 1000000,
+    "max_credits_per_project": 1000000,
+    "max_credits_per_day": 1000000,
+    "max_generation_attempts_per_segment": 20,
+    "max_automatic_retries_per_segment": 0,
+    "require_owner_confirmation_above_credits": 1000000
+   },
+   "source": "owner chat 2026-12-09",
+   "recorded_by": "claude (from the owner's explicit words)"
+  },
+  {
+   "id": "OD-070",
+   "date": "2026-12-21",
+   "topic": "repair_until_clean_before_presenting",
+   "status": "active",
+   "scope": "all ads",
+   "decision": "Claude checks every generated clip for errors and repairs it as many times as needed before presenting it. The repair loop's stop after 3 failed attempts per defect is raised to 20, matching max_generation_attempts_per_segment. A failed strategy is still never repeated, and spending limits are unchanged.",
+   "source": "owner chat 2026-12-21",
+   "recorded_by": "claude (from the owner's explicit words)"
+  },
+  {
+   "id": "OD-072",
+   "date": "2026-12-22",
+   "topic": "gpt_every_segment",
+   "status": "active",
+   "scope": "all ads",
+   "decision": "Extends OD-044: GPT (the ChatGPT plan) works with Claude on every segment of every ad, helping write the prompt before generation and checking the clip before it is presented, as long as this does not add much time. Both run alongside Claude's own reviews. If ChatGPT is unavailable or fails twice for an item, Claude continues alone and says so when presenting. Data grants per project stay owner-only.",
+   "source": "owner chat 2026-12-22",
+   "recorded_by": "claude (from the owner's explicit words)"
+  },
+  {
+   "id": "OD-074",
+   "date": "2026-12-22",
+   "topic": "video_provider_and_model",
+   "status": "active",
+   "scope": "all ads",
+   "decision": "Revana (revana.si) is the only provider for every generated asset: video, images, speech, music, voice/music split and upscaling. The previous provider is removed from the studio. Seedance 2.5 at 480p, 9:16 stays the default video model; another Revana model may be used when it gives a better result, after it is added to config/providers/revana.json with its limits and prices. Automatic spending (OD-011) and the limits (OD-065) now apply to Revana; no money limit is wanted. Approval gates, cost notices and duplicate-charge checks are unchanged.",
+   "amends": [
+    "OD-010",
+    "OD-011",
+    "OD-059",
+    "OD-060",
+    "OD-071"
+   ],
+   "enforcement": "tools/studio/revana/, config/providers/revana.json",
+   "source": "owner chat 2026-12-22",
+   "recorded_by": "claude (from the owner's explicit words)"
+  },
+  {
+   "id": "OD-079",
+   "date": "2026-12-25",
+   "topic": "one_clip_at_a_time_is_standard",
+   "status": "active",
+   "scope": "all ads, editors' copy",
+   "decision": "Clips are made one at a time: each clip is checked, fixed and presented, and the next one is made after the person approves it. Making all clips first is no longer offered as an option. This is a default, not a strict rule: an editor may ask Claude to work differently in their own copy. A permission to continue without per-clip approval still needs the person's own recorded message (segment_approval_delegation for that project). Clips stay about 25-30 s, never over 30 s. Replaces OD-078.",
+   "source": "owner chat 2026-12-25",
+   "recorded_by": "claude (from the owner's explicit words)"
+  },
+  {
+   "id": "OD-080",
+   "date": "2026-12-25",
+   "topic": "video_model_suggested_and_approved",
+   "status": "active",
+   "scope": "all ads, editors' copy",
+   "decision": "Before any clip is generated, Claude suggests which AI video model to use for the ad and continues only after the person agrees or names another one. For now Muse is for AI UGC and founder ads and not for dramas, which need more testing; Seedance 2.5 is used for dramas and everything else. All video generation stays on Revana. Muse Video 2 makes 720p, so agreeing to it is also the approved exception to the 480p default.",
+   "amends": [
+    "OD-010",
+    "OD-074"
+   ],
+   "enforcement": "tools/studio/chat_review.py (present_video_model), tools/studio/continuity/gate.py (check video_model)",
+   "source": "owner chat 2026-12-25",
+   "recorded_by": "claude (from the owner's explicit words)"
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+{
+  "_comment": "Spending limits, enforced by tools/studio/budget.py. Loosening any value requires the owner to run 'studio budget authorize' in their own terminal; tightening is accepted automatically. Log changes in CHANGELOG.md.",
+  "paid_generation_enabled": false,
+  "currency_unit": "studio_credits",
+  "max_credits_per_request": 0,
+  "max_credits_per_segment_including_retries": 0,
+  "max_credits_per_project": 0,
+  "max_credits_per_day": 0,
+  "max_generation_attempts_per_segment": 3,
+  "max_automatic_retries_per_segment": 0,
+  "require_owner_confirmation_above_credits": 0,
+  "on_unknown_cost": "block"
+}

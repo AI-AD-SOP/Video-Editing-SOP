@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "project_id": "<project-id>",
+  "assets": [
+    {"asset_id": "AST_SCRIPT_V1", "type": "script", "path": "inputs/<script file>", "sha256": "<sha256>", "version": 1,
+     "source": "owner", "permission_to_use": "granted", "approval_status": "approved", "purpose": "locked final script",
+     "derived_from": null},
+    {"asset_id": "AST_STYLE_REF_V1", "type": "style_reference_video", "path": "inputs/<reference video>", "sha256": "<sha256>",
+     "version": 1, "source": "owner", "permission_to_use": "unknown", "approval_status": "pending",
+     "purpose": "animation and visual style ONLY (not story, product, characters, dialogue, branding or shots)",
+     "derived_from": null},
+    {"asset_id": "AST_PACKAGING_V1", "type": "packaging_image", "path": "inputs/<packaging image>", "sha256": "<sha256>",
+     "version": 1, "source": "owner", "permission_to_use": "unknown", "approval_status": "pending",
+     "purpose": "exact current Everwell Black Garlic packaging reference", "derived_from": null}
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "_comment": "Registry of the official SOP. tools/studio/sop.py verifies the file against this hash; paid generation is blocked if it is missing or changed. Update only with owner approval (log in CHANGELOG.md).",
+  "schema_version": 1,
+  "active": {
+    "sop_id": "everwell-production-sop",
+    "title": "Everwell Black Garlic | AI video production SOP",
+    "version": "2.0",
+    "path": "sop/Everwell_AI_Video_Production_SOP_v2.pdf",
+    "format": "pdf",
+    "pages": 16,
+    "sha256": "e779f955eb0eb0f7f101a2099009e9e3231f172f29ea91aa3a25e569f990482d",
+    "size_bytes": 128570,
+    "internal_recommended_path": "sop/everwell-production-sop.md",
+    "path_resolution": "The SOP (Sections 02 and 15) recommends sop/everwell-production-sop.md and allows paths to vary. The owner supplied a PDF under a different name. 'everwell-production-sop' is the logical ID; this registry maps it to the actual file. No second copy is kept.",
+    "document_status_text": "Proposed replacement standard; adopt after owner review",
+    "adopted": true,
+    "adopted_on": "2026-11-23",
+    "adopted_by": "owner ",
+    "supersedes": "Original four-page 'Raw Editing SOP' (never stored in this repository)"
+  },
+  "supplements": [
+    {
+      "id": "everwell-voice-pronunciation-guide",
+      "title": "EverWell Black — AI Voice Pronunciation Guide",
+      "path": "sop/supplements/EverWell_Black_AI_Voice_Pronunciation_Guide.pdf",
+      "format": "pdf",
+      "pages": 5,
+      "sha256": "d2e4a2e2f1bc9c24d243d4210e6b6743bada354547ed2c33437e4d6e3f5ad1c4",
+      "size_bytes": 168285,
+      "adopted": true,
+      "adopted_on": "2026-11-24",
+      "adopted_by": "owner ",
+      "structured_copy": "knowledge/everwell/pronunciation-guide.json",
+      "owner_decision": "OD-014",
+      "note": "Supplement to the official SOP; the SOP PDF itself is unchanged (byte-identical). Verified with the SOP on every `studio sop verify`."
+    }
+  ]
+}

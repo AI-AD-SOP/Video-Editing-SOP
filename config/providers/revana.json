@@ -1,0 +1,558 @@
+{
+ "_comment": "Revana capability + pricing registry (OD-071). Values read from revana.si docs, openapi.json and models.json on verified_on. Prices are kept in the ledger's unit (1 credit = $0.005), so all ads add up in one ledger: $0.09/s is 18 credits/s. Field names are the studio's shared internal names; tools/studio/revana.py translates them to Revana's. Never edit to loosen a limit without re-reading the source.",
+ "schema_version": 1,
+ "registry_version": 2,
+ "provider": "revana",
+ "verified_on": "2026-12-21",
+ "pricing_max_age_days": 30,
+ "endpoints": {
+  "base_url": "https://api.revana.si",
+  "create_task": {
+   "method": "POST",
+   "path": "/v1/generations",
+   "source": "https://revana.si/docs"
+  },
+  "task_detail": {
+   "method": "GET",
+   "path": "/v1/generations/{id}",
+   "source": "https://revana.si/docs"
+  },
+  "credits": {
+   "method": "GET",
+   "path": "/v1/balance",
+   "source": "https://revana.si/docs"
+  },
+  "upload": {
+   "method": "POST",
+   "path": "/v1/uploads",
+   "source": "https://revana.si/docs"
+  },
+  "quote": {
+   "method": "POST",
+   "path": "/v1/generations/quote",
+   "source": "https://revana.si/docs"
+  },
+  "upload_retention_hours": 336,
+  "auth_header": "Authorization: Bearer <key>",
+  "auth_hosts": [
+   "api.revana.si"
+  ],
+  "result_download_hosts": [
+   "api.revana.si",
+   "r2.cloudflarestorage.com"
+  ],
+  "result_download_hosts_status": "api.revana.si (documented content address, needs the key, redirects to a short-lived file link) + r2.cloudflarestorage.com (documented upload host; assumed for result files until live-observed). The key is never sent to the file host.",
+  "rate_limit": {
+   "new_generation_requests": 20,
+   "per_seconds": 10,
+   "note": "no published number; the studio stays at this pace",
+   "source": "https://revana.si/docs"
+  }
+ },
+ "credit_price": {
+  "usd_per_credit_approx": 0.005,
+  "usd_per_credit_actual": 0.005,
+  "note": "studio ledger unit, not Revana's own credit (Revana: 100 credits = $1)"
+ },
+ "unresolved": [
+  "how billing rounds reference-video seconds",
+  "how many reference pictures/voices keep identity"
+ ],
+ "models": {
+  "seedance-2.5": {
+   "display": "Seedance 2.5 (Revana)",
+   "kind": "video",
+   "preferred": true,
+   "authorized_for_production": true,
+   "source": "https://revana.si/data/models.json",
+   "live_verified": "partial: 2026-12-21, one text-to-video request (4 s, 480p, 9:16) gave a 480x854, 4.06 s, 24 fps clip with sound for $0.36; one image upload and free quotes with a reference image and a first frame. NOT verified: generating from references, edits, dialogue, other lengths or resolutions",
+   "fields": {
+    "prompt": {
+     "type": "string",
+     "max_chars": 30000
+    },
+    "first_frame_url": {
+     "type": "url"
+    },
+    "last_frame_url": {
+     "type": "url",
+     "rule": "only together with first_frame_url"
+    },
+    "reference_image_urls": {
+     "max": 30,
+     "formats": [
+      "jpeg",
+      "png",
+      "webp"
+     ],
+     "max_mb": 30,
+     "aspect_range": [
+      0.4,
+      2.5
+     ],
+     "side_px": [
+      300,
+      6000
+     ]
+    },
+    "reference_video_urls": {
+     "max": 10,
+     "formats": [
+      "mp4",
+      "mov",
+      "mkv"
+     ],
+     "max_mb": 50,
+     "resolutions": [
+      "480p",
+      "720p"
+     ],
+     "aspect_range": [
+      0.4,
+      2.5
+     ],
+     "side_px": [
+      300,
+      6000
+     ],
+     "total_pixels": [
+      409600,
+      927408
+     ],
+     "fps": [
+      24,
+      60
+     ],
+     "each_seconds": [
+      2,
+      30
+     ],
+     "total_seconds_max": 30
+    },
+    "reference_audio_urls": {
+     "max": 10,
+     "formats": [
+      "wav",
+      "mp3",
+      "aac",
+      "ogg"
+     ],
+     "max_mb": 15,
+     "each_seconds": [
+      2,
+      30
+     ],
+     "total_seconds_max": 30
+    },
+    "omni_reference_task_type": {
+     "values": [
+      "reference",
+      "edit"
+     ],
+     "rule": "studio-internal: 'edit' becomes task video_edit; 'reference' is what video_urls always does"
+    },
+    "generate_audio": {
+     "type": "bool",
+     "default": false
+    },
+    "resolution": {
+     "values": [
+      "480p",
+      "720p",
+      "1080p"
+     ],
+     "default": "720p"
+    },
+    "aspect_ratio": {
+     "values": [
+      "1:1",
+      "4:3",
+      "3:4",
+      "16:9",
+      "9:16",
+      "21:9",
+      "adaptive"
+     ],
+     "default": "adaptive"
+    },
+    "duration": {
+     "type": "int",
+     "min": 4,
+     "max": 30,
+     "auto": -1,
+     "auto_behavior": "studio-internal: only for an edit, which keeps the clip's length; refused otherwise"
+    }
+   },
+   "limits_note": "image size/format, reference-video pixel/fps and audio formats are Seedance 2.5's own limits as documented for the model; Revana documents only counts, seconds and file sizes",
+   "pricing": {
+    "source": "https://revana.si/data/models.json",
+    "verified_on": "2026-12-21",
+    "unit": "credits per second (1 credit = $0.005)",
+    "no_video_input": {
+     "480p": 18,
+     "720p": 42,
+     "1080p": 104
+    },
+    "first_frame": {
+     "480p": 22,
+     "720p": 50,
+     "1080p": 110
+    },
+    "with_video_input": {
+     "480p": 11.8,
+     "720p": 30,
+     "1080p": 68
+    },
+    "billing_rule": "with a reference or edited clip: rate x (clip seconds + generated seconds)"
+   }
+  },
+  "nano-banana-pro": {
+   "display": "Nano Banana Pro (Revana)",
+   "kind": "image",
+   "preferred": true,
+   "authorized_for_production": true,
+   "source": "https://revana.si/data/models.json",
+   "live_verified": false,
+   "fields": {
+    "prompt": {
+     "max_chars": 20000,
+     "required": true
+    },
+    "image_input": {
+     "max": 14,
+     "max_mb": 30
+    },
+    "aspect_ratio": {
+     "values": [
+      "1:1",
+      "2:3",
+      "3:2",
+      "3:4",
+      "4:3",
+      "4:5",
+      "5:4",
+      "9:16",
+      "16:9",
+      "21:9",
+      "auto"
+     ],
+     "default": "1:1"
+    },
+    "resolution": {
+     "values": [
+      "1K",
+      "2K",
+      "4K"
+     ],
+     "default": "1K"
+    },
+    "output_format": {
+     "values": [
+      "png",
+      "jpeg"
+     ]
+    }
+   },
+   "pricing": {
+    "source": "https://revana.si/data/models.json",
+    "verified_on": "2026-12-21",
+    "unit": "credits per image (1 credit = $0.005)",
+    "per_image": {
+     "1K": 8,
+     "2K": 8,
+     "4K": 16
+    }
+   }
+  },
+  "elevenlabs-v4": {
+   "display": "ElevenLabs V4 speech (Revana)",
+   "kind": "speech",
+   "preferred": true,
+   "authorized_for_production": true,
+   "source": "https://revana.si/data/models.json",
+   "live_verified": false,
+   "fields": {
+    "text": {
+     "max_chars": 5000
+    },
+    "voice": {
+     "values": {
+      "James": "EkK5I93UQWFDigLMpZcX",
+      "Arabella": "Z3R5wn05IrDiVCyEkUrK",
+      "Bradford": "NNl6r8mD7vthiJatiJt1",
+      "Monika Sogam": "2zRM7PkgwBPiau2jvVXc",
+      "Mark": "1SM7GgM6IMuvQlz2BwM3",
+      "Adeline": "5l5f8iK3YPeGga21rQIX",
+      "Spuds Oxley": "NOpBlnGInO9m6vDvFkFC",
+      "Eve": "BZgkqPqms7Kj9ulSkVzn",
+      "Northern Terry": "wo6udizrrtpIxWGp2qJk",
+      "Anika": "Sm1seazb4gs7RSlUVw7c",
+      "Horatius": "qXpMhyvQqiRxWQs4qSSB",
+      "Liam": "TX3LPaxmHKxFdv7VOQHJ",
+      "Callum": "N2lVS1w4EtoT3dr4eOWO",
+      "Laura": "FGY2WhTYpPnrIDTdsKH5",
+      "Brittney": "kPzsL2i3teMYv0FxEYQ6",
+      "Mark 2": "UgBBYS2sOqTuMpoF3BR0",
+      "Bella": "hpp4J3VqNfWAUOO0d1Us",
+      "Brian": "nPczCjzI2devNBz1zQrb",
+      "Hope": "uYXf8XasLslADfZ2MB4u",
+      "Jeff": "gs0tAILXbY5DNrJrsM6F",
+      "Jamahal": "DTKMou8ccj1ZaWGBiotd",
+      "Finn": "vBKc2FfBKJfcZNyEt1n6",
+      "Tom": "DYkrAHD8iwork3YSUBbs",
+      "Cassidy": "56AoDkrOh6qfVPDXZ7Pt",
+      "Addison 2.0": "eR40ATw9ArzDf9h3v7t7",
+      "Jessica Anne Bogart": "g6xIsTj2HwM6VR4iXFCw",
+      "Lucy": "lcMyyd2HUfFzxdCaC4Ta",
+      "Tiffany": "6aDn1KB0hjpdcocrUkmq",
+      "Felix": "Sq93GQT4X1lKDXsQcixO",
+      "Jessica Anne Bogart 2": "flHkNRp1BlvT73UL6gyz",
+      "Lutz": "9yzdeviXkFddZ4Oz8Mok",
+      "Emma": "pPdl9cQBQq4p6mRkZy2Z",
+      "Edward": "zYcjlYFOd3taleS0gkk3",
+      "Marshal": "nzeAacJi50IvxcyDnMXa",
+      "John Morgan": "ruirxsoakN0GWmGNIo04",
+      "Aria": "TC0Zp7WVFzhA8zpTlRqV",
+      "Johnny Kid": "8JVbfL6oEdmuxKn5DK2C",
+      "Hope 2": "iCrDUkL56s3C8sCRl7wb",
+      "Ana Rita": "wJqPPQ618aTW29mptyoc",
+      "John Doe": "EiNlNiXeDU1pqqOPrYMO",
+      "Burt Reynolds™": "4YYIPFl9wE5c4L2eu2Gb",
+      "Hank": "6F5Zhi321D3Oq7v1oNT4",
+      "Wyatt": "YXpFCvM1S3JbWEJhoskW",
+      "Johnny Dynamite": "CeNX9CMwmxDxUF5Q2Inm",
+      "Rachel M": "aD6riP1btT197c6dACmy",
+      "Rex Thunder": "mtrellq69YZsNwzUSyXh",
+      "Ed": "dHd5gvgSOzSfduK4CvEg",
+      "Jean": "eVItLK1UvXctxuaRV2Oq",
+      "Britney": "esy0r39YPLQjOczyOib8",
+      "Nathaniel": "AeRdCCKzvd23BpJoofzx",
+      "Benjamin": "LruHrtVF6PSyGItzMNHS",
+      "Allison": "1wGbFxmAM3Fgw63G1zZJ",
+      "Theodore HQ": "hqfrgApggtO1785R4Fsn",
+      "Leon": "MJ0RnG71ty4LH3dvNfSd",
+      "Mathias": "ygiXC2Oa1BiHksD3WkJZ",
+      "Camilla": "4RklGmuxoAskAbGXplXN",
+      "Adam Composer": "x0u3EW21dbrORJzOq1m9",
+      "Sanna Hartfield": "4xkUqaR9MYOJHoaC1Nak",
+      "Olaf": "xF681s0UeE04gsf0mVsJ",
+      "Mia Starset": "uNsWM1StCcpydKYOjKyu"
+     }
+    }
+   },
+   "pricing": {
+    "source": "https://revana.si/data/models.json",
+    "verified_on": "2026-12-22",
+    "unit": "credits per 1,000 characters",
+    "per_1000_chars": 42
+   }
+  },
+  "suno-v6": {
+   "display": "Suno V6 music (Revana)",
+   "kind": "music",
+   "preferred": true,
+   "authorized_for_production": true,
+   "source": "https://revana.si/data/models.json",
+   "live_verified": false,
+   "fields": {
+    "style": {
+     "max_chars": 1000,
+     "required": true
+    },
+    "title": {
+     "max_chars": 80,
+     "required": true
+    },
+    "duration": {
+     "min": 10,
+     "max": 360,
+     "unit": "seconds"
+    },
+    "negative_tags": {
+     "max_chars": 200
+    },
+    "instrumental": {
+     "value": true
+    }
+   },
+   "outputs": "two tracks per request",
+   "pricing": {
+    "source": "https://revana.si/data/models.json",
+    "verified_on": "2026-12-22",
+    "unit": "credits per request",
+    "per_request": 11.6
+   }
+  },
+  "suno-vocal-split": {
+   "display": "Suno Vocal Split (Revana)",
+   "kind": "audio_separation",
+   "preferred": true,
+   "authorized_for_production": true,
+   "source": "https://revana.si/data/models.json",
+   "live_verified": false,
+   "fields": {
+    "audio_urls": {
+     "formats": [
+      "mp3",
+      "wav"
+     ],
+     "max_mb": 90,
+     "each_seconds": [
+      2,
+      480
+     ],
+     "max": 1,
+     "note": "sent as input.audio_url (one file); formats and size are not documented by Revana"
+    }
+   },
+   "outputs": "two files: the voice and the music. Sound effects are NOT split off as a third file",
+   "pricing": {
+    "source": "https://revana.si/data/models.json",
+    "verified_on": "2026-12-22",
+    "unit": "credits per track",
+    "per_request": 14
+   }
+  },
+  "video-upscaler": {
+   "display": "Revana Upscaler",
+   "kind": "video_upscale",
+   "preferred": true,
+   "authorized_for_production": true,
+   "source": "https://revana.si/data/models.json",
+   "live_verified": false,
+   "fields": {
+    "video_urls": {
+     "formats": [
+      "mp4",
+      "mov",
+      "mkv"
+     ],
+     "max_mb": 50,
+     "each_seconds": [
+      2,
+      60
+     ],
+     "max": 1,
+     "note": "sent as input.video_url (one file); 4K takes at most 15 s"
+    },
+    "resolution": {
+     "values": [
+      "1080p",
+      "2K",
+      "4K"
+     ],
+     "default": "1080p"
+    }
+   },
+   "outputs": "one MP4: same shape, length, frame rate and sound",
+   "pricing": {
+    "source": "https://revana.si/data/models.json",
+    "verified_on": "2026-12-22",
+    "unit": "credits per second of input video",
+    "per_second": {
+     "1080p": 3,
+     "2K": 6,
+     "4K": 12
+    }
+   }
+  },
+  "muse-video-2.0": {
+   "display": "Muse Video 2 (Revana)",
+   "kind": "video",
+   "authorized_for_production": true,
+   "source": "https://revana.si/data/models.json",
+   "live_verified": false,
+   "fields": {
+    "prompt": {
+     "type": "string",
+     "max_chars": 30000
+    },
+    "reference_image_urls": {
+     "max": 10,
+     "formats": [
+      "jpeg",
+      "png",
+      "webp"
+     ],
+     "max_mb": 30,
+     "note": "Revana accepts 20; above 10 the flat price no longer applies, so the studio stops at 10"
+    },
+    "reference_video_urls": {
+     "max": 5,
+     "formats": [
+      "mp4",
+      "mov"
+     ],
+     "max_mb": 50,
+     "each_seconds": [
+      4,
+      30
+     ],
+     "total_seconds_max": 30
+    },
+    "reference_audio_urls": {
+     "max": 5,
+     "formats": [
+      "wav",
+      "mp3"
+     ],
+     "max_mb": 15,
+     "each_seconds": [
+      2,
+      30
+     ],
+     "total_seconds_max": 150
+    },
+    "omni_reference_task_type": {
+     "values": [
+      "reference",
+      "edit"
+     ],
+     "rule": "studio-internal: 'edit' becomes task video_edit"
+    },
+    "generate_audio": {
+     "type": "bool",
+     "default": true
+    },
+    "resolution": {
+     "values": [
+      "720p"
+     ],
+     "default": "720p"
+    },
+    "aspect_ratio": {
+     "values": [
+      "16:9",
+      "9:16",
+      "4:3",
+      "3:4",
+      "1:1",
+      "21:9",
+      "adaptive"
+     ],
+     "rule": "'adaptive' is studio-internal: only for an edit, and never sent"
+    },
+    "duration": {
+     "type": "int",
+     "min": 4,
+     "max": 30,
+     "auto": -1,
+     "auto_behavior": "studio-internal: only for an edit"
+    }
+   },
+   "limits_note": "no first or last frame and no seed (Revana, 2026-12-24); picture/audio formats and sizes are the studio's cautious choice, not documented for Muse",
+   "pricing": {
+    "source": "https://revana.si/data/models.json + https://revana.si/blog/muse-video-2-0-api",
+    "verified_on": "2026-12-24",
+    "unit": "credits per second (1 credit = $0.005)",
+    "no_video_input": {
+     "720p": 10
+    },
+    "with_video_input": {
+     "720p": 18
+    },
+    "billing_rule": "with a reference or edited clip: about $0.09 x (clip seconds + generated seconds), rounded up to 18 credits/s"
+   }
+  }
+ }
+}

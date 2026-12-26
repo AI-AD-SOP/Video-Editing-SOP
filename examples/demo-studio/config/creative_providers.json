@@ -1,0 +1,22 @@
+{
+  "_comment": "Creative planning providers (drafting/critique only; never approval). Used by tools/studio/creative.py. Enabling an external provider or authorizing brand-asset sharing requires the owner's explicit approval and a CHANGELOG entry.",
+  "schema_version": 1,
+  "active": "claude-code-session",
+  "providers": {
+    "claude-code-session": {
+      "enabled": true,
+      "external": false,
+      "paid": false,
+      "description": "Claude working directly in this Claude Code session, writing records to files."
+    },
+    "openai": {
+      "enabled": false,
+      "external": true,
+      "paid": true,
+      "external_sharing_authorized": false,
+      "api_key_env": "OPENAI_API_KEY",
+      "models": "unknown (to be verified in Phase 10)",
+      "description": "Future optional drafting/critique provider. Not connected. No key requested."
+    }
+  }
+}

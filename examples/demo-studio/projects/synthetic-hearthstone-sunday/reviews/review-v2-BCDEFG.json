@@ -1,0 +1,171 @@
+{
+  "plan_version": 2,
+  "plan_sha256": "2f4bfa8b0ed0c05f3600487bcb61d505b125e219dea281f4976d4607715a8ade",
+  "reviewer": "plan-reviewer",
+  "reviewed_at": "2026-11-24",
+  "previous_review": "reviews/review-v1-BCDEFG.json (plan v1, sha 375a6752...)",
+  "note": "SYNTHETIC demo review. Subjective passes B-G only; deterministic checks were not repeated. 'pass' means no BLOCKER/MAJOR found in that pass; it is never approval. The product-reference gap (synthetic placeholder, all packaging details unknown) is treated as a production/asset blocker already tracked by the system (PRODUCTION_PRODUCT_REFERENCE), not a planning defect. The 'no added on-screen text/captions' rule is attributed to official SOP section 01, not an owner decision. One finding (F, MAJOR) was confirmed by reading tools/studio/planning/compiler.py, which shows how shot fields are merged into segment briefs.",
+  "v1_resolution": [
+    {"v1_ref": "B / S12", "v1_severity": "MAJOR", "status": "resolved",
+     "evidence": "S12 actions: 'kettle set down on the counter', 'teapot swirled with both hands'; end action: 'kettle on the counter'; state out holding: []; intentional change prop:KETTLE -> on the counter."},
+    {"v1_ref": "B / S07", "v1_severity": "MAJOR", "status": "partially resolved",
+     "evidence": "Fixed: begin action 'the tin already coming down from the shelf'; 'holds it in her left hand and lifts the loose lid with her right thumb'. Not cleaned up: Characters hands still 'reaches behind the flour jar, lifts the tin, opens the lid'; boundary first state 'Maya reaching behind the flour jar'; action progression 'retrieves, opens, looks'; state in/out posture both 'standing on tiptoe, reaching up'. The hand action is now feasible. The leftover fields are MINOR (see new finding B/S07)."},
+    {"v1_ref": "B / S09-S10", "v1_severity": "MINOR", "status": "resolved",
+     "evidence": "S09 Otis 'hopeful but unsure'; S10 begin action 'suppressed smile (continuing S09)'. Small wording leftovers remain: S09 intentional change 'he expected her this time' and SC2 timeline 'expectant -> delighted' (new finding B/S09)."},
+    {"v1_ref": "B / S05-S06", "v1_severity": "MINOR", "status": "resolved",
+     "evidence": "Maya is off-screen in S06; chair scrape off-screen at the end of L007, bridging the S06->S07 cut; the S14 rhyme is stated in the key decisions. It introduced a small eyeline conflict (new finding B/S06)."},
+    {"v1_ref": "C / S02 camera position", "v1_severity": "MAJOR", "status": "resolved (one stale field)",
+     "evidence": "S02 angle: 'eye level from the front-right of the room, facing the back wall'; framing on a vertical diagonal; light 'upper screen-left'. Stale: boundary camera relationship still reads 'wide from the back-right corner'. The compiler does not put boundary camera_relationship into briefs, so this is MINOR (new finding C/stale fields)."},
+    {"v1_ref": "C / S02, S05, S09, S14 side-by-side staging", "v1_severity": "MAJOR", "status": "resolved",
+     "evidence": "S05/S14: 'three-quarter diagonal from the front-left ... Maya nearer the camera lower-left, Otis across the table upper-right'; S09: 'path runs from bottom-left to the door upper-right'; S02 diagonal depth. Stale: the S05 and S14 boundary camera relationship still says 'side two-shot' (MINOR)."},
+    {"v1_ref": "C / S04 and S01 camera height", "v1_severity": "MINOR", "status": "resolved",
+     "evidence": "S04: 'reverse over standing Maya's shoulder, gentle high angle; standing shoulder height'. S01: 'level across the table; seated eye level'."},
+    {"v1_ref": "C / S13 shot size", "v1_severity": "MINOR", "status": "resolved",
+     "evidence": "S13 shot size 'close-up'; framing 'same close-up size as S08 (deliberate rhyme)'."},
+    {"v1_ref": "D / S01 hook legibility", "v1_severity": "MINOR", "status": "resolved",
+     "evidence": "S01 props: 'violet cup full with a dry, unused spoon on its saucer and no steam'; 'a light wisp of steam from the white mug'; failure mode 'violet cup steaming'."},
+    {"v1_ref": "D / S15 CTA, CP-00006", "v1_severity": "MINOR", "status": "resolved",
+     "evidence": "CP-00006 exclusion now reads 'the CTA is spoken only because SOP section 01 forbids added on-screen text'. Open question asks whether an end card may be added in assembly. The attribution to SOP 01, not an owner decision, is correct."},
+    {"v1_ref": "D / SEG01 static pacing", "v1_severity": "MINOR", "status": "resolved",
+     "evidence": "S08 movement: 'very slow push-in as he confesses'; S01 head turn on the first word of L002; music is now an open question."},
+    {"v1_ref": "E / S10 porch ambience", "v1_severity": "MAJOR", "status": "resolved",
+     "evidence": "S10 ambience 'outdoor morning: birdsong, light breeze'; S11-S15 'Day 8 kitchen: fridge hum, faint birdsong through a window left ajar'."},
+    {"v1_ref": "E / S13->S14 join", "v1_severity": "MAJOR", "status": "resolved (one stale field)",
+     "evidence": "Transitions table: S13->S14 kind 'time_jump', 'elliptical cut ... segment 3 opens on its own planned first frame'; SEG03 'Starts: own first frame ... (not seeded from SEG02's last frame)'; tin position on the must-match list. Stale: S13 boundary contract still has 'transition to next: continuity_extension'. The compiler takes cut kinds and boundaries from the transitions table, not from this field, so this is MINOR. Fix it anyway (new finding C/stale fields)."},
+    {"v1_ref": "E / S07-S08 axis inversion", "v1_severity": "MAJOR", "status": "partially resolved",
+     "evidence": "Fixed: intentional change 'screen_side:CHAR_MAYA -> on Otis's right while at the shelf'; S08 end gaze 'down and to screen-left (away from Maya at the shelf)'. Still contradictory: the S07 camera angle (which goes into the brief) is 'eye level from the table side', while the framing and light say 'camera at the counter end'. The boundary camera relationship is 'from the table side'. Now MINOR (new finding E/S07)."},
+    {"v1_ref": "E / S14-S15 tin placement", "v1_severity": "MINOR", "status": "resolved",
+     "evidence": "S14 props: 'the new tin at the front-right corner of the table, label to camera'; tin on the S13->S14 must-match list; SEG03 start state includes it."},
+    {"v1_ref": "E / light direction copied", "v1_severity": "MINOR", "status": "resolved (two wording slips)",
+     "evidence": "Light is now given in room terms ('from the back-wall window (left of centre); screen side per shot') plus a per-shot 'light screen side'. The S01 and S03 per-shot wording still has errors (new finding E/light)."},
+    {"v1_ref": "E / S10 state out", "v1_severity": "MINOR", "status": "resolved",
+     "evidence": "S10 state out: 'stepping aside inside the doorway, right'; 'upright, hands free, turned to let her in'."},
+    {"v1_ref": "F / product reference BLOCKER (S09, S11, S15)", "v1_severity": "BLOCKER", "status": "resolved as a planning finding; still an open PRODUCTION blocker",
+     "evidence": "Reclassified per instructions. The plan handles it correctly. Section 7 marks every packaging detail 'unknown'. Product shots list AST_PRODUCT_V1 as essential with 'no label redesign'. TIN_NEW 'appearance must follow approved reference AST_PRODUCT_V1 (details unknown)'. Handling rule 'never opened on camera (contents unknown)'. Risks: 'product shots cannot be generated'. No label text is invented. SEG02/SEG03 stay blocked for production until real approved product images exist (PRODUCTION_PRODUCT_REFERENCE)."},
+    {"v1_ref": "F / SEG01 multi-shot capability", "v1_severity": "MAJOR", "status": "partially resolved",
+     "evidence": "Risks now say SEG01 'relies on an unverified multi-shot capability (fallback split after S04 recorded)'. The SEG01 rationale names an owner-approved split after S04. Provider verification is a Phase 7/8 gate, not a planning defect. Remaining MINOR: the fallback S04->S05 join has no must-match/may-change list, and SEG02 (5 shots, location change, pour insert) has no fallback recorded (new finding F/fallback)."},
+    {"v1_ref": "F / S09, S15 legibility and focus pull", "v1_severity": "MAJOR", "status": "resolved",
+     "evidence": "S09: 'label legibility NOT required in this wide'; tin 'offered toward Otis at a natural three-quarter angle'. S15 excluded: 'added text, captions or extra logos (the tin's own label stays)'. Fallback: 'if a focus pull is unsupported, use a static shot with the tin sharp'. Small knock-on inconsistencies are listed under new finding F/legibility."},
+    {"v1_ref": "F / S12 wardrobe wording", "v1_severity": "MINOR", "status": "resolved",
+     "evidence": "S12 critical instructions: 'Maya's light denim jacket cuff visible; Otis is not in frame'."},
+    {"v1_ref": "G / implied before/after", "v1_severity": "MINOR", "status": "resolved (owner confirmation not yet asked)",
+     "evidence": "S14 timing: 'cups lift BEFORE the narration starts; no action is synced to the brand words'; claims flag: 'Otis's brighter Day 8 state must read as caused by Maya's return, not the product'; S10 excludes the tin. The v1 suggestion to ask the owner to confirm the structure is not among the open questions (new finding G/owner)."},
+    {"v1_ref": "G / 'good tin' -> 'new tin' heritage inference", "v1_severity": "MINOR", "status": "partially resolved",
+     "evidence": "Claims flag added; the old tin is 'unbranded (NOT the product)'; S07 QC 'unbranded old tin'. However claims/register.json is still empty ('claims': []), so the inference sits only in the plan text, not in the register the owner reviews (new finding G/register)."}
+  ],
+  "passes": {
+    "B": {
+      "result": "pass",
+      "findings": [
+        {
+          "ref": "S07",
+          "severity": "MINOR",
+          "issue": "The S07 fix was applied to the performance block but not to the neighbouring fields. Those fields still describe the full retrieval from behind the jar, so S07 as a whole reads two ways: the tin already coming down, or Maya reaching for it. The brief's action string is begin -> progression -> end, so it includes 'retrieves'. The state out still has her 'standing on tiptoe, reaching up' while she holds an open tin and turns toward Otis.",
+          "evidence": "begin action: 'the tin already coming down from the shelf'; action progression: 'retrieves, opens, looks'; Characters hands: 'reaches behind the flour jar, lifts the tin, opens the lid'; boundary first state: 'Maya reaching behind the flour jar'; state out posture: 'standing on tiptoe, reaching up'",
+          "suggestion": "Align all S07 fields to the chosen staging: first state 'Maya lowering the tin from the shelf'; progression 'lowers, thumbs the lid up, looks'; state out posture 'standing flat-footed at the counter, tin in left hand, turned toward Otis'."
+        },
+        {
+          "ref": "S06",
+          "severity": "MINOR",
+          "issue": "There are competing eyelines in 4.5 s. Otis looks at Maya, then up-right to the shelf and points, and 'his eyes follow Maya as she rises' (she is screen-left and rising). The boundary end gaze is 'up-right to the shelf'. A generator may swing his head left, right, then left, or simply pick one.",
+          "evidence": "performance detail: 'Maya first, then the shelf'; supporting behavior: 'Otis's eyes follow Maya as she rises on the last words'; boundary gaze: 'up-right to the shelf'",
+          "suggestion": "Drop 'eyes follow Maya as she rises' and let only the off-screen chair scrape signal her rising. Otis ends on the shelf eyeline, which is what the S06->S07 eye-trace cut needs."
+        },
+        {
+          "ref": "S09 / SC2 timeline",
+          "severity": "MINOR",
+          "issue": "The v1 motivation fix was not carried everywhere. S09 now says 'hopeful but unsure', but the grooming change reason and the character timeline still say he 'expected her'.",
+          "evidence": "S09 intentional change: 'he expected her this time: renewed routine'; SC2 timeline: 'expectant -> delighted', 'a week later he expected her'",
+          "suggestion": "Reword to 'he got ready in case she came: renewed routine (narrative, not a product effect)' and timeline 'hopeful -> delighted'."
+        },
+        {
+          "ref": "L011 / Section 2 ambiguities",
+          "severity": "MINOR",
+          "issue": "L011 ('Same time next Sunday, I said') quotes a promise the audience never sees. SC1 ends on S08 with Maya still at the shelf. The ellipsis works dramatically, but the plan lists 'Ambiguities: none' and treats L011 as 'the promise kept' without noting the promise happened off-screen. The dialogue must not change.",
+          "evidence": "Section 2 ambiguities: 'none'; L011 viewer takeaway: 'a week later; the promise kept'; SEG01 ends on S08",
+          "suggestion": "Record it as an intentional off-screen beat under ambiguities. Make sure S09's playful delivery and Otis's 'hopeful but unsure' reaction carry it. No visual or dialogue addition is needed."
+        },
+        {
+          "ref": "S12",
+          "severity": "MINOR",
+          "issue": "This is an opinion on physical realism. Swirling a just-warmed ceramic teapot 'with both hands' on its body reads oddly. People normally swirl a pot by the handle, because the body is hot.",
+          "evidence": "S12 actions: 'teapot swirled with both hands'; object handling: 'teapot steadied by its body'",
+          "suggestion": "Swirl by the handle, with the other hand on the lid. The kettle still goes down first, so both hands stay on the pot and the state out stays valid."
+        }
+      ]
+    },
+    "C": {
+      "result": "pass",
+      "findings": [
+        {
+          "ref": "S02, S05, S13, S14 (stale boundary fields)",
+          "severity": "MINOR",
+          "issue": "Several boundary-contract fields still hold v1 values that contradict the corrected camera and transition fields. The compiler builds briefs from the camera block and the transitions table, not from these fields, so no generator will see them. The rendered plan the owner inspects is still internally inconsistent.",
+          "evidence": "S02 camera relationship: 'wide from the back-right corner' vs angle 'front-right of the room'; S05/S14 camera relationship: 'side two-shot' vs angle 'three-quarter diagonal'; S13 transition to next: 'continuity_extension' vs transitions table 'time_jump ... own planned first frame'",
+          "suggestion": "Update the four fields to match ('wide from the front-right, facing the back wall'; 'three-quarter diagonal two-shot'; S13 'time_jump'). Consider adding a deterministic check that boundary.transition_to_next equals the transitions-table kind."
+        }
+      ]
+    },
+    "D": {
+      "result": "pass",
+      "findings": []
+    },
+    "E": {
+      "result": "pass",
+      "findings": [
+        {
+          "ref": "S07",
+          "severity": "MINOR",
+          "issue": "The S07 camera position is still given two ways. The brief's camera string uses the angle 'eye level from the table side'. The framing and light say 'camera at the counter end'. Seen from the table side, Otis (seated at the table) would sit next to or in front of the camera, which conflicts with 'excluded: Otis' and with 'light from screen-right'.",
+          "evidence": "S07 angle: 'eye level from the table side'; framing: 'camera at the counter end'; light screen side: 'window light from screen-right (camera at the counter end)'; boundary camera relationship: 'from the table side'",
+          "suggestion": "Use one position: 'from the front end of the counter, looking along the right wall toward the shelf'. Recompute the light screen side for that position, so the window is back-left of the room and ahead-left in frame."
+        },
+        {
+          "ref": "S01, S03 (light screen side)",
+          "severity": "MINOR",
+          "issue": "The new per-shot light wording has two geometry slips. S01: Otis faces three-quarter toward screen-left, so light from screen-left falls on his right cheek, not his left. S03: the camera is behind Otis looking toward the left wall, so the back-wall window is ahead and to the right, not 'behind the camera's right shoulder', which would be the counter wall.",
+          "evidence": "S01: 'window light from behind Otis, screen-left; warm rim on his left cheek'; S03: 'window light from screen-right behind the camera's right shoulder, across Maya's face'",
+          "suggestion": "S01: 'warm rim on the screen-left side of his face'. S03: 'window light from screen-right, beyond Maya, across her face'."
+        }
+      ]
+    },
+    "F": {
+      "result": "issues",
+      "findings": [
+        {
+          "ref": "SEG01 (S01, S06), SEG02 (S12)",
+          "severity": "MAJOR",
+          "issue": "Shot-specific prohibitions become segment-wide orders in the compiled single-request brief. compiler.py takes the union of every shot's prohibited_changes and critical_instructions into one segment-level list with no shot ID attached. So the SEG01 brief tells the generator 'do not show Maya' (meant for S01) and 'do not show the tin yet' (meant for S06), although Maya appears in S02-S07 and the old tin in S07. The SEG02 brief says 'no face shown' and 'Otis is not in frame' (meant for the S12 insert), although S09-S11 and S13 show faces and Otis. This was confirmed in code. It was probably also true in v1, but nobody flagged it then. For a one-request multi-shot generation, these contradictions are material.",
+          "evidence": "compiler.py: \"prohibited_changes\": sorted({i for s in shots for i in s[\"generation\"][\"prohibited_changes\"]} ...); \"critical_instructions\": sorted({i for s in shots ...}). S01 prohibited: 'do not show Maya'; S06 prohibited: 'do not show the tin yet'; S12 prohibited: 'no face shown'; S12 critical: 'Otis is not in frame'",
+          "suggestion": "Plan fix (cheapest): prefix every shot-scoped instruction with its shot ID ('S01 only: do not show Maya'; 'S12 insert only: no face shown; Otis not in frame'; 'S06 only: tin not yet visible'). Tooling fix for the main session to consider: put per-shot prohibitions and instructions inside shot_sequence instead of a flat union. Check that the compiled SEG01/SEG02 briefs contain no unscoped contradictions."
+        },
+        {
+          "ref": "SEG01 fallback split / SEG02",
+          "severity": "MINOR",
+          "issue": "The recorded fallback (split SEG01 after S04) has no boundary plan. The S04->S05 transition has no must-match or may-change list, which a segment boundary would need. SEG02 has 5 shots, a porch-to-kitchen location change, a pour insert and the product, and it relies on the same unverified multi-shot capability, but no fallback is recorded for it.",
+          "evidence": "SEG01 rationale: 'Fallback ... owner-approved split after S04'; transitions S04->S05 must match / may change: empty; Risks mention multi-shot only for SEG01",
+          "suggestion": "Pre-write must-match and may-change for S04->S05 (Day 1 wardrobe, both cups positions, mug on table, Maya standing left, Otis seated right, light). Note a SEG02 fallback split at S10->S11, which is already a location change and a natural boundary."
+        },
+        {
+          "ref": "S09 / product handling rules / Section 12 CP-00020",
+          "severity": "MINOR",
+          "issue": "The S09 legibility relaxation conflicts with two other places. The plan-wide handling rule 'label faces the camera when the tin is visible' is compiled into the SEG02 brief as a product rule. CP-00020's applied note still says 'tin legible in S09, S11 and S15'.",
+          "evidence": "Section 7 handling rules: 'label faces the camera when the tin is visible'; S09: 'label legibility NOT required in this wide', 'three-quarter angle'; Section 12 CP-00020: 'tin legible in S09, S11 and S15'",
+          "suggestion": "Reword the rule to 'label turned toward camera (at least three-quarter) whenever the tin is visible; legible in S15'. Update the CP-00020 note to 'recognisable in S09/S11, legible in S15'."
+        }
+      ]
+    },
+    "G": {
+      "result": "pass",
+      "findings": [
+        {
+          "ref": "claims/register.json",
+          "severity": "MINOR",
+          "issue": "The 'good tin' to 'new tin' heritage inference and the Day 1/Day 8 before/after shape are recorded only as claims flags in the plan. The project claims register is empty, and neither item is an open question for the owner, although v1 suggested both.",
+          "evidence": "claims/register.json: \"claims\": []; Section 2 claims flags (two 'review G' entries); Open questions: no claims/structure item",
+          "suggestion": "Add an open question asking the owner to confirm the Day 1 -> Day 8 structure and the old-tin/new-tin juxtaposition are acceptable. Log the implied-heritage risk in the claims register as an implied-claim risk with mitigation (old tin unbranded, SEG01 hard QC). No dialogue change."
+        }
+      ]
+    }
+  }
+}

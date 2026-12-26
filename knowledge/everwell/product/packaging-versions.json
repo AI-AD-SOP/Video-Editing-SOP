@@ -1,0 +1,6 @@
+{
+  "schema_version": 1,
+  "_comment": "Owner-supplied packaging versions only. Fields per entry: version_id, description_from_owner, image_paths, sha256, supplied_on, approval_status (approved|pending|superseded), current (bool), notes.",
+  "versions": [],
+  "status": "none supplied"
+}

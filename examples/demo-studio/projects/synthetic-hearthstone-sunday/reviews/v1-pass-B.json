@@ -1,0 +1,30 @@
+[
+ {
+  "ref": "S12",
+  "severity": "MAJOR",
+  "issue": "The hand action contradicts itself and can't physically happen. The kettle is 'set aside' so both hands can swirl the teapot, yet the shot ends with the kettle still in her hand.",
+  "evidence": "actions: ['a small splash poured', 'kettle set aside', 'teapot swirled with both hands']; end action: 'teapot settled, kettle in hand'; state out holding: ['KETTLE']; boundary last state: 'teapot swirled, kettle still in hand'",
+  "suggestion": "Choose one version. Simplest: pour a splash, then swirl the pot one-handed by its handle while she keeps the kettle in the other hand, so the state-out holding [KETTLE] is true. Or set the kettle down, swirl with both hands, and change the state out to holding []."
+ },
+ {
+  "ref": "S07",
+  "severity": "MAJOR",
+  "issue": "Both hands are on the tin while the lid is also being lifted. The shot also packs four hand actions into 3.5 s.",
+  "evidence": "hand gestures: 'both hands cradle the tin'; object handling: 'both hands; the lid lifts a few centimetres'; actions: reach behind jar, bring down, lift lid and glance in, speak; duration ~3.5s",
+  "suggestion": "Start S07 with the tin already coming down from the shelf. Hold it in one hand and ease the loose lid up with the thumb of the other. If the retrieval must be seen, drop the lid lift and let her tilt the tin to look in."
+ },
+ {
+  "ref": "S09/S10",
+  "severity": "MINOR",
+  "issue": "Otis's motivation is muddled. In S09 he is 'expectant', waiting in the doorway, freshly shaved because 'he expected her this time'. S10 then begins with him 'surprised' and plays the line as disbelief. S09 also already ends with his mouth twitching toward a smile, so starting S10 on surprise steps his performance backwards.",
+  "evidence": "S09 Otis emotional state: 'expectant'; S09 intentional change: 'he expected her this time'; S10 begin action: 'surprised'; S10 actions: 'the surprise melts into a broad smile'",
+  "suggestion": "Define him as hopeful but not sure (dressed and waiting, half-believing). Start S10 on the suppressed smile S09 ends with, and let L012's warmth be relief that his hope came true, not surprise."
+ },
+ {
+  "ref": "S05/S06",
+  "severity": "MINOR",
+  "issue": "Maya sits in her grandmother's seat on 'with you', the turning point, and gets up again about 4 s later at the end of S06. The 'take her seat' image is undone almost immediately. The plan doesn't treat this as a choice.",
+  "evidence": "S05: 'sits on with you'; S06 supporting behavior: 'Maya's chair scrapes softly as she rises on the last words'",
+  "suggestion": "This is acceptable, because the tin errand needs her up, but make it deliberate. Hold Maya seated through S06 (heard only) and let the chair scrape over the S06->S07 cut, as planned. Note that S14's rhyme carries the 'seat taken' payoff. Don't add any extra sitting or standing."
+ }
+]

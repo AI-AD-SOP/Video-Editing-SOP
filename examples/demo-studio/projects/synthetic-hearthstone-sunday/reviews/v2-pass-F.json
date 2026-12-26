@@ -1,0 +1,29 @@
+{
+ "plan_version": 2,
+ "plan_sha256": "2f4bfa8b0ed0c05f3600487bcb61d505b125e219dea281f4976d4607715a8ade",
+ "pass": "F",
+ "result": "issues",
+ "findings": [
+  {
+   "ref": "SEG01 (S01, S06), SEG02 (S12)",
+   "severity": "MAJOR",
+   "issue": "Shot-specific prohibitions become segment-wide orders in the compiled single-request brief. compiler.py takes the union of every shot's prohibited_changes and critical_instructions into one segment-level list with no shot ID attached. So the SEG01 brief tells the generator 'do not show Maya' (meant for S01) and 'do not show the tin yet' (meant for S06), although Maya appears in S02-S07 and the old tin in S07. The SEG02 brief says 'no face shown' and 'Otis is not in frame' (meant for the S12 insert), although S09-S11 and S13 show faces and Otis. This was confirmed in code. It was probably also true in v1, but nobody flagged it then. For a one-request multi-shot generation, these contradictions are material.",
+   "evidence": "compiler.py: \"prohibited_changes\": sorted({i for s in shots for i in s[\"generation\"][\"prohibited_changes\"]} ...); \"critical_instructions\": sorted({i for s in shots ...}). S01 prohibited: 'do not show Maya'; S06 prohibited: 'do not show the tin yet'; S12 prohibited: 'no face shown'; S12 critical: 'Otis is not in frame'",
+   "suggestion": "Plan fix (cheapest): prefix every shot-scoped instruction with its shot ID ('S01 only: do not show Maya'; 'S12 insert only: no face shown; Otis not in frame'; 'S06 only: tin not yet visible'). Tooling fix for the main session to consider: put per-shot prohibitions and instructions inside shot_sequence instead of a flat union. Check that the compiled SEG01/SEG02 briefs contain no unscoped contradictions."
+  },
+  {
+   "ref": "SEG01 fallback split / SEG02",
+   "severity": "MINOR",
+   "issue": "The recorded fallback (split SEG01 after S04) has no boundary plan. The S04->S05 transition has no must-match or may-change list, which a segment boundary would need. SEG02 has 5 shots, a porch-to-kitchen location change, a pour insert and the product, and it relies on the same unverified multi-shot capability, but no fallback is recorded for it.",
+   "evidence": "SEG01 rationale: 'Fallback ... owner-approved split after S04'; transitions S04->S05 must match / may change: empty; Risks mention multi-shot only for SEG01",
+   "suggestion": "Pre-write must-match and may-change for S04->S05 (Day 1 wardrobe, both cups positions, mug on table, Maya standing left, Otis seated right, light). Note a SEG02 fallback split at S10->S11, which is already a location change and a natural boundary."
+  },
+  {
+   "ref": "S09 / product handling rules / Section 12 CP-00020",
+   "severity": "MINOR",
+   "issue": "The S09 legibility relaxation conflicts with two other places. The plan-wide handling rule 'label faces the camera when the tin is visible' is compiled into the SEG02 brief as a product rule. CP-00020's applied note still says 'tin legible in S09, S11 and S15'.",
+   "evidence": "Section 7 handling rules: 'label faces the camera when the tin is visible'; S09: 'label legibility NOT required in this wide', 'three-quarter angle'; Section 12 CP-00020: 'tin legible in S09, S11 and S15'",
+   "suggestion": "Reword the rule to 'label turned toward camera (at least three-quarter) whenever the tin is visible; legible in S15'. Update the CP-00020 note to 'recognisable in S09/S11, legible in S15'."
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+[
+ {
+  "ref": "SC1 vs SC2-SC3 (S08->S09, S14)",
+  "severity": "MINOR",
+  "issue": "This is an opinion and a flag for the owner. The ad has an implied before/after shape. Day 1 has no product: stubble, grief, warm low light. Day 8 has the product arriving with brighter light, Otis shaved and smiling, and 'healing'. The plan correctly says the cause is Maya, not the tea, but the product's entrance coincides exactly with the transformation, which sits close to the plan's own 'no before/after or transformation imagery' rule.",
+  "evidence": "Prohibited representations: 'no before/after or transformation imagery'; S09 intentional change: 'freshly shaved ... (narrative, not a product effect)'; S14 timing: 'cups lift on Hearthstone Tea'",
+  "suggestion": "Keep the visual cause on Maya. In S10, keep the tin out of frame (as planned). Show Otis's smile as a reaction to her face, not the tin. Don't time the cup lift exactly to the brand name in S14; let the lift start before the narration and land on 'rituals'. Ask the owner to confirm the structure is acceptable."
+ },
+ {
+  "ref": "S06/S09 (L007, L011)",
+  "severity": "MINOR",
+  "issue": "There is an implied product heritage or quality inference. The grandmother's 'good tin' is followed by Maya's 'new tin', which is Hearthstone, so viewers may infer that Hearthstone was the grandmother's 'good' tea, an implied endorsement or quality comparison. The plan mitigates this by making the old tin unbranded and unlike the product. That is the right call and must survive generation.",
+  "evidence": "TIN_OLD: 'unbranded (NOT the product)'; S07 prohibited: 'the old tin must not resemble the Hearthstone product tin'",
+  "suggestion": "Keep the mitigation as a hard QC check on SEG01. Don't let SEG02 visuals echo the old tin's copper colour or shape on the new tin beyond what the real packaging has. Note the inference in the claims register for the owner. The dialogue is unchanged."
+ }
+]

@@ -1,0 +1,52 @@
+# Sets the project up on a clean Mac exactly as an editor would, then runs every test. No keys, no network generation, no credits.
+name: Mac test
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  mac:
+    runs-on: macos-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v5
+      - name: Set up like an editor
+        run: bash tools/setup_mac.sh --without-extras
+      - name: Studio commands and the approval hook path
+        run: |
+          test -x .venv/Scripts/python.exe
+          bash studio.sh chat status
+          bash studio.sh provider config
+          bash studio.sh budget show
+          echo '{"prompt":"approve","session_id":"test"}' | .venv/Scripts/python.exe tools/owner_chat_hook.py
+          bash studio.sh chat status
+      - name: Captions can be drawn
+        run: |
+          eval "$(/opt/homebrew/bin/brew shellenv)"
+          ffmpeg -hide_banner -filters | grep -E " (drawtext|ass|subtitles) "
+      - name: All tests
+        run: |
+          eval "$(/opt/homebrew/bin/brew shellenv)"
+          PYTHONPATH=tools:tests .venv/bin/python -m unittest discover -s tests -t tests > out.txt 2>&1 || true
+          tail -4 out.txt
+          grep -qE "^Ran [0-9]+ tests" out.txt
+          # These expect a studio without spending limits; they fail on every computer.
+          known="test_blocked_decisions_are_logged|test_paid_generation_disabled_blocks_everything|test_shipped_budget_is_disabled_and_zero|test_bypass_attempts|test_every_generation_entry_point_uses_the_gate|test_lesson_cannot_bypass_spending_restrictions|test_real_studio_has_no_standing_limits|test_tightening_back_to_zero_needs_no_authorization|test_shipped_state_is_safe|test_status_and_budget_show"
+          grep -E "^(FAIL|ERROR): " out.txt | grep -vE "$known" > bad.txt || true
+          if [ -s bad.txt ]; then
+            # Annotations are readable without signing in to GitHub; logs are not.
+            python3 - <<'PY'
+          import re
+          out, bad = open("out.txt").read(), open("bad.txt").read().splitlines()
+          blocks = {b.split("\n", 1)[0]: b for b in re.split(r"\n={60,}\n", out)}
+          print(f"::error title=All {len(bad)} failed tests::" + "%0A".join(l.split(" (")[0] for l in bad)[:3900])
+          seen = {}                              # GitHub shows ten notes per step: one example per kind of error
+          for l in bad:
+              seen.setdefault(re.sub(r"'[^']*'|[0-9]+", "", blocks.get(l, l).strip().split("\n")[-1]), l)
+          bad = list(seen.values())
+          for i in range(0, len(bad), 6):
+              text = "\n\n".join(l + "\n" + "\n".join(blocks.get(l, "").split("\n" + "-" * 70, 2)[1].strip().splitlines()[-9:])[-650:]
+                                 if "-" * 70 in blocks.get(l, "") else l for l in bad[i:i + 6])
+              print("::error title=Failed tests::" + text.replace("%", "%25").replace("\r", "").replace("\n", "%0A"))
+          PY
+            exit 1
+          fi

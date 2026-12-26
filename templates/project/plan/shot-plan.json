@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "project_id": "<project-id>",
+  "plan_version": 1,
+  "characters": [
+    {"character_id": "CHAR_<NAME>", "identity_asset_ids": ["AST_CHARSHEET_V1"], "voice_id": "V_<NAME>", "speaking": true}
+  ],
+  "voices": [
+    {"voice_id": "V_<NAME>", "character_id": "CHAR_<NAME>", "description": "<accent, pitch, cadence, pronunciation, age impression, register>"}
+  ],
+  "shots": [
+    {
+      "shot_id": "S01", "scene_id": "SC1", "segment_id": "SEG01", "prev_shot_id": null, "next_shot_id": "S02",
+      "story_day": 1, "story_time": "<morning>", "location_id": "LOC_<NAME>", "flashback": false,
+      "characters": [
+        {"character_id": "CHAR_<NAME>", "reference_asset_ids": ["AST_CHARSHEET_V1"], "wardrobe_state_id": "WARD_<CHAR>_D1_<DESC>",
+         "grooming": "", "accessories": "", "emotional_state": "", "start_pose": "", "screen_position": "",
+         "gaze_target": "", "body_orientation": "", "hands": "", "props_held": []}
+      ],
+      "environment": {"layout": "", "light_direction": ""},
+      "camera": {"shot_size": "", "height": "", "angle": "", "screen_direction": "", "focal_subject": "", "framing": "",
+                 "visible": "", "excluded": "",
+                 "movement": {"type": "static", "start_composition": "", "end_composition": "", "motivation": ""}},
+      "performance": {"actions": [], "timing": "", "expressions": "", "body_language": "", "object_handling": "",
+                      "supporting_behavior": ""},
+      "audio": {"lines": [{"line_id": "L001", "text": "<exact ledger text>", "speaker": "CHAR_<NAME>", "delivery": "",
+                           "presence": "on_screen"}],
+                "ambience": "", "sound_cues": "", "music": "none (not approved)", "lip_sync": ""},
+      "timing": {"estimated_seconds": 0},
+      "purpose": "", "new_information": "",
+      "boundary": {"first_state": "", "last_state": "", "completed_action": "", "props_state": "", "gaze": "",
+                   "camera_relationship": "", "transition_to_next": "reaction", "carry_forward": [],
+                   "intentional_changes": [], "failure_modes": [], "pass_fail_evidence": [], "day_change_cue": null},
+      "product": {"appears": false, "asset_ids": []},
+      "generation_restrictions": ["no captions", "no subtitles", "no added on-screen text", "no watermarks", "no fabricated logos"]
+    }
+  ],
+  "segments": [
+    {"segment_id": "SEG01", "index": 1, "shot_ids": ["S01"], "is_final": false, "planned_seconds": 0,
+     "rationale": "<why this boundary is natural>", "reference_strategy": "<which approved references and why>"}
+  ]
+}

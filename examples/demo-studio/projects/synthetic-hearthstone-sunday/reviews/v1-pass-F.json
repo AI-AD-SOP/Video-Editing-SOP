@@ -1,0 +1,30 @@
+[
+ {
+  "ref": "SEG02, SEG03 (S09, S11, S15)",
+  "severity": "BLOCKER",
+  "issue": "The product can't be generated. AST_PRODUCT_V1 is a synthetic placeholder and every packaging detail is 'unknown', yet three shots require the tin to 'match AST_PRODUCT_V1 exactly' with the 'label legible'. The plan's Risks section already says this. It is listed here so the plan gate doesn't treat it as advisory.",
+  "evidence": "Section 7: container_shape ... typography all 'unknown'; Risks: 'product details are unknown, so product shots cannot be generated'",
+  "suggestion": "Block SEG02 and SEG03 until real product images are supplied and approved. SEG01 has no product and could proceed separately if the owner wants."
+ },
+ {
+  "ref": "SEG01",
+  "severity": "MAJOR",
+  "issue": "SEG01 asks one generation for 8 shots and 7 internal cuts in 30.5 s. It mixes an off-screen voice, two on-screen speakers with lip sync, an entrance, a sit-down, a cross-room move, fine prop work (S04 mug down, S07 tin and lid) and a strict axis. Multi-shot single-request generation of this length and complexity is not shown as a verified provider capability anywhere in the plan, and identity or axis drift grows with each internal cut.",
+  "evidence": "SEG01: 'single_request', shots S01-S08, 30.5s; Risks section does not mention multi-shot capability",
+  "suggestion": "Verify the selected model's maximum duration and multi-shot behaviour before committing. Pre-plan a fallback split at natural joins (after S04 and after S06, or S01-S05 / S06-S08) with boundary contracts. Consider merging S03+S04 into one OTS-free two-shot to remove a cut."
+ },
+ {
+  "ref": "S09, S15",
+  "severity": "MAJOR",
+  "issue": "The label can't be legible as planned. S09 is a wide shot at 480p with the tin small in Maya's hands, and its QC requires 'product accurate and legible'. Separately, 'label toward camera' conflicts with the natural gesture of offering the tin to Otis, who stands screen-right. S15 relies on a rack focus, which no generator capability check supports, and its camera 'excluded: text, logos' may lead the generator to strip the tin label.",
+  "evidence": "S09 shot size: 'wide' to 'medium-wide'; QC: 'product accurate and legible'; object handling: 'label toward camera'; S15 movement: 'slow focus pull'; S15 excluded: 'text, logos'",
+  "suggestion": "Accept the tin as recognisable but not legible in S09 (shape, colour) and make S15 the one legible moment. Angle Maya's offer three-quarter so the label faces both Otis and the camera. In S15, reword the exclusion to 'no on-screen text or logos other than the approved tin label', and allow a static tin-sharp frame as a fallback if the focus pull fails."
+ },
+ {
+  "ref": "S12",
+  "severity": "MINOR",
+  "issue": "The wardrobe wording could confuse the generator. The parenthetical 'denim cuff visible' is attached to Otis's outfit in a hands-only insert where only Maya's hands appear. This risks a denim cuff on Otis or an extra pair of hands, and 'exactly two hands' is already a QC criterion.",
+  "evidence": "critical instructions: 'Otis grey cardigan over pale blue shirt (denim cuff visible)'",
+  "suggestion": "Change it to 'Maya's light-wash denim jacket cuff visible; Otis not in frame'. Drop Otis's wardrobe from this insert's brief or mark it as not visible."
+ }
+]

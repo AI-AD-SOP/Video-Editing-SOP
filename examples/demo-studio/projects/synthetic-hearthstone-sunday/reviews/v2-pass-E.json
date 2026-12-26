@@ -1,0 +1,22 @@
+{
+ "plan_version": 2,
+ "plan_sha256": "2f4bfa8b0ed0c05f3600487bcb61d505b125e219dea281f4976d4607715a8ade",
+ "pass": "E",
+ "result": "pass",
+ "findings": [
+  {
+   "ref": "S07",
+   "severity": "MINOR",
+   "issue": "The S07 camera position is still given two ways. The brief's camera string uses the angle 'eye level from the table side'. The framing and light say 'camera at the counter end'. Seen from the table side, Otis (seated at the table) would sit next to or in front of the camera, which conflicts with 'excluded: Otis' and with 'light from screen-right'.",
+   "evidence": "S07 angle: 'eye level from the table side'; framing: 'camera at the counter end'; light screen side: 'window light from screen-right (camera at the counter end)'; boundary camera relationship: 'from the table side'",
+   "suggestion": "Use one position: 'from the front end of the counter, looking along the right wall toward the shelf'. Recompute the light screen side for that position, so the window is back-left of the room and ahead-left in frame."
+  },
+  {
+   "ref": "S01, S03 (light screen side)",
+   "severity": "MINOR",
+   "issue": "The new per-shot light wording has two geometry slips. S01: Otis faces three-quarter toward screen-left, so light from screen-left falls on his right cheek, not his left. S03: the camera is behind Otis looking toward the left wall, so the back-wall window is ahead and to the right, not 'behind the camera's right shoulder', which would be the counter wall.",
+   "evidence": "S01: 'window light from behind Otis, screen-left; warm rim on his left cheek'; S03: 'window light from screen-right behind the camera's right shoulder, across Maya's face'",
+   "suggestion": "S01: 'warm rim on the screen-left side of his face'. S03: 'window light from screen-right, beyond Maya, across her face'."
+  }
+ ]
+}

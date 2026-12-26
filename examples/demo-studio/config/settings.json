@@ -1,0 +1,16 @@
+{
+  "_comment": "General studio settings. Values marked TBD are decided in later phases.",
+  "target_segment_seconds": 30,
+  "prefer_single_request_per_segment": true,
+  "require_approval_between_segments": true,
+  "dry_run": true,
+  "default_aspect_ratio": "9:16",
+  "default_resolution": "480p",
+  "_defaults_source": "Owner decisions OD-001 (9:16) and OD-002 (480p), config/owner_decisions.json",
+  "default_video_model": "Seedance 2.5 via Revana (OD-074)",
+  "provider_max_segment_seconds": null,
+  "words_per_second": 2.5,
+  "final_segment_tolerance_seconds": 2.0,
+  "_planning_notes": "words_per_second is a planning estimate only (adjustable), not a measured voice rate. provider_max_segment_seconds stays null until verified from official Revana documentation.",
+  "output_format": "mp4"
+}

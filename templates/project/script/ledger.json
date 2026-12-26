@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "project_id": "<project-id>",
+  "source_asset_id": "AST_SCRIPT_V1",
+  "source_sha256": "<sha256 of the registered script file>",
+  "locked": true,
+  "lines": [
+    {"line_id": "L001", "order": 1, "kind": "spoken", "text": "<verbatim text with exact punctuation>",
+     "speaker": "<CHAR_ID or null if ambiguous>", "presence": "on_screen", "contains_claim": false, "claim_ids": [],
+     "is_cta": false, "ambiguity": null}
+  ]
+}

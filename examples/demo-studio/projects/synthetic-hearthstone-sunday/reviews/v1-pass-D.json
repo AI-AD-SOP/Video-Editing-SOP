@@ -1,0 +1,23 @@
+[
+ {
+  "ref": "S01",
+  "severity": "MINOR",
+  "issue": "The hook depends on the viewer seeing that the violet cup is 'untouched'. With the sound off, a full cup in soft focus in the foreground looks like any cup, and 'full, no steam: gone cold' can't be seen next to a mug that also has no stated visual cue.",
+  "evidence": "props visible: 'violet cup (full, no steam: gone cold), white enamel mug in Otis's hands'; advertising purpose: 'the untouched cup poses a question in the first second'",
+  "suggestion": "Add a cheap contrast: a light wisp of steam from Otis's mug only (keep it light per LES-000003), and an unused spoon resting dry on the violet saucer. Optionally a faint ring line on the violet cup showing it was poured long ago. No new props beyond the saucer and spoon."
+ },
+ {
+  "ref": "S15 / CP-00006",
+  "severity": "MINOR",
+  "issue": "The call to action is spoken only. The plan excludes CP-00006 ('keep the CTA ... on screen long enough to read') on the grounds that 'no extra change needed', but nothing on screen shows where to go. A spoken 'dot example' URL is easy to miss on a muted or noisy feed. The no-text rule appears as a plan restriction, not a recorded owner decision.",
+  "evidence": "S15 prohibited: 'no on-screen URL or text'; Section 12: CP-00006 'excluded'; owner_decisions.json has no captions or on-screen text decision",
+  "suggestion": "Flag for the owner: confirm whether no on-screen text is a firm owner rule. If an end card or URL overlay is allowed, add it in assembly, not in generation. If not, record the exclusion reason honestly (owner constraint) instead of 'no change needed'."
+ },
+ {
+  "ref": "SEG01",
+  "severity": "MINOR",
+  "issue": "This is an opinion on pacing. The first 30 s of a 60 s vertical ad is one quiet, music-free, mostly static conversation in low light. Every shot is static except Maya's entrance. The dialogue is locked, but the visuals add little energy, so drop-off risk before the joyful second half is real.",
+  "evidence": "Style bible: 'mostly static'; every SC1 shot movement type: 'static'; SC1 audio: 'no music'",
+  "suggestion": "Add no cuts and no dialogue. Use one very slow motivated push on S08 instead of a static close-up, and keep S01 in motion (the head turn starting by frame 12). Raise optional music with the owner rather than assuming none."
+ }
+]

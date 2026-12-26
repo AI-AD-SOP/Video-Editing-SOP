@@ -1,0 +1,3 @@
+{"template": "diagnostic_overlay", "kind": "neutral review overlay (timecode/segment markers) for internal review only", "layout": {"width": 480, "height": 854},
+ "elements": [{"slot": "marker", "type": "text", "box": [10, 10, 200, 30], "font_px": 14, "max_chars": 24}],
+ "note": "DIAGNOSTIC ONLY: refused for production exports."}

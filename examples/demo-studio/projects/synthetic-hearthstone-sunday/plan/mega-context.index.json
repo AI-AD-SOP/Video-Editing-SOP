@@ -1,0 +1,187 @@
+{
+ "1": {
+  "section": "1. Project overview",
+  "start_line": 14,
+  "end_line": 56
+ },
+ "2": {
+  "section": "2. Script interpretation",
+  "start_line": 57,
+  "end_line": 105
+ },
+ "3": {
+  "section": "3. Style bible",
+  "start_line": 106,
+  "end_line": 134
+ },
+ "4": {
+  "section": "4. Character and voice bible",
+  "start_line": 135,
+  "end_line": 195
+ },
+ "CHAR_MAYA": {
+  "section": "4. Character and voice bible",
+  "start_line": 137,
+  "end_line": 160
+ },
+ "CHAR_OTIS": {
+  "section": "4. Character and voice bible",
+  "start_line": 161,
+  "end_line": 184
+ },
+ "5": {
+  "section": "5. Chronological and emotional timeline",
+  "start_line": 196,
+  "end_line": 209
+ },
+ "6": {
+  "section": "6. Environment and prop bible",
+  "start_line": 210,
+  "end_line": 258
+ },
+ "LOC_KITCHEN": {
+  "section": "6. Environment and prop bible",
+  "start_line": 212,
+  "end_line": 231
+ },
+ "LOC_PORCH": {
+  "section": "6. Environment and prop bible",
+  "start_line": 232,
+  "end_line": 248
+ },
+ "7": {
+  "section": "7. Product and claim rules",
+  "start_line": 259,
+  "end_line": 282
+ },
+ "8": {
+  "section": "8. Shot-by-shot breakdown",
+  "start_line": 283,
+  "end_line": 1112
+ },
+ "SC1": {
+  "section": "8. Shot-by-shot breakdown",
+  "start_line": 285,
+  "end_line": 308
+ },
+ "S01": {
+  "section": "8. Shot-by-shot breakdown",
+  "start_line": 309,
+  "end_line": 358
+ },
+ "S02": {
+  "section": "8. Shot-by-shot breakdown",
+  "start_line": 359,
+  "end_line": 409
+ },
+ "S03": {
+  "section": "8. Shot-by-shot breakdown",
+  "start_line": 410,
+  "end_line": 460
+ },
+ "S04": {
+  "section": "8. Shot-by-shot breakdown",
+  "start_line": 461,
+  "end_line": 511
+ },
+ "S05": {
+  "section": "8. Shot-by-shot breakdown",
+  "start_line": 512,
+  "end_line": 562
+ },
+ "S06": {
+  "section": "8. Shot-by-shot breakdown",
+  "start_line": 563,
+  "end_line": 612
+ },
+ "S07": {
+  "section": "8. Shot-by-shot breakdown",
+  "start_line": 613,
+  "end_line": 662
+ },
+ "S08": {
+  "section": "8. Shot-by-shot breakdown",
+  "start_line": 663,
+  "end_line": 712
+ },
+ "SC2": {
+  "section": "8. Shot-by-shot breakdown",
+  "start_line": 713,
+  "end_line": 734
+ },
+ "S09": {
+  "section": "8. Shot-by-shot breakdown",
+  "start_line": 735,
+  "end_line": 785
+ },
+ "S10": {
+  "section": "8. Shot-by-shot breakdown",
+  "start_line": 786,
+  "end_line": 835
+ },
+ "SC3": {
+  "section": "8. Shot-by-shot breakdown",
+  "start_line": 836,
+  "end_line": 859
+ },
+ "S11": {
+  "section": "8. Shot-by-shot breakdown",
+  "start_line": 860,
+  "end_line": 910
+ },
+ "S12": {
+  "section": "8. Shot-by-shot breakdown",
+  "start_line": 911,
+  "end_line": 960
+ },
+ "S13": {
+  "section": "8. Shot-by-shot breakdown",
+  "start_line": 961,
+  "end_line": 1010
+ },
+ "S14": {
+  "section": "8. Shot-by-shot breakdown",
+  "start_line": 1011,
+  "end_line": 1061
+ },
+ "S15": {
+  "section": "8. Shot-by-shot breakdown",
+  "start_line": 1062,
+  "end_line": 1112
+ },
+ "9": {
+  "section": "9. Audio direction",
+  "start_line": 1113,
+  "end_line": 1136
+ },
+ "10": {
+  "section": "10. Retention and pacing",
+  "start_line": 1137,
+  "end_line": 1156
+ },
+ "11": {
+  "section": "11. Segment map and boundary plan",
+  "start_line": 1157,
+  "end_line": 1219
+ },
+ "SEG01": {
+  "section": "11. Segment map and boundary plan",
+  "start_line": 1159,
+  "end_line": 1167
+ },
+ "SEG02": {
+  "section": "11. Segment map and boundary plan",
+  "start_line": 1168,
+  "end_line": 1176
+ },
+ "SEG03": {
+  "section": "11. Segment map and boundary plan",
+  "start_line": 1177,
+  "end_line": 1184
+ },
+ "12": {
+  "section": "12. Validation and repair instructions",
+  "start_line": 1220,
+  "end_line": 1280
+ }
+}
