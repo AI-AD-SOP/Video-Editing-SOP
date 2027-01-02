@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Ad Studio</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="brand">AI Ad Studio</div>
+  <div id="session" class="session" aria-live="polite"></div>
+</header>
+<div class="layout">
+  <nav class="side" aria-label="Main">
+    <a href="#/home" data-nav="home">Home</a>
+    <a href="#/projects" data-nav="projects">Projects</a>
+    <a href="#/queue" data-nav="queue">Review queue</a>
+    <a href="#/tasks" data-nav="tasks">Work queue</a>
+    <a href="#/knowledge" data-nav="knowledge">Knowledge &amp; research</a>
+    <a href="#/models" data-nav="models">Model activity</a>
+    <a href="#/spending" data-nav="spending">Spending</a>
+    <a href="#/settings" data-nav="settings">Settings</a>
+  </nav>
+  <main id="main" tabindex="-1"></main>
+</div>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<script src="/app.js"></script>
+</body>
+</html>

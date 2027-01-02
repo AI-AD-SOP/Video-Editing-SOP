@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "project_id": "synthetic-hearthstone-sunday",
+  "note": "SYNTHETIC demo. No product claim is made by the script. The entries below are IMPLIED-claim risks raised by the independent plan review (v1/v2, pass G); they are not claims to be made and are not approved.",
+  "claims": [
+    {"claim_id": "CLM-IMPLIED-01", "line_ids": ["L007", "L011"], "kind": "implied_visual_risk",
+     "text": "'the good tin' (Day 1) followed by 'a new tin' (the product, Day 8) could imply the grandmother favoured this brand (heritage implication)",
+     "status": "needs_compliance_review", "evidence_ref": null, "decided_by": null,
+     "mitigation": "the old tin is an unbranded dented copper tin that must not resemble the product (hard QC in SEG01); no dialogue change"},
+    {"claim_id": "CLM-IMPLIED-02", "line_ids": ["L009", "L011", "L016"], "kind": "implied_visual_risk",
+     "text": "the Day 1 (lonely) to Day 8 (brighter) structure could read as a before/after caused by the product",
+     "status": "needs_compliance_review", "evidence_ref": null, "decided_by": null,
+     "mitigation": "Otis's change is motivated by Maya's return; the tin is excluded from S10; no action is synced to the brand words in S14; owner asked to confirm the structure (open question)"}
+  ]
+}

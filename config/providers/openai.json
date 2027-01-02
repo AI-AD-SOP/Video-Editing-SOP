@@ -1,0 +1,98 @@
+{
+ "provider": "openai",
+ "registry_version": 1,
+ "verified_on": "2026-11-24",
+ "verification": "documentation only (public pages read 2026-11-24; see knowledge/models/openai-api-research.md). Nothing here is live-verified.",
+ "enabled": false,
+ "live_authorized_by_owner": false,
+ "live_connectivity": null,
+ "live_task_verified": false,
+ "pricing_max_age_days": 30,
+ "endpoints": {
+  "responses": "https://api.openai.com/v1/responses"
+ },
+ "endpoint_notes": "Only the Responses API create endpoint is allow-listed. GET /v1/models (billing not stated in the docs) is NOT used; treat it as potentially billable until confirmed.",
+ "request_policy": {
+  "store": false,
+  "store_note": "Documented default is true (responses stored at least 30 days). The studio always sends store:false. Abuse-monitoring logs may still be kept up to 30 days; store:false is not zero data retention (ZDR needs OpenAI approval).",
+  "tools": "none (no web search, file search, code interpreter or remote MCP)",
+  "background": false,
+  "file_uploads": false,
+  "images": "inline data URLs only",
+  "structured_output": "text.format json_schema with strict:true (strict defaults to false in the docs)",
+  "max_output_tokens_note": "includes reasoning tokens (billed as output); an incomplete response at the cap may still be billed"
+ },
+ "max_images_per_request": 40,
+ "max_images_note": "Documented limit is 1,500 images / 512 MB per request; the studio caps bundles far lower (adaptive batching).",
+ "long_context_threshold_tokens": 272000,
+ "image_tokens_default": null,
+ "image_tokens_note": "Docs give patches = ceil(w/32) x ceil(h/32) with a 1.2 multiplier, max 30,000 patches (larger images rejected), but name gpt-6-astra / gpt-5.6-* rather than the current IDs. Until Stage B verifies the rule for the selected model from real usage, image cost is UNVERIFIED and the reasoning budget blocks image tasks.",
+ "models": {
+  "gpt-6.2-astra": {
+   "tier": "premium (hero shots, hardest plan/QC reviews; escalation only)",
+   "input_modalities": ["text", "image"], "output_modalities": ["text"],
+   "audio_input": false, "video_input": false,
+   "context_window": 1050000, "max_input_tokens": 922000, "max_output_tokens": 128000,
+   "reasoning": true, "reasoning_efforts": ["low", "medium", "high", "xhigh", "max"], "reasoning_none_rejected": true,
+   "structured_outputs": true, "responses_api": true, "knowledge_cutoff": "2026-05-18", "snapshot_ids": [],
+   "rate_limits_build_tier": {"rpm": 5000, "tpm": 1000000},
+   "pricing": {"input_per_1m": 8.0, "cached_input_per_1m": 0.40, "output_per_1m": 40.0,
+               "long_context": {"input_per_1m": 16.0, "cached_input_per_1m": 0.80, "output_per_1m": 60.0},
+               "verified_on": "2026-11-24", "source": "developers.openai.com/api/docs/pricing + model page"},
+   "image_tokens": null, "authorized_for_use": false
+  },
+  "gpt-6.2-sol": {
+   "tier": "primary (recommended default for deep roles: plan drafting/critique, visual QC, repair advice)",
+   "input_modalities": ["text", "image"], "output_modalities": ["text"],
+   "audio_input": false, "video_input": false,
+   "context_window": 1050000, "max_input_tokens": 922000, "max_output_tokens": 128000,
+   "reasoning": true, "reasoning_efforts": ["low", "medium", "high", "xhigh", "max"], "reasoning_none_rejected": true,
+   "structured_outputs": true, "responses_api": true, "knowledge_cutoff": "2026-06-01", "snapshot_ids": [],
+   "rate_limits_build_tier": {"rpm": 5000, "tpm": 1000000},
+   "pricing": {"input_per_1m": 2.0, "cached_input_per_1m": 0.10, "output_per_1m": 10.0,
+               "long_context": {"input_per_1m": 4.0, "cached_input_per_1m": 0.20, "output_per_1m": 15.0},
+               "verified_on": "2026-11-24", "source": "developers.openai.com/api/docs/pricing + model page"},
+   "image_tokens": null, "authorized_for_use": false
+  },
+  "gpt-6.1-terra": {
+   "tier": "economical (prompt review, reference analysis, learning review, first-pass visual checks)",
+   "input_modalities": ["text", "image"], "output_modalities": ["text"],
+   "audio_input": false, "video_input": false,
+   "context_window": 1050000, "max_input_tokens": 922000, "max_output_tokens": 128000,
+   "reasoning": true, "reasoning_efforts": ["none", "low", "medium", "high", "xhigh", "max"], "reasoning_none_rejected": false,
+   "structured_outputs": true, "responses_api": true, "knowledge_cutoff": "2026-06-01", "snapshot_ids": ["gpt-6.1-terra"],
+   "rate_limits_build_tier": {"rpm": 5000, "tpm": 1000000},
+   "pricing": {"input_per_1m": 1.0, "cached_input_per_1m": 0.05, "output_per_1m": 5.0,
+               "long_context": {"input_per_1m": 2.0, "cached_input_per_1m": 0.10, "output_per_1m": 7.5},
+               "verified_on": "2026-11-24", "source": "developers.openai.com/api/docs/pricing + model page"},
+   "image_tokens": null, "authorized_for_use": false
+  },
+  "gpt-6-luna": {
+   "tier": "lowest cost (not recommended for creative judgment; listed for completeness)",
+   "input_modalities": ["text", "image"], "output_modalities": ["text"],
+   "audio_input": false, "video_input": false,
+   "context_window": 1050000, "max_input_tokens": 922000, "max_output_tokens": 128000,
+   "reasoning": true, "reasoning_efforts": ["none", "low", "medium", "high", "xhigh", "max"], "reasoning_none_rejected": false,
+   "structured_outputs": true, "responses_api": true, "knowledge_cutoff": "2026-05-18", "snapshot_ids": ["gpt-6-luna"],
+   "rate_limits_build_tier": {"rpm": 5000, "tpm": 2000000},
+   "pricing": {"input_per_1m": 0.10, "cached_input_per_1m": 0.01, "output_per_1m": 0.50,
+               "long_context": {"input_per_1m": 0.20, "cached_input_per_1m": 0.02, "output_per_1m": 0.75},
+               "verified_on": "2026-11-24", "source": "developers.openai.com/api/docs/pricing + model page"},
+   "image_tokens": null, "authorized_for_use": false
+  }
+ },
+ "role_models": {
+  "default": "gpt-6.2-sol",
+  "escalation": "gpt-6.2-astra",
+  "economical": "gpt-6.1-terra",
+  "by_role": {"creative_director": "gpt-6.2-sol", "shot_planner": "gpt-6.2-sol", "plan_reviewer": "gpt-6.2-sol",
+              "continuity_reviewer": "gpt-6.2-sol", "visual_qc_reviewer": "gpt-6.2-sol", "repair_reviewer": "gpt-6.2-sol",
+              "prompt_specialist": "gpt-6.1-terra", "reference_analyst": "gpt-6.1-terra", "learning_reviewer": "gpt-6.1-terra"},
+  "switching": "No automatic model or provider switching. Escalation to the premium model only when the routing policy's deep_review threshold is met AND the owner's standing limits allow it."
+ },
+ "not_supported_here": {
+  "video_input": "No current documented model/endpoint accepts native video (mp4); only still images (frames).",
+  "audio_input": "Native audio input exists only on Realtime/Chat Completions audio models, not the Responses API; not used. Transcription stays local (Faster Whisper).",
+  "subscription_route": "The only official ChatGPT-sign-in route found is Codex (a coding agent with message allowances), not a general API. ChatGPT subscriptions do not include API usage; API billing is separate."
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "plan_version": 3,
+ "plan_sha256": "ba825d6cb2a822e3badfd9c3f8b06d5dac1a6d5a23599853d4cbe4c153e911ef",
+ "pass": "B",
+ "result": "pass",
+ "findings": [
+  {
+   "ref": "S07",
+   "severity": "MINOR",
+   "issue": "Two leftovers from the v1 'reach behind the jar' staging. The state in has Maya holding nothing with 'arms raised to the shelf', but the first frame is defined as the tin already coming down in her hand. The rationale still describes 'the reach'. Neither field goes into the brief action string, so this affects the record, not generation.",
+   "evidence": "state in holding: []; boundary first state: 'Maya lowering the tin from the shelf'; begin action: 'the tin already coming down from the shelf'; cinematography rationale: 'the reach is simple and readable'",
+   "suggestion": "Set state in holding to ['TIN_OLD'] (or describe the first frame as 'hands on the tin at the shelf edge') and reword the rationale to 'the lowering and the lid lift are simple and readable'. Keep the intentional change prop:TIN_OLD consistent with whichever you choose."
+  },
+  {
+   "ref": "S14, S15 (Otis posture)",
+   "severity": "MINOR",
+   "issue": "Opinion. On Day 8 at the table, Otis's posture is copied from Day 1 ('upright but shoulders slightly rounded'), while SC2 says 'more upright' and SC3 says 'relaxed'. This slightly flattens the arc at the payoff. Any change must stay small and keep the claims flag: his brighter state must read as caused by Maya, not the product.",
+   "evidence": "S14/S15 state in/out CHAR_OTIS posture: 'upright but shoulders slightly rounded'; SC3 character development posture: 'relaxed'; S14 body language: 'mirrored, leaning in'",
+   "suggestion": "Use 'relaxed, leaning slightly toward Maya' for S14/S15 Otis, which matches the S14 body language. Do not tie it to the tin or to the brand words."
+  }
+ ]
+}

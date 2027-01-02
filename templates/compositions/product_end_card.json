@@ -1,0 +1,4 @@
+{"template": "product_end_card", "kind": "end card with an approved product image", "layout": {"width": 480, "height": 854, "background": "#ffffff"},
+ "elements": [{"slot": "product", "type": "image", "box": [60, 200, 360, 360], "fit": "contain"},
+              {"slot": "line", "type": "text", "box": [40, 620, 400, 80], "font_px": 28, "max_chars": 40}],
+ "note": "Only used when the owner explicitly asks for an end card. The text must be an owner-authorized string or an exact script line (e.g. the CTA); never a new claim."}

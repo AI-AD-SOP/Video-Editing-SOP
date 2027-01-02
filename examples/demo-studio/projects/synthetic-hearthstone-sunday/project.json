@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "project_id": "synthetic-hearthstone-sunday",
+  "brand": "fictional-hearthstone",
+  "title": "Hearthstone Tea - The Sunday Cups (SYNTHETIC)",
+  "synthetic": true,
+  "sop_id": "everwell-production-sop",
+  "sop_version": "2.0",
+  "sop_sha256": "ffef052c91f04fe7fc8283af2c50b4b3ef3fdeb7385933f01054d8aa29b1b2c3",
+  "settings": {
+    "platform": "unknown",
+    "aspect_ratio": "9:16",
+    "resolution": "480p",
+    "language": "unknown",
+    "target_audience": "unknown",
+    "cta": "unknown"
+  },
+  "unknowns": [
+    "platform",
+    "language",
+    "target_audience",
+    "cta"
+  ]
+}

@@ -1,0 +1,594 @@
+{
+ "segment_id": "SEG03",
+ "plan_version": 5,
+ "plan_sha256": "dd5f23631949d16a059c220b8d46183a6fbadb1d6cb21f9c11b6139ca898038a",
+ "profile": {
+  "name": "unverified",
+  "max_prompt_chars": null,
+  "max_reference_assets": null,
+  "max_segment_seconds": null,
+  "verified": false
+ },
+ "status": "UNVERIFIED_PROVIDER",
+ "conflicts": [],
+ "essential": {
+  "segment": {
+   "id": "SEG03",
+   "planned_seconds": 8.0,
+   "is_final": true,
+   "generation_unit": "single_request",
+   "format": {
+    "aspect_ratio": "9:16",
+    "resolution": "480p"
+   }
+  },
+  "exact_dialogue": [
+   {
+    "line_id": "L016",
+    "speaker": "CHAR_NARRATOR",
+    "presence": "narration",
+    "text": "Hearthstone Tea. Some rituals are worth keeping.",
+    "delivery": "warm, unhurried narrator; no hard sell"
+   },
+   {
+    "line_id": "L017",
+    "speaker": "CHAR_NARRATOR",
+    "presence": "narration",
+    "text": "Find your tin at hearthstone tea dot example.",
+    "delivery": "clear, friendly call to action; no urgency"
+   }
+  ],
+  "characters": [
+   {
+    "id": "CHAR_MAYA",
+    "name": "Maya",
+    "identity_refs": [
+     "AST_CHARSHEET_V1"
+    ],
+    "must_never_change": [
+     "face, eyes, skin tone and mole",
+     "height relative to Otis",
+     "gold hoops"
+    ],
+    "voice": "warm mid-range female voice, natural conversational pace, light humour"
+   },
+   {
+    "id": "CHAR_OTIS",
+    "name": "Otis",
+    "identity_refs": [
+     "AST_CHARSHEET_V1"
+    ],
+    "must_never_change": [
+     "face shape and smile lines",
+     "glasses",
+     "height and stoop"
+    ],
+    "voice": "soft, slightly gravelly older male voice, slower pace, dry humour"
+   }
+  ],
+  "wardrobe_now": {
+   "CHAR_MAYA": "light-wash denim jacket over a navy-and-white striped top, black trousers; gold hoops",
+   "CHAR_OTIS": "the same heather-grey cardigan (his habit) over a pale blue collared shirt, dark brown trousers; wire glasses"
+  },
+  "start_state": {
+   "segment": "own first frame: both already seated at the table with full cups, tin at the front-right corner (not seeded from SEG02's last frame)",
+   "first_shot_state_in": {
+    "characters": {
+     "CHAR_MAYA": {
+      "position": "seated in grandmother's chair, left side of the table",
+      "posture": "upright, leaning slightly toward Otis",
+      "holding": [
+       "CUP_GRANDMA"
+      ]
+     },
+     "CHAR_OTIS": {
+      "position": "seated in his chair, right side of the table",
+      "posture": "upright but shoulders slightly rounded",
+      "holding": [
+       "CUP_OTIS"
+      ]
+     }
+    }
+   },
+   "must_match_from_previous": [
+    "Day 8 wardrobe and grooming",
+    "identities",
+    "kitchen layout and bright light",
+    "screen sides",
+    "the violet cup is the same Day 1 cup",
+    "the new tin at the front-right corner of the table"
+   ],
+   "note": "Phase 7: the ACCEPTED observed ending of the previous segment overrides this plan"
+  },
+  "end_state": {
+   "segment": "tin in sharp focus, couple soft behind, 1 s hold after L017",
+   "last_shot_state_out": {
+    "characters": {
+     "CHAR_MAYA": {
+      "position": "seated in grandmother's chair, left side of the table",
+      "posture": "upright, leaning slightly toward Otis",
+      "holding": [
+       "CUP_GRANDMA"
+      ]
+     },
+     "CHAR_OTIS": {
+      "position": "seated in his chair, right side of the table",
+      "posture": "upright but shoulders slightly rounded",
+      "holding": [
+       "CUP_OTIS"
+      ]
+     }
+    }
+   }
+  },
+  "shot_sequence": [
+   {
+    "shot": "S14",
+    "seconds": 4.0,
+    "camera": "medium two-shot, three-quarter diagonal from the front-left (same as S05), seated eye level, static (medium two-shot → medium two-shot)",
+    "action": "seated with full cups → cups lift → first sip begins",
+    "expression": "relaxed smiles",
+    "lines": [
+     "L016"
+    ],
+    "cut_to_next": "audio_bridge",
+    "this_shot_only_critical": [
+     "the same violet cup as Day 1",
+     "no lip movement during narration"
+    ],
+    "this_shot_only_prohibited": [
+     "no product claims",
+     "no text"
+    ]
+   },
+   {
+    "shot": "S15",
+    "seconds": 4.0,
+    "camera": "close shot, table level, table height, motivated (tin slightly soft → tin sharp)",
+    "action": "focus on the couple → focus pulls to the tin → tin sharp; 1 s hold",
+    "expression": "soft smiles (background)",
+    "lines": [
+     "L017"
+    ],
+    "cut_to_next": "end",
+    "this_shot_only_critical": [
+     "the tin must match AST_PRODUCT_V1 exactly, label legible",
+     "end 1 s after the line"
+    ],
+    "this_shot_only_prohibited": [
+     "no label redesign",
+     "no on-screen URL or added text",
+     "no extra time after 1 s"
+    ]
+   }
+  ],
+  "instructions": {
+   "global": [
+    {
+     "id": "U-NO-ADDED-TEXT",
+     "kind": "prohibited",
+     "text": "no captions, subtitles, watermarks or added on-screen text",
+     "source": "sop",
+     "mandatory": true,
+     "except_in": []
+    },
+    {
+     "id": "U-EXACT-DIALOGUE",
+     "kind": "prohibited",
+     "text": "no dialogue other than the exact scripted lines, in order",
+     "source": "sop",
+     "mandatory": true,
+     "except_in": []
+    },
+    {
+     "id": "U-NO-IMPLIED-EFFECT",
+     "kind": "prohibited",
+     "text": "no implied product effects, benefit claims or before/after transformation imagery",
+     "source": "claims",
+     "mandatory": true,
+     "except_in": []
+    },
+    {
+     "id": "I-NO-SOB",
+     "kind": "prohibited",
+     "text": "no crying sounds, no sobbing, no music swell (restrained emotion)",
+     "source": "plan",
+     "mandatory": false,
+     "except_in": []
+    },
+    {
+     "id": "D-PRODUCT-1",
+     "kind": "prohibited",
+     "text": "no redesign or invented label text",
+     "source": "claims",
+     "mandatory": true,
+     "except_in": []
+    },
+    {
+     "id": "D-PRODUCT-2",
+     "kind": "prohibited",
+     "text": "no benefit claims or implied effects",
+     "source": "claims",
+     "mandatory": true,
+     "except_in": []
+    },
+    {
+     "id": "D-PRODUCT-3",
+     "kind": "prohibited",
+     "text": "no before/after or transformation imagery",
+     "source": "claims",
+     "mandatory": true,
+     "except_in": []
+    },
+    {
+     "id": "D-STYLE-1",
+     "kind": "critical",
+     "text": "identical style in all three segments",
+     "source": "plan",
+     "mandatory": false,
+     "except_in": []
+    },
+    {
+     "id": "D-STYLE-2",
+     "kind": "critical",
+     "text": "same kitchen layout on Day 1 and Day 8",
+     "source": "plan",
+     "mandatory": false,
+     "except_in": []
+    },
+    {
+     "id": "D-STYLE-3",
+     "kind": "critical",
+     "text": "characters must match AST_CHARSHEET_V1",
+     "source": "plan",
+     "mandatory": false,
+     "except_in": []
+    },
+    {
+     "id": "D-STYLE-4",
+     "kind": "critical",
+     "text": "no style drift toward 3D or photoreal",
+     "source": "plan",
+     "mandatory": false,
+     "except_in": []
+    }
+   ],
+   "character": {
+    "CHAR_MAYA": [
+     {
+      "id": "I-ID-MAYA",
+      "kind": "critical",
+      "text": "Maya must match AST_CHARSHEET_V1 exactly (face, hair, proportions)",
+      "source": "plan",
+      "mandatory": false,
+      "except_in": []
+     },
+     {
+      "id": "D-ID-CHAR_MAYA-1",
+      "kind": "critical",
+      "text": "face, eyes, skin tone and mole",
+      "source": "plan",
+      "mandatory": false,
+      "except_in": []
+     },
+     {
+      "id": "D-ID-CHAR_MAYA-2",
+      "kind": "critical",
+      "text": "height relative to Otis",
+      "source": "plan",
+      "mandatory": false,
+      "except_in": []
+     },
+     {
+      "id": "D-ID-CHAR_MAYA-3",
+      "kind": "critical",
+      "text": "gold hoops",
+      "source": "plan",
+      "mandatory": false,
+      "except_in": []
+     }
+    ],
+    "CHAR_OTIS": [
+     {
+      "id": "I-ID-OTIS",
+      "kind": "critical",
+      "text": "Otis must match AST_CHARSHEET_V1 exactly (face, hair, proportions)",
+      "source": "plan",
+      "mandatory": false,
+      "except_in": []
+     },
+     {
+      "id": "D-ID-CHAR_OTIS-1",
+      "kind": "critical",
+      "text": "face shape and smile lines",
+      "source": "plan",
+      "mandatory": false,
+      "except_in": []
+     },
+     {
+      "id": "D-ID-CHAR_OTIS-2",
+      "kind": "critical",
+      "text": "glasses",
+      "source": "plan",
+      "mandatory": false,
+      "except_in": []
+     },
+     {
+      "id": "D-ID-CHAR_OTIS-3",
+      "kind": "critical",
+      "text": "height and stoop",
+      "source": "plan",
+      "mandatory": false,
+      "except_in": []
+     }
+    ]
+   },
+   "environment": {
+    "LOC_KITCHEN": [
+     {
+      "id": "D-ENV-LOC_KITCHEN-1",
+      "kind": "critical",
+      "text": "layout identical on Day 1 and Day 8",
+      "source": "plan",
+      "mandatory": false,
+      "except_in": []
+     },
+     {
+      "id": "D-ENV-LOC_KITCHEN-2",
+      "kind": "critical",
+      "text": "window always back-left",
+      "source": "plan",
+      "mandatory": false,
+      "except_in": []
+     },
+     {
+      "id": "D-ENV-LOC_KITCHEN-3",
+      "kind": "critical",
+      "text": "the shelf stays above the counter",
+      "source": "plan",
+      "mandatory": false,
+      "except_in": []
+     }
+    ]
+   },
+   "scene": {},
+   "segment": [
+    {
+     "id": "I-WARD-SEG03",
+     "kind": "critical",
+     "text": "Day 8 wardrobe: Maya light denim jacket over navy-white striped top; Otis grey cardigan over pale blue shirt",
+     "source": "plan",
+     "mandatory": false,
+     "except_in": []
+    }
+   ],
+   "shot": {
+    "S14": [
+     {
+      "id": "S-S14-C1",
+      "kind": "critical",
+      "text": "the same violet cup as Day 1",
+      "source": "plan",
+      "mandatory": false,
+      "except_in": []
+     },
+     {
+      "id": "S-S14-C2",
+      "kind": "critical",
+      "text": "no lip movement during narration",
+      "source": "plan",
+      "mandatory": false,
+      "except_in": []
+     },
+     {
+      "id": "S-S14-P1",
+      "kind": "prohibited",
+      "text": "no product claims",
+      "source": "plan",
+      "mandatory": false,
+      "except_in": []
+     },
+     {
+      "id": "S-S14-P2",
+      "kind": "prohibited",
+      "text": "no text",
+      "source": "plan",
+      "mandatory": false,
+      "except_in": []
+     }
+    ],
+    "S15": [
+     {
+      "id": "S-S15-C1",
+      "kind": "critical",
+      "text": "the tin must match AST_PRODUCT_V1 exactly, label legible",
+      "source": "plan",
+      "mandatory": false,
+      "except_in": []
+     },
+     {
+      "id": "S-S15-C2",
+      "kind": "critical",
+      "text": "end 1 s after the line",
+      "source": "plan",
+      "mandatory": false,
+      "except_in": []
+     },
+     {
+      "id": "S-S15-P1",
+      "kind": "prohibited",
+      "text": "no label redesign",
+      "source": "plan",
+      "mandatory": false,
+      "except_in": []
+     },
+     {
+      "id": "S-S15-P2",
+      "kind": "prohibited",
+      "text": "no on-screen URL or added text",
+      "source": "plan",
+      "mandatory": false,
+      "except_in": []
+     },
+     {
+      "id": "S-S15-P3",
+      "kind": "prohibited",
+      "text": "no extra time after 1 s",
+      "source": "plan",
+      "mandatory": false,
+      "except_in": []
+     }
+    ]
+   },
+   "transition": {
+    "S13->S14": [
+     {
+      "id": "I-S13-S14-CUT",
+      "kind": "critical",
+      "text": "elliptical cut: segment 3 opens on its own planned first frame, tin already at the front-right corner",
+      "source": "plan",
+      "mandatory": false,
+      "except_in": []
+     }
+    ]
+   },
+   "overrides": []
+  },
+  "critical_instructions": [
+   "Day 8 wardrobe: Maya light denim jacket over navy-white striped top; Otis grey cardigan over pale blue shirt",
+   "characters must match AST_CHARSHEET_V1",
+   "identical style in all three segments",
+   "no style drift toward 3D or photoreal",
+   "same kitchen layout on Day 1 and Day 8"
+  ],
+  "prohibited_changes": [
+   "no before/after or transformation imagery",
+   "no benefit claims or implied effects",
+   "no captions, subtitles, watermarks or added on-screen text",
+   "no crying sounds, no sobbing, no music swell (restrained emotion)",
+   "no dialogue other than the exact scripted lines, in order",
+   "no implied product effects, benefit claims or before/after transformation imagery",
+   "no redesign or invented label text"
+  ],
+  "product": {
+   "required": true,
+   "assets": [
+    "AST_PRODUCT_V1"
+   ],
+   "rules": [
+    "label turned toward camera (at least three-quarter) whenever the tin is visible; fully legible in S15",
+    "Maya carries it level in two hands",
+    "never opened on camera (contents unknown)"
+   ]
+  },
+  "style_rules": [
+   "identical style in all three segments",
+   "same kitchen layout on Day 1 and Day 8",
+   "characters must match AST_CHARSHEET_V1",
+   "no style drift toward 3D or photoreal"
+  ],
+  "reference_assets": [
+   "AST_CHARSHEET_V1",
+   "AST_PRODUCT_V1"
+  ],
+  "qc_criteria": [
+   "no lip sync on narration",
+   "no padding",
+   "product accuracy",
+   "visual rhyme with S05"
+  ]
+ },
+ "supporting": {
+  "environments": [
+   {
+    "id": "LOC_KITCHEN",
+    "layout": "doorway on the left wall; small square wooden table centre; counter and stove along the right wall with an open shelf above; window on the back wall, left of centre",
+    "light": "back-left window (sun); no practical lamps",
+    "ambience": "fridge hum, distant clock tick"
+   }
+  ],
+  "shot_detail": [
+   {
+    "shot": "S14",
+    "composition": "Exact framing rhyme with S05 shows the change: the empty seat is filled and the second cup is used.",
+    "natural_details": "light steam from both cups",
+    "listener_reactions": "n/a",
+    "environment": {
+     "layout": "doorway on the left wall; small square wooden table centre; counter and stove along the right wall with an open shelf above; window on the back wall, left of centre",
+     "light_direction": "brighter, cooler morning sun from the same back-wall window; screen side per shot",
+     "props_visible": "both cups now full and in use; teapot centre; the new tin at the front-right corner of the table, label to camera",
+     "light_screen_side": "window light from upper screen-left"
+    },
+    "failure_modes": [
+     "the cup design changes"
+    ]
+   },
+   {
+    "shot": "S15",
+    "composition": "In-scene product moment instead of a hard packshot; the focus pull guides the eye to the brand as it is named.",
+    "natural_details": "light steam",
+    "listener_reactions": "n/a",
+    "environment": {
+     "layout": "doorway on the left wall; small square wooden table centre; counter and stove along the right wall with an open shelf above; window on the back wall, left of centre",
+     "light_direction": "brighter, cooler morning sun from the same back-wall window; screen side per shot",
+     "props_visible": "new tin on the table foreground, cups",
+     "light_screen_side": "window light from upper screen-left"
+    },
+    "failure_modes": [
+     "label warped or mirrored",
+     "padding"
+    ]
+   }
+  ],
+  "audio": {
+   "ambience": [
+    "Day 8 kitchen: fridge hum, faint birdsong through a window left ajar"
+   ],
+   "music": {
+    "authorized": false,
+    "note": "no music unless the owner approves"
+   }
+  },
+  "previous_context": "Otis smiling and nodding",
+  "next_context": "advertisement ends here",
+  "boundary_out": null,
+  "knowledge": [
+   {
+    "uid": "CP-00004",
+    "title": "Visualise the script's story spine",
+    "kind": "research"
+   },
+   {
+    "uid": "CP-00018",
+    "title": "Hold the payoff, not the clarity",
+    "kind": "research"
+   },
+   {
+    "uid": "CP-00020",
+    "title": "Show the product clearly, in short repeated moments",
+    "kind": "research"
+   },
+   {
+    "uid": "CP-00021",
+    "title": "In-scene branding over hard packshot cuts",
+    "kind": "research"
+   },
+   {
+    "uid": "CP-00028",
+    "title": "End on one clear, readable next step",
+    "kind": "research"
+   },
+   {
+    "uid": "CP-00029",
+    "title": "A brief resolution image before the brand moment",
+    "kind": "research"
+   },
+   {
+    "uid": "LES-000001",
+    "title": "SYNTHETIC: restate wardrobe in every segment",
+    "kind": "lesson"
+   }
+  ]
+ },
+ "essential_chars": 10158
+}

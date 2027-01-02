@@ -1,0 +1,14 @@
+{
+  "_comment": "Spending limits, enforced by tools/studio/budget.py. Loosening any value requires the owner to run 'studio budget authorize' in their own terminal; tightening is accepted automatically. Log changes in CHANGELOG.md. 2026-11-25: the owner wants no credit limit; the guard needs numbers, so every credit limit is set to 1,000,000 (effectively unlimited; the Revana account balance is the real cap). Costs are still reported before and after every request.",
+  "paid_generation_enabled": true,
+  "currency_unit": "studio_credits",
+  "max_credits_per_request": 1000000,
+  "max_credits_per_segment_including_retries": 1000000,
+  "max_credits_per_project": 1000000,
+  "max_credits_per_day": 1000000,
+  "max_generation_attempts_per_segment": 20,
+  "max_automatic_retries_per_segment": 0,
+  "require_owner_confirmation_above_credits": 1000000,
+  "on_unknown_cost": "block"
+}
+

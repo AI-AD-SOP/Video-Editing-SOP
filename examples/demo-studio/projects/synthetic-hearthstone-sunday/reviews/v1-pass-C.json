@@ -1,0 +1,30 @@
+[
+ {
+  "ref": "S02",
+  "severity": "MAJOR",
+  "issue": "The camera position contradicts its own framing and the axis. Seen from the back-right corner (by the window wall, on Otis's side), the left-wall doorway would be screen-right and Otis screen-left. The shelf on the right wall would be beside or behind the camera, not 'upper right'. Since this shot 'sets the axis', a generator following the position literally could flip the whole scene.",
+  "evidence": "angle: 'eye level from the back-right corner'; framing: 'doorway left third, table centre, Otis right third; shelf with flour jar visible upper right'; LOC_KITCHEN: master faces the back wall; window on back wall; shelf on right wall",
+  "suggestion": "Change the position to the front of the room facing the back wall (the master orientation), or the front-right corner. Keep the framing as written."
+ },
+ {
+  "ref": "S02, S05, S09, S14",
+  "severity": "MAJOR",
+  "issue": "The key relationship shots are staged side by side, which fits a horizontal frame, not a 9:16 vertical one. S05 and S14 are 'side angle across the table' two-shots and S02 and S09 put the characters in the left and right thirds. At 480x854 this either makes both faces small or crowds the frame edges. S14, the payoff rhyme, and S05, the turning point, carry most of the emotion.",
+  "evidence": "S05/S14 angle: 'side angle across the table'; S09 framing: 'path and steps left, door right'; S02 framing: 'doorway left third ... Otis right third'; format 9:16, 480p",
+  "suggestion": "Use depth instead of width. Shoot the table two-shots on a three-quarter diagonal, one character nearer and lower, the other further and higher, with faces in the upper third. Use the height difference (Maya a head taller) vertically. For S09, stage the path from bottom-left to the door at upper-right so the push-in brings them up the frame. S14 must still rhyme with S05, so change both together."
+ },
+ {
+  "ref": "S04",
+  "severity": "MINOR",
+  "issue": "The camera height can't match the shot. Maya is standing and Otis is seated, so a reverse over her shoulder can't be at seated eye level. Her shoulder would be above the frame, or the shot becomes a high angle down onto Otis. S01 is similar, with a 'slight high angle' at 'seated eye level'.",
+  "evidence": "S04 angle: 'reverse over Maya's shoulder'; height: 'seated eye level'; Maya state: standing. S01 angle: 'slight high angle'; height: 'seated eye level'",
+  "suggestion": "For S04, either accept a gentle high angle over her standing shoulder, which fits his diminished state, or make it a clean single without her shoulder. For S01, state one camera height, slightly above seated eye level."
+ },
+ {
+  "ref": "S13",
+  "severity": "MINOR",
+  "issue": "The shot-size intent contradicts itself. The rationale says S13 mirrors S08's close framing, but the shot is a medium close-up 'matches S10 size', and S08 is a close-up.",
+  "evidence": "S13 framing: 'matches S10 size'; rationale: 'Mirrors S08's close framing but in bright light'; S08 shot size: 'close-up'",
+  "suggestion": "If the grief-to-warmth rhyme is the point, match S08: close-up, eyes in the upper third, the same three-quarter-left orientation. Otherwise remove the S08 claim from the rationale."
+ }
+]

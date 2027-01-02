@@ -1,0 +1,14 @@
+# Normalize line endings for text files; keep Windows scripts as CRLF.
+* text=auto
+*.cmd text eol=crlf
+*.bat text eol=crlf
+*.sh text eol=lf
+*.mp4 binary
+*.mov binary
+*.db binary
+# Fingerprinted demo files: never convert their line endings (a changed byte fails the hash check).
+examples/demo-studio/** -text
+*.pdf binary
+*.webp binary
+*.png binary
+*.jpg binary

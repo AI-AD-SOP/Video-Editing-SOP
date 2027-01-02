@@ -1,0 +1,29 @@
+{
+ "_comment": "Phase 12 delivery/render profile (proposed default; see docs/production/DELIVERY_SPEC.md). Changing it changes every assembly's inputs fingerprint, so existing drafts become stale. No captions, music, overlays or end cards are ever added by default.",
+ "profile_id": "vertical-480p-h264-aac-v1",
+ "geometry": {
+  "short_side": 480,
+  "aspect": [9, 16],
+  "aspect_tolerance": 0.01,
+  "policy": "keep the shared source geometry (e.g. 480x854) when every segment has it; otherwise downscale to the most common 480p geometry with the same aspect; never upscale, crop or stretch"
+ },
+ "frame_rate": {
+  "policy": "keep the shared source rate when every segment is constant-rate at the same rate; otherwise convert to fallback_fps (documented normalization)",
+  "fallback_fps": "24/1",
+  "vfr_tolerance": 0.02
+ },
+ "video": {"codec": "libx264", "preset": "medium", "crf": 18, "pix_fmt": "yuv420p", "colorspace": "bt709",
+           "color_primaries": "bt709", "color_trc": "bt709", "color_range": "tv"},
+ "audio": {"codec": "aac", "bitrate": "192k", "sample_rate": 48000, "channels": 2},
+ "container": {"format": "mp4", "faststart": true},
+ "allow_stream_copy": true,
+ "max_av_length_delta_seconds": 0.25,
+ "review_loudness": {
+  "integrated_lufs": -16.0,
+  "true_peak_dbtp": -1.0,
+  "tolerance_lu": 2.0,
+  "note": "A configurable REVIEW target for consistent listening, not a claimed platform requirement. Gain is never applied automatically; see the opt-in audio mix plan."
+ },
+ "audio_mix_plan": {"max_gain_up_db": 3.0, "max_gain_down_db": 6.0, "match_tolerance_lu": 1.5,
+                    "join_fade_ms": 10, "join_fade_only_below_dbfs": -45}
+}

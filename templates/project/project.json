@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "project_id": "<project-id, e.g. 2027-01-everwell-recipe>",
+  "brand": "everwell",
+  "title": "<working title>",
+  "sop_id": "everwell-production-sop",
+  "sop_version": "2.0",
+  "sop_sha256": "<copy from config/sop.json>",
+  "settings": {
+    "platform": "unknown",
+    "aspect_ratio": "unknown",
+    "resolution": "480p",
+    "language": "unknown",
+    "target_audience": "unknown",
+    "cta": "unknown"
+  },
+  "unknowns": ["platform", "aspect_ratio", "language", "target_audience", "cta"]
+}

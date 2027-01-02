@@ -1,0 +1,12 @@
+{
+ "_comment": "Phase 10 reasoning (OpenAI) budget in USD. SEPARATE from Revana credits (config/budget.json) and from ChatGPT subscriptions. Disabled and zero until the owner sets standing limits (owner decision topic reasoning_standing_limits, or studio reasoning budget-authorize).",
+ "paid_reasoning_enabled": false,
+ "max_usd_per_request": 0,
+ "max_usd_per_project": 0,
+ "max_usd_per_day": 0,
+ "max_usd_per_month": 0,
+ "max_attempts_per_task": 2,
+ "max_concurrent_requests": 1,
+ "max_review_rounds": 3,
+ "max_output_tokens_cap": 0
+}

@@ -1,0 +1,15 @@
+{
+ "plan_version": 2,
+ "plan_sha256": "2f4bfa8b0ed0c05f3600487bcb61d505b125e219dea281f4976d4607715a8ade",
+ "pass": "G",
+ "result": "pass",
+ "findings": [
+  {
+   "ref": "claims/register.json",
+   "severity": "MINOR",
+   "issue": "The 'good tin' to 'new tin' heritage inference and the Day 1/Day 8 before/after shape are recorded only as claims flags in the plan. The project claims register is empty, and neither item is an open question for the owner, although v1 suggested both.",
+   "evidence": "claims/register.json: \"claims\": []; Section 2 claims flags (two 'review G' entries); Open questions: no claims/structure item",
+   "suggestion": "Add an open question asking the owner to confirm the Day 1 -> Day 8 structure and the old-tin/new-tin juxtaposition are acceptable. Log the implied-heritage risk in the claims register as an implied-claim risk with mitigation (old tin unbranded, SEG01 hard QC). No dialogue change."
+  }
+ ]
+}

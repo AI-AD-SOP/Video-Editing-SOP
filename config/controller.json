@@ -1,0 +1,12 @@
+{
+ "_comment": "Phase 12: how dashboard tasks that wait for Claude are processed. 'manual' = a Claude Code session the owner opens runs `studio tasks next`. 'claude_cli' (official unmodified `claude -p` with the owner's subscription login, restricted tools, no API key) needs the OWNER's explicit authorization via `studio controller authorize --words ...` (terminal confirmation). Never set by Claude.",
+ "mode": "manual",
+ "live_cli": {
+  "enabled": false,
+  "authorized_by_owner": null,
+  "executable": "claude",
+  "model": null,
+  "max_turns": 40,
+  "timeout_seconds": 3600
+ }
+}

@@ -1,0 +1,171 @@
+{
+  "subject": "plan-v5",
+  "subject_sha256": "dd5f23631949d16a059c220b8d46183a6fbadb1d6cb21f9c11b6139ca898038a",
+  "reviewer": "continuity-reviewer",
+  "result": "issues",
+  "scope_note": "SYNTHETIC demo project (fictional brand). Plan-level review only: no footage, observations or previews exist, so nothing here is a statement about real output. Deterministic results (14 complete contracts, no blocking/repair findings, intentional Day 1->Day 8 wardrobe, complete fallback contracts) were taken as given and not re-checked.",
+  "findings": [
+    {
+      "ref": "instructions: I-ID-MAYA, I-ID-OTIS",
+      "severity": "MAJOR",
+      "category": "instruction_scope",
+      "issue": "The character-scope identity instructions require each character to match AST_CHARSHEET_V1 'exactly (face, hair, proportions)' in every segment. But hairstyle and grooming change by day on purpose: Maya has a bun on Day 1 and wears her hair down on Day 8, and Otis has stubble and flattened hair on Day 1 but is shaved and combed on Day 8. Whichever hairstyle the sheet shows, this rule contradicts one of the days, and it outranks the shot-level grooming fields. There is also no segment-scope grooming instruction to match I-WARD-SEG01/02/03, so the day-change grooming cue (part of the S09 day_change_cue) exists only in per-shot fields.",
+      "evidence": "instructions[I-ID-MAYA].text, instructions[I-ID-OTIS].text; characters[CHAR_MAYA].variable_states ('hairstyle: bun on Day 1, down on Day 8'); characters[CHAR_OTIS].variable_states ('grooming: stubble on Day 1, shaved on Day 8'); S01-S08 vs S09-S15 characters[].grooming",
+      "basis": "observed",
+      "suggestion": "Narrow the identity instructions to permanent traits (face, hair colour/length/hairline, eyes, skin, mole, glasses, proportions, height relation). Add segment-scope or story-day-scope critical grooming instructions, for example 'Day 1: Maya loose low bun; Otis grey stubble, hair flattened on one side' and 'Day 8: Maya hair down tucked behind ears; Otis freshly shaved, hair combed back'. These sit beside the wardrobe instructions and could also name the trousers, which the I-WARD texts leave out."
+    },
+    {
+      "ref": "S08->S09",
+      "severity": "MAJOR",
+      "category": "lighting / transition_class",
+      "issue": "The time jump is meant to be shown with light, location and wardrobe, with no text allowed. The transition's may_change list and SC2's chronology say the light becomes 'brighter, cooler'. But S09 and S10 describe 'low morning sun from screen-right, warm rim light on faces', which is the same quality as Day 1 ('warm low morning sun'). The generator would get contradictory light direction for the shot that has to carry the day change, which weakens one of only three cues. The plan already lists a viewer risk that S09 reads as the same day (Maya stepping out for a tin), so this matters.",
+      "evidence": "transitions[S08->S09].may_change ('light: brighter, cooler'); chronology[SC2].lighting ('bright, cooler morning sun'); S09/S10 environment.light_direction ('low morning sun from screen-right, warm rim light on faces'); environments[LOC_PORCH].light_sources ('low morning sun'); style_bible lighting ('Day 8 brighter and cooler')",
+      "basis": "observed",
+      "suggestion": "Make S09/S10 light agree with the Day 8 rule: higher, brighter, cooler sun with a soft-blue sky fill, and a neutral rather than warm rim. Add 'Day 1 warm low amber light must not carry into Day 8' to the transition contract."
+    },
+    {
+      "ref": "S08->S09 / SEG02 start_state",
+      "severity": "MAJOR",
+      "category": "references / instruction_scope",
+      "issue": "The smaller ellipsis (S13->S14) has an explicit instruction (I-S13-S14-CUT) and a SEG03 start_state that say the segment opens on its own planned first frame and is 'not seeded from SEG02's last frame'. The larger jump has neither: S08->S09 is seven days and a new location. Under the 'accepted observed ending defines the next start' principle, SEG02 could be seeded with or referenced to SEG01's last frame: a Day 1 kitchen close-up with stubble, warm light and the Day 1 cardigan context. That would drag Day 1 state across the jump.",
+      "evidence": "segments[SEG02].start_state (no 'not seeded' note) vs segments[SEG03].start_state; instructions[] has I-S13-S14-CUT but no S08->S09 equivalent",
+      "basis": "inferred",
+      "suggestion": "Add a segment-scope instruction for SEG02 stating that it opens on its own planned first frame (Maya at the foot of the porch steps, Day 8) and that no SEG01 frame is used as a first-frame or continuity reference. Only identity (AST_CHARSHEET_V1) and product (AST_PRODUCT_V1) references should carry across. A person should confirm how the brief compiler treats a time_jump boundary when choosing references."
+    },
+    {
+      "ref": "S10->S11 (fallback split contract)",
+      "severity": "MAJOR",
+      "category": "props / transition_contract",
+      "issue": "The must_match list says 'Maya carries TIN_NEW (AST_PRODUCT_V1) in both hands'. S11 opens with the tin already on the counter (label to camera), Maya empty-handed and both characters at the counter. If the split is activated, the SEG02b brief would require a held tin that the opening frame says is set down, and the generator may resolve this by keeping the tin in her hands and losing the counter placement. The may_change list also leaves out the position changes: porch top step / doorway to counter, Maya's hands, and the tin moving to the counter. S10 does not show Maya at all (excluded), so her 'carries the tin' state is not even observable at the end of S10.",
+      "evidence": "transitions[S10->S11].must_match; S11.state_in (CHAR_MAYA holding []); S11.boundary.intentional_changes (prop:TIN_NEW -> on the counter); S10.camera.excluded ('Maya')",
+      "basis": "observed",
+      "suggestion": "Move 'Maya carries TIN_NEW' out of must_match. Keep 'TIN_NEW identical to AST_PRODUCT_V1 and to its S09 appearance' as must_match, and add to may_change: 'TIN_NEW now on the counter, label to camera; Maya hands free; both now at the counter (minutes later)'."
+    },
+    {
+      "ref": "S08->S09",
+      "severity": "MINOR",
+      "category": "transition_contract",
+      "issue": "The may_change list covers outfit, shirt, Otis's shave and combing, location and light, but not Maya's hairstyle (loose low bun to hair down, tucked behind ears). Because I-ID-MAYA requires 'hair' to match the sheet, QC could flag an unlisted change at a segment boundary as identity drift, or the generator could carry the Day 1 bun forward. Otis's dark brown trousers stay the same on both days but are not in must_match; this is minor.",
+      "evidence": "transitions[S08->S09].may_change; S09.characters[CHAR_MAYA].grooming; S09.boundary.intentional_changes (no grooming:CHAR_MAYA entry)",
+      "basis": "observed",
+      "suggestion": "Add 'Maya's hairstyle: Day 8, hair down tucked behind her ears' to may_change and a grooming:CHAR_MAYA entry to S09 intentional_changes, then align with the first finding."
+    },
+    {
+      "ref": "S08->S09 / S07 intentional_changes",
+      "severity": "MINOR",
+      "category": "screen_direction",
+      "issue": "The must_match list says 'screen sides: Maya left, Otis right', but at the end of SEG01 Maya is on Otis's right, at the shelf (S07 marks this change as intentional). So S09 restores the master sides rather than matching the previous ending, and the contract should say so. S07's note also says she 'returns to the left side when seated in S14', but she is screen-left again from S09 onward.",
+      "evidence": "transitions[S08->S09].must_match; S07.boundary.intentional_changes (screen_side:CHAR_MAYA ... 'returns to the left side when seated in S14'); S09/S11 screen_position",
+      "basis": "observed",
+      "suggestion": "Reword to 'screen sides restored to the master: Maya left, Otis right (Maya was on Otis's right at the end of S07/S08)', and correct the S07 note to 'from S09 onward'."
+    },
+    {
+      "ref": "S13->S14",
+      "severity": "MINOR",
+      "category": "transition_contract",
+      "issue": "Calling this a time_jump (an ellipsis of minutes in the same room on the same day) is reasonable. But 'the new tin at the front-right corner of the table' appears in BOTH must_match and may_change. That is not true at the end of S13: the tin is on the counter (S11). It is a requirement for SEG03's opening, not a state to match across the cut. The may_change list also leaves out the teapot moving from the counter to the table centre (S14 props_visible) and the kettle no longer appearing.",
+      "evidence": "transitions[S13->S14].must_match and .may_change; S11.boundary.props_state (new tin on the counter); S14.environment.props_visible ('teapot centre'); props[TEAPOT].home_location ('counter')",
+      "basis": "observed",
+      "suggestion": "Remove the tin item from must_match and keep it only in may_change and in SEG03's opening state. Add 'teapot now on the table centre; kettle back on the stove or out of frame' to may_change."
+    },
+    {
+      "ref": "S13->S14, S04->S05 (split), all independently generated joins",
+      "severity": "MINOR",
+      "category": "audio / lighting",
+      "issue": "Several contracts promise 'the same room tone continues across the join', but each side is a separate generation, so fridge hum pitch, clock-tick tempo and the Day 8 window birdsong will be re-synthesised and will probably not match. Picture will drift the same way: S13->S14's must_match says 'bright light' but does not pin the window side (upper screen-left in S14) or the colour temperature. S10->S11 does not have this problem because a planned ambience change masks the seam.",
+      "evidence": "transitions[S13->S14].audio and must_match; transitions[S04->S05].audio ('room tone continues'); audio_bible.ambience_by_location",
+      "basis": "inferred",
+      "suggestion": "Plan a single per-location room-tone bed (or a short cross-fade) laid in during assembly under every generated join where ambience should continue. Add 'window light from upper screen-left, Day 8 cooler colour temperature' to the S13->S14 must_match."
+    },
+    {
+      "ref": "S04->S05 (fallback split)",
+      "severity": "MINOR",
+      "category": "eyeline / opening_state",
+      "issue": "A split here starts SEG01b on a new angle, which helps, but its first frame is under-specified and partly contradictory. Maya's state_in is 'two steps inside ... hands loosely clasped', her start_pose is 'stepping to the empty chair', her begin_action is 'standing by the chair' and her hands field is 'rests a hand on the chair back'. S04 ends with Otis's gaze on the violet cup, while S05 has him looking at Maya, and neither Otis's gaze nor his fingertips on the mug is in must_match. The most likely breaks are an eyeline jump (Otis already locked on Maya in frame 1 with no motivated lift) and Maya starting in a different place or already touching the chair.",
+      "evidence": "S05.state_in, S05.characters[CHAR_MAYA].start_pose/hands, S05.performance_detail.begin_action; S04.boundary.gaze ('Otis to the violet cup'); transitions[S04->S05].must_match",
+      "basis": "observed",
+      "suggestion": "Fix one S05 first frame: Maya standing, hands clasped, a step from the grandmother's chair; Otis seated, fingertips on his mug, eyes still on the violet cup and lifting to Maya within the first ~0.5 s. Add Otis's gaze and fingertips-on-mug to must_match."
+    },
+    {
+      "ref": "S04->S05 (fallback split) references",
+      "severity": "MINOR",
+      "category": "references / spatial",
+      "issue": "S05 is the first front-left diagonal view of the kitchen and the first clear view of the grandmother's chair. A second generation would have only the character sheet and a text layout, so the table, chairs, cup and mug designs, wall colours and window would be re-invented. The must_match list names the cups' states but not their appearance, and does not name the chair, the table or the window.",
+      "evidence": "transitions[S04->S05].must_match; S05.generation.essential_refs ('AST_CHARSHEET_V1' only); segments[SEG01].reference_strategy ('kitchen layout described')",
+      "basis": "inferred",
+      "suggestion": "If the split is activated, attach a single accepted still from SEG01a (the S02 wide, which shows geography, cups and shelf) as an environment-only reference, not the whole segment. Add 'violet teacup and saucer design, white enamel mug with blue rim, table and chair design as in SEG01a' to must_match."
+    },
+    {
+      "ref": "S07->S08 (and S06)",
+      "severity": "MINOR",
+      "category": "eyeline / spatial",
+      "issue": "In S07 Maya, at the shelf on the right wall, turns screen-left toward Otis. The reaction cut then shows Otis in close-up, also facing screen-left (at the violet cup). That is geographically correct (she is behind him), but no shot establishes this inverted relationship, so consecutive 'speaker / answer' shots with both looking screen-left can read as an eyeline mismatch. In S06 Otis, facing screen-left, has to point 'up and to screen-right' at a shelf that is behind him on the right wall, which needs a large over-the-shoulder turn the plan does not describe.",
+      "evidence": "S07.camera.screen_direction, S07.camera.excluded ('Otis'); S08.camera.screen_direction, S08.performance.actions; S06.camera.framing ('hand points up and to screen-right'), S06.characters[CHAR_OTIS].body_orientation",
+      "basis": "opinion",
+      "suggestion": "Either let S07's frame include a soft edge of Otis's back or shoulder in the left foreground (which establishes that she is behind him), or note in S08 that his not turning toward her is the point. In S06, describe the gesture as a thumb or finger over his right shoulder with a half turn of the head."
+    },
+    {
+      "ref": "S06->S07",
+      "severity": "MINOR",
+      "category": "logic / audio",
+      "issue": "The timing of Maya's rise is inconsistent. S06 puts the chair scrape 'at the end of the line', while S07's intentional change says she rose 'during Otis's line'. S07 then opens with the tin already coming down, which leaves no time for her to walk from the left side of the table, past Otis, to the right wall. The eye-trace cut can absorb an ellipsis, but the brief should not contradict itself about when the scrape occurs.",
+      "evidence": "S06.audio.sound_cues; S07.boundary.intentional_changes (state:CHAR_MAYA reason); S07.performance_detail.begin_action",
+      "basis": "observed",
+      "suggestion": "Pick one timing (scrape at the end of L007 is the more natural choice) and state in the S06->S07 transition that the walk to the shelf is elided by the eye-trace cut."
+    },
+    {
+      "ref": "S03",
+      "severity": "MINOR",
+      "category": "spatial",
+      "issue": "S03 is an over-the-shoulder shot from behind the seated Otis toward Maya, who stands 'two steps inside' from the doorway on the left wall. That doorway is directly behind her in this angle, yet camera.excluded lists 'doorway'. Asking the generator to exclude something that geometry puts in frame invites it to move the doorway or invent a solid wall, so the room layout changes between S02 and S03.",
+      "evidence": "S03.camera.excluded ('doorway'); S02.state_out (Maya 'two steps inside, left of the table'); environments[LOC_KITCHEN].layout",
+      "basis": "inferred",
+      "suggestion": "Allow the doorway soft and out of focus behind Maya (consistent with S02), or tighten S03 enough that the background is only an unfocused wall plane."
+    },
+    {
+      "ref": "S03->S04",
+      "severity": "MINOR",
+      "category": "shot_size",
+      "issue": "S04's framing says 'matching size to S03', but S03 is a 'medium shot' and S04 a 'medium close-up'. The matched-reverse intent (CP-00013) and S03's QC criterion 'matching OTS coverage with S04' are therefore ambiguous.",
+      "evidence": "S03.camera.shot_size ('medium shot'); S04.camera.shot_size ('medium close-up'), S04.camera.framing",
+      "basis": "observed",
+      "suggestion": "Decide whether the reverse is matched (both medium or both MCU) or a deliberate slight tightening on Otis, and make the fields agree."
+    },
+    {
+      "ref": "S11 (and S11->S12)",
+      "severity": "MINOR",
+      "category": "spatial / physical",
+      "issue": "S11's rationale claims the 'same axis as Day 1', but its camera ('eye level from the table') faces the counter on the right wall, about 90 degrees from the master, which faces the back wall. This is a valid setup, but the claim may push the generator toward a back-wall view. Also, the kettle is on the stove and Otis is 'beside the stove' with Maya on his left, so Maya has to reach across him to lift it at the end of S11. S12 then has the spout entering from screen-left.",
+      "evidence": "S11.cinematography_rationale; S11.camera.angle; S11.characters (Otis 'at the counter by the stove', Maya 'left of Otis'); S11.performance.actions; S12.camera.framing",
+      "basis": "inferred",
+      "suggestion": "Reword to 'same screen sides as Day 1 (Maya left, Otis right), camera facing the counter wall'. Place the kettle on a hob at Maya's (screen-left) end, or have Otis slide it toward her as he speaks."
+    },
+    {
+      "ref": "instructions: I-OLD-TIN",
+      "severity": "MINOR",
+      "category": "instruction_scope",
+      "issue": "This claims-sourced rule is scoped to SC1 only. On Day 8 (SC3), S11 frames the counter on the right wall, where the shelf that held the old tin sits directly above, and the plan never says where the old tin is on Day 8 or whether it is visible. A generator could put the old tin on the shelf next to the product tin, or make it look like the product, with no rule in scope. That is the 'grandmother favoured this brand' implied-claim risk the plan itself flags.",
+      "evidence": "instructions[I-OLD-TIN].scope/target ('scene', 'SC1'); props[TIN_OLD].continuity_notes ('Day 1 only'); S11.camera.visible/excluded (shelf not mentioned); script_interpretation.claims_flags[2]",
+      "basis": "inferred",
+      "suggestion": "Widen I-OLD-TIN to project scope, or add an SC3 rule: 'the old tin is not visible on Day 8; if the shelf is in frame, it shows only the flour jar'. Flag this to the owner because the source is claims."
+    },
+    {
+      "ref": "instructions: I-S13-S14-CUT",
+      "severity": "MINOR",
+      "category": "instruction_scope",
+      "issue": "The text ('segment 3 opens on its own planned first frame, tin already at the front-right corner') is an opening-state rule for SEG03, but it is scoped to the transition. Depending on how transition-scoped instructions are compiled, it could appear in SEG02's outgoing brief and push the tin onto the table before the ellipsis, when the tin should stay on the counter through S13.",
+      "evidence": "instructions[I-S13-S14-CUT].scope/target; S11/S13 props state (tin on the counter)",
+      "basis": "inferred",
+      "suggestion": "Re-scope it to segment SEG03 (opening), and keep a transition-scope note only for the 'do not seed from SEG02's last frame' part."
+    },
+    {
+      "ref": "instructions: I-WARD-SEG01, I-WARD-SEG02 under fallback splits",
+      "severity": "MINOR",
+      "category": "instruction_scope",
+      "issue": "Wardrobe is the critical lesson (LES-000001), and its instructions target the segment IDs SEG01, SEG02 and SEG03. If a fallback split creates new generation units (for example SEG01a/SEG01b), the plan does not show whether these instructions are inherited. Wardrobe is really a story-day property, and story days survive a split.",
+      "evidence": "instructions[I-WARD-SEG01..03].scope ('segment'); segments[SEG01/SEG02].fallback_splits",
+      "basis": "inferred",
+      "suggestion": "Scope the wardrobe (and the proposed grooming) instructions by scene or story day (SC1 = Day 1; SC2+SC3 = Day 8), or have a person confirm that the compiler copies segment-scoped instructions into both halves of a split."
+    }
+  ]
+}

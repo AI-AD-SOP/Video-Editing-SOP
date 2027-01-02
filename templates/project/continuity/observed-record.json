@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "kind": "observed",
+  "project_id": "<project-id>",
+  "segment_id": "SEG01",
+  "segment_index": 1,
+  "version_no": 1,
+  "source_sha256": "<sha256 of the exact footage version>",
+  "status": "candidate",
+  "recorded_at": "<ISO timestamp>",
+  "recorded_by": "<who/what recorded it>",
+  "ending_state": {
+    "story_day": "unknown", "story_time": "unknown", "location_id": "unknown",
+    "characters": [
+      {"character_id": "CHAR_<NAME>", "face_hair_grooming": "unknown", "wardrobe_state_id": "unknown",
+       "accessories": "unknown", "emotional_state": "unknown", "posture": "unknown", "body_orientation": "unknown",
+       "screen_position": "unknown", "gaze": "unknown", "hands": "unknown", "held_objects": "unknown"}
+    ],
+    "props": [{"id": "<prop>", "location": "unknown", "condition": "unknown"}],
+    "products": [],
+    "environment": {"layout": "unknown", "lighting": "unknown", "color": "unknown"},
+    "camera": {"position": "unknown", "composition": "unknown", "screen_direction": "unknown", "movement": "unknown"},
+    "last_completed_action": "unknown",
+    "last_spoken_line_id": "unknown",
+    "audio": {"ambience": "unknown", "voice_reference": "unknown"},
+    "end_frame_ref": "unknown"
+  },
+  "accepted_deviations": [],
+  "_how_to_fill": "Replace 'unknown' only with {\"value\": ..., \"evidence\": [{\"type\": \"frame\", \"ref\": \"<file>\", \"timecode\": \"00:00:29.8\"}]}. Status becomes 'accepted' only after the owner approves this exact version."
+}

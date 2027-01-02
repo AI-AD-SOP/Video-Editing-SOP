@@ -1,0 +1,86 @@
+{
+ "_comment": "Phase 10 role routing between Claude (controller) and a second model. Owner-editable. See docs/production/MULTI_MODEL_ENGINE.md.",
+ "schema_version": 1,
+ "second_model": "openai",
+ "roles": {
+  "creative_director": {
+   "default_mode": "claude_first_gpt_review",
+   "fallback": "claude_path",
+   "gpt_required": false,
+   "max_rounds": 2
+  },
+  "shot_planner": {
+   "default_mode": "claude_first_gpt_review",
+   "fallback": "claude_path",
+   "gpt_required": false,
+   "max_rounds": 2
+  },
+  "plan_reviewer": {
+   "default_mode": "claude_first_gpt_review",
+   "fallback": "claude_path",
+   "gpt_required": false,
+   "max_rounds": 2
+  },
+  "continuity_reviewer": {
+   "default_mode": "claude_first_gpt_review",
+   "fallback": "claude_path",
+   "gpt_required": false,
+   "max_rounds": 2
+  },
+  "prompt_specialist": {
+   "_comment": "OD-044 (owner 2026-12-01): GPT writes the prompt of every segment; if GPT is unavailable, continue on the Claude path rather than stall",
+   "default_mode": "claude_first_gpt_review",
+   "fallback": "claude_path",
+   "gpt_required": true,
+   "max_rounds": 2
+  },
+  "visual_qc_reviewer": {
+   "_comment": "OD-072 (owner 2026-12-22): GPT checks every segment before it is presented; never stall the ad if it is unavailable",
+   "default_mode": "claude_first_gpt_review",
+   "fallback": "claude_path",
+   "gpt_required": true,
+   "max_rounds": 2
+  },
+  "repair_reviewer": {
+   "default_mode": "claude_first_gpt_review",
+   "fallback": "claude_path",
+   "gpt_required": false,
+   "max_rounds": 2
+  },
+  "reference_analyst": {
+   "default_mode": "claude_only",
+   "fallback": "claude_path",
+   "gpt_required": false,
+   "max_rounds": 2
+  },
+  "learning_reviewer": {
+   "default_mode": "claude_only",
+   "fallback": "claude_path",
+   "gpt_required": false,
+   "max_rounds": 2
+  }
+ },
+ "risk_weights": {
+  "hero_shot": 2,
+  "identity_or_product_continuity": 2,
+  "complex_dialogue": 2,
+  "repair_boundary": 2,
+  "difficult_visual_transformation": 2,
+  "repeated_failures": 3,
+  "reviewer_disagreement": 3,
+  "evidence_gap": 1,
+  "first_plan_version": 1
+ },
+ "thresholds": {
+  "second_opinion_at": 2,
+  "deep_review_at": 4
+ },
+ "deterministic_only_tasks": [
+  "technical_measurement",
+  "script_word_comparison",
+  "budget_check",
+  "schema_validation",
+  "approval_binding",
+  "file_hash_check"
+ ]
+}

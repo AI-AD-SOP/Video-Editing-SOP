@@ -1,0 +1,121 @@
+{
+  "plan_version": 3,
+  "plan_sha256": "ba825d6cb2a822e3badfd9c3f8b06d5dac1a6d5a23599853d4cbe4c153e911ef",
+  "reviewer": "plan-reviewer",
+  "reviewed_at": "2026-11-24",
+  "previous_review": "reviews/review-v2-BCDEFG.json (plan v2, sha 2f4bfa8b...)",
+  "note": "SYNTHETIC demo review, third and final bounded iteration. Subjective passes B-G only; deterministic checks were not repeated. 'pass' means no BLOCKER/MAJOR found in that pass; it is never approval. The product-reference gap (synthetic placeholder, all packaging details unknown) is a tracked production blocker (PRODUCTION_PRODUCT_REFERENCE), not a planning defect. The no-added-on-screen-text rule is attributed to official SOP section 01. plan_sha256 was computed with studio.planning.state.plan_fingerprint and matches the plan_sha256 printed in plan/mega-context.md and in briefs SEG01-SEG03, so the rendered plan and briefs were checked against plan v3. Briefs were read as compiled; compiler.py was not re-read in this iteration.",
+  "v2_resolution": [
+    {"v2_ref": "B / S07 leftover fields", "v2_severity": "MINOR", "status": "resolved (two small leftovers)",
+     "evidence": "Characters hands: 'lowers the tin from the shelf, thumbs the lid up'; action progression: 'lowers, thumbs the lid up, looks'; boundary first state: 'Maya lowering the tin from the shelf'; state out posture: 'standing flat-footed at the counter, tin in left hand, turned toward Otis'. Leftovers: state in holding [] although the first frame has the tin already in her hand; cinematography rationale still says 'the reach is simple and readable' (new finding B/S07)."},
+    {"v2_ref": "B / S06 competing eyelines", "v2_severity": "MINOR", "status": "resolved",
+     "evidence": "supporting behavior: 'Otis keeps his eyeline on the shelf; only the off-screen chair scrape signals Maya rising to fetch the tin (v3, review B)'; listener reactions: 'Maya rising is heard off-screen'; boundary gaze 'up-right to the shelf'. The 'eyes follow Maya as she rises' instruction is gone. No regression: eye contact still reads 'Maya first, then the shelf', which is one left-to-right move."},
+    {"v2_ref": "B / S09 and SC2 timeline motivation", "v2_severity": "MINOR", "status": "resolved",
+     "evidence": "S09 grooming change reason: 'he got ready in case she came: renewed routine (narrative, not a product effect)'; SC2 Otis: 'hopeful → delighted', reason 'a week later he got ready in case she came'."},
+    {"v2_ref": "B / L011 off-screen promise", "v2_severity": "MINOR", "status": "resolved",
+     "evidence": "Section 2 ambiguities: 'L011 quotes a promise ... that is never shown: an intentional off-screen beat carried by S09's playful delivery and Otis's \"hopeful but unsure\" reaction. No dialogue or visual is added (review v2, B)'."},
+    {"v2_ref": "B / S12 teapot swirl", "v2_severity": "MINOR", "status": "resolved",
+     "evidence": "S12 actions: 'teapot swirled by its handle, other hand on the lid'; object handling: '... (the body is hot)'; end action 'teapot settled, both hands on it, kettle on the counter' stays consistent with state out holding []."},
+    {"v2_ref": "C / stale boundary fields (S02, S05, S14, S13)", "v2_severity": "MINOR", "status": "resolved",
+     "evidence": "S02 camera relationship: 'wide from the front-right, facing the back wall'; S05 and S14: 'three-quarter diagonal two-shot'; S13 transition to next: 'scene_change'. 'scene_change' is not the literal 'time_jump' suggested, but S08 (whose table kind is also time_jump) uses the same boundary value, so this looks like the boundary-field vocabulary and is now consistent. The suggested deterministic check was not verified by this review."},
+    {"v2_ref": "E / S07 camera position given two ways", "v2_severity": "MINOR", "status": "resolved",
+     "evidence": "angle: 'eye level from the front end of the counter, looking along the right wall toward the shelf'; boundary camera relationship: 'from the front end of the counter'; light screen side: 'window light from ahead-left in frame (camera at the front end of the counter, back-wall window beyond)'. The geometry checks out: the window is back-left of the room, so it sits ahead-left of a camera at the front-right corner looking toward the back. The compiled SEG01 brief carries the new angle string."},
+    {"v2_ref": "E / S01, S03 light wording", "v2_severity": "MINOR", "status": "resolved",
+     "evidence": "S01: 'warm rim on the screen-left side of his face'; S03: 'window light from screen-right, beyond Maya, across her face'."},
+    {"v2_ref": "F / shot-scoped instructions merged segment-wide", "v2_severity": "MAJOR", "status": "resolved",
+     "evidence": "SEG01 brief: 'S01 only — prohibited: do not show Maya'; 'S06 only — prohibited: do not show the tin yet'. SEG02 brief: 'S12 only — critical: Maya's light denim jacket cuff visible; Otis is not in frame'; 'S12 only — prohibited: no face shown'. The 'whole segment' lists now hold only items shared by every shot (SEG01: Day 1 wardrobe and identity) plus plan-wide product and text rules. No unscoped contradiction remains in SEG01-SEG03. A small side effect of the new scoping is listed as new finding F/brief scoping."},
+    {"v2_ref": "F / fallback split boundary plans", "v2_severity": "MINOR", "status": "partially resolved",
+     "evidence": "S04->S05 now has must match (Day 1 wardrobe, identities, Maya standing left, Otis seated right, violet cup full on the left, mug on the table, warm back-wall light) and may change (camera position and shot size). SEG02 rationale records 'Fallback ... owner-approved split at S10 -> S11'; risks list both fallbacks. Not done: the S10->S11 transition still has empty must match / may change, so the recorded SEG02 fallback has no boundary plan (new finding F/S10->S11). The S04->S05 list omits grooming (new finding E/S04->S05)."},
+    {"v2_ref": "F / S09 label legibility vs handling rule and CP-00020", "v2_severity": "MINOR", "status": "resolved",
+     "evidence": "Handling rule: 'label turned toward camera (at least three-quarter) whenever the tin is visible; fully legible in S15' (compiled into the SEG02 and SEG03 product sections). CP-00020: 'tin recognisable in S09 and S11, legible in S15'. S09: 'offered toward Otis at a natural three-quarter angle'. These no longer conflict."},
+    {"v2_ref": "G / claims register empty, no owner question", "v2_severity": "MINOR", "status": "resolved (one wrong line reference)",
+     "evidence": "claims/register.json has CLM-IMPLIED-01 (heritage implication) and CLM-IMPLIED-02 (Day 1 -> Day 8 before/after reading), both 'needs_compliance_review', decided_by null, with mitigations. Open question added: 'Do you accept the Day 1 -> Day 8 structure and the old-tin / new-tin juxtaposition?'. Leftover: CLM-IMPLIED-01 cites line_ids L008 and L011, but 'the good tin' is in L007 (new finding G/register)."}
+  ],
+  "passes": {
+    "B": {
+      "result": "pass",
+      "findings": [
+        {
+          "ref": "S07",
+          "severity": "MINOR",
+          "issue": "Two leftovers from the v1 'reach behind the jar' staging. The state in has Maya holding nothing with 'arms raised to the shelf', but the first frame is defined as the tin already coming down in her hand. The rationale still describes 'the reach'. Neither field goes into the brief action string, so this affects the record, not generation.",
+          "evidence": "state in holding: []; boundary first state: 'Maya lowering the tin from the shelf'; begin action: 'the tin already coming down from the shelf'; cinematography rationale: 'the reach is simple and readable'",
+          "suggestion": "Set state in holding to ['TIN_OLD'] (or describe the first frame as 'hands on the tin at the shelf edge') and reword the rationale to 'the lowering and the lid lift are simple and readable'. Keep the intentional change prop:TIN_OLD consistent with whichever you choose."
+        },
+        {
+          "ref": "S14, S15 (Otis posture)",
+          "severity": "MINOR",
+          "issue": "Opinion. On Day 8 at the table, Otis's posture is copied from Day 1 ('upright but shoulders slightly rounded'), while SC2 says 'more upright' and SC3 says 'relaxed'. This slightly flattens the arc at the payoff. Any change must stay small and keep the claims flag: his brighter state must read as caused by Maya, not the product.",
+          "evidence": "S14/S15 state in/out CHAR_OTIS posture: 'upright but shoulders slightly rounded'; SC3 character development posture: 'relaxed'; S14 body language: 'mirrored, leaning in'",
+          "suggestion": "Use 'relaxed, leaning slightly toward Maya' for S14/S15 Otis, which matches the S14 body language. Do not tie it to the tin or to the brand words."
+        }
+      ]
+    },
+    "C": {
+      "result": "pass",
+      "findings": [
+        {
+          "ref": "S07 body orientation",
+          "severity": "MINOR",
+          "issue": "With the camera at the front end of the counter, looking along the right wall, Maya facing the shelf on that wall is seen roughly in profile (her left side toward camera), not 'back three-quarter'. A generator that tries to show her back three-quarter may quietly move the camera behind her, which brings back the v2 camera ambiguity.",
+          "evidence": "camera angle: 'from the front end of the counter, looking along the right wall toward the shelf'; Characters body orientation: 'back three-quarter, then turning toward camera'; screen direction: 'Maya faces the wall, then turns screen-left toward Otis'",
+          "suggestion": "Change body orientation to 'near profile facing screen-right toward the shelf, then turning screen-left toward Otis'. This is what the camera position gives and keeps the turn readable."
+        }
+      ]
+    },
+    "D": {
+      "result": "pass",
+      "findings": []
+    },
+    "E": {
+      "result": "pass",
+      "findings": [
+        {
+          "ref": "S04 -> S05 fallback must-match",
+          "severity": "MINOR",
+          "issue": "The new fallback must-match list covers wardrobe, identities, positions, cups and light, but not grooming. Maya's loose low bun and Otis's grey stubble and flattened hair are Day 1 states that are neither part of the wardrobe IDs nor part of the identity-preservation lists. A split segment could drift on exactly these.",
+          "evidence": "S04->S05 must match: 'Day 1 wardrobe (WARD_MAYA_D1, WARD_OTIS_D1)', 'identities (AST_CHARSHEET_V1)', ...; S05 grooming: 'hair in a loose low bun' / 'grey stubble, white hair a little flattened on one side'; character variable states: 'hairstyle: bun on Day 1', 'grooming: stubble on Day 1'",
+          "suggestion": "Add 'Day 1 grooming: Maya's loose low bun; Otis's grey stubble' to the S04->S05 must match. Also add 'Otis's fingertips resting on the mug' as the S04 end / S05 start hand state."
+        }
+      ]
+    },
+    "F": {
+      "result": "pass",
+      "findings": [
+        {
+          "ref": "S10 -> S11 (SEG02 fallback split)",
+          "severity": "MINOR",
+          "issue": "The SEG02 fallback split at S10 -> S11 is now recorded, but that transition still has no must-match or may-change list. The S04 -> S05 fallback got one. If the split is used, the second request (S11-S13) would start without a boundary plan across a location change, while the tin moves from Maya's hands to the counter and both characters change position.",
+          "evidence": "SEG02 rationale: 'owner-approved split at S10 -> S11'; transitions S10->S11 must_match: [], may_change: []; S11 intentional changes: location, Otis at the counter, TIN_NEW on the counter",
+          "suggestion": "Pre-write must match (Day 8 wardrobe and grooming, identities, screen sides Maya left / Otis right, kitchen layout identical to Day 1, the tin per AST_PRODUCT_V1) and may change (location porch -> kitchen, positions now at the counter, the tin now on the counter label toward camera, light: bright kitchen window light)."
+        },
+        {
+          "ref": "SEG02, SEG03 briefs (shot-only scoping side effect)",
+          "severity": "MINOR",
+          "issue": "The new scoping fixes the v2 MAJOR but has a small side effect. An instruction that applies everywhere but is missing from one shot is now labelled as shot-only. In SEG02, S12 (hands insert) has no identity or Day 8 wardrobe line, so these become 'S09 only', 'S10 only', 'S11 only', 'S13 only', and the whole-segment list says '(none beyond per-shot items)'. In SEG03, identity becomes 'S14 only' although both characters are visible (soft) in S15. The rules still appear in 'Wardrobe now', 'Characters and identity' and the style rules, so the risk is low. But 'only' tells the model the rule is exclusive, which slightly contradicts those sections and weakens how the critical lesson LES-000001 is restated.",
+          "evidence": "SEG02 brief: 'S09 only — critical: Day 8 wardrobe: ...'; 'S09 only — critical: Maya and Otis must match AST_CHARSHEET_V1 exactly'; 'Critical instructions (whole segment) - (none beyond per-shot items)'. SEG03 brief: 'S14 only — critical: Maya and Otis must match AST_CHARSHEET_V1 exactly'; S15 has no identity line.",
+          "suggestion": "Plan fix: add the Day 8 wardrobe line to S12's critical instructions (the cuff is visible), and add the identity line to S15, so both are promoted to whole-segment. Optional tooling fix for the main session: label per-shot items 'S09:' instead of 'S09 only', or never demote identity and wardrobe items to shot scope."
+        },
+        {
+          "ref": "S14 product flag",
+          "severity": "MINOR",
+          "issue": "The new tin is visible in S14 ('at the front-right corner of the table, label to camera') and is on the S13 -> S14 must-match list, but S14 has product.appears false, AST_PRODUCT_V1 is not in its essential refs, and nothing about the tin appears on the S14 line of the SEG03 brief. Single-request SEG03 still gets the product reference and rules at segment level because of S15, so this is unlikely to hurt generation. It could, however, leave S14's tin outside product QC and claim checks.",
+          "evidence": "S14 props visible: 'the new tin at the front-right corner of the table, label to camera'; S14 product: {'appears': false, 'asset_ids': []}; S14 essential refs: ['AST_CHARSHEET_V1']; S13->S14 must match: 'the new tin at the front-right corner of the table'",
+          "suggestion": "Set S14 product.appears true with AST_PRODUCT_V1, add 'the new tin matches AST_PRODUCT_V1; no label redesign' to S14, and add 'tin recognisable, label toward camera' to its QC criteria. The tin stays a static background prop; no action syncs to the brand words."
+        }
+      ]
+    },
+    "G": {
+      "result": "pass",
+      "findings": [
+        {
+          "ref": "claims/register.json CLM-IMPLIED-01",
+          "severity": "MINOR",
+          "issue": "The heritage-implication entry cites the wrong line. 'the good tin' is in L007 (\"She'd insist on the good tin. Top shelf, behind the flour.\"), not L008 (\"It's nearly empty, Grandpa.\"). Whoever reviews the register for compliance would be pointed at the wrong line. The entries are otherwise sound: they are marked needs_compliance_review, are not approved, and are not turned into claims to be made.",
+          "evidence": "register CLM-IMPLIED-01 line_ids: ['L008', 'L011']; ledger L007 text: \"She'd insist on the good tin. Top shelf, behind the flour.\"",
+          "suggestion": "Change line_ids to ['L007', 'L011'] (L008 may stay as context). No dialogue change."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+ "plan_version": 2,
+ "plan_sha256": "2f4bfa8b0ed0c05f3600487bcb61d505b125e219dea281f4976d4607715a8ade",
+ "pass": "B",
+ "result": "pass",
+ "findings": [
+  {
+   "ref": "S07",
+   "severity": "MINOR",
+   "issue": "The S07 fix was applied to the performance block but not to the neighbouring fields. Those fields still describe the full retrieval from behind the jar, so S07 as a whole reads two ways: the tin already coming down, or Maya reaching for it. The brief's action string is begin -> progression -> end, so it includes 'retrieves'. The state out still has her 'standing on tiptoe, reaching up' while she holds an open tin and turns toward Otis.",
+   "evidence": "begin action: 'the tin already coming down from the shelf'; action progression: 'retrieves, opens, looks'; Characters hands: 'reaches behind the flour jar, lifts the tin, opens the lid'; boundary first state: 'Maya reaching behind the flour jar'; state out posture: 'standing on tiptoe, reaching up'",
+   "suggestion": "Align all S07 fields to the chosen staging: first state 'Maya lowering the tin from the shelf'; progression 'lowers, thumbs the lid up, looks'; state out posture 'standing flat-footed at the counter, tin in left hand, turned toward Otis'."
+  },
+  {
+   "ref": "S06",
+   "severity": "MINOR",
+   "issue": "There are competing eyelines in 4.5 s. Otis looks at Maya, then up-right to the shelf and points, and 'his eyes follow Maya as she rises' (she is screen-left and rising). The boundary end gaze is 'up-right to the shelf'. A generator may swing his head left, right, then left, or simply pick one.",
+   "evidence": "performance detail: 'Maya first, then the shelf'; supporting behavior: 'Otis's eyes follow Maya as she rises on the last words'; boundary gaze: 'up-right to the shelf'",
+   "suggestion": "Drop 'eyes follow Maya as she rises' and let only the off-screen chair scrape signal her rising. Otis ends on the shelf eyeline, which is what the S06->S07 eye-trace cut needs."
+  },
+  {
+   "ref": "S09 / SC2 timeline",
+   "severity": "MINOR",
+   "issue": "The v1 motivation fix was not carried everywhere. S09 now says 'hopeful but unsure', but the grooming change reason and the character timeline still say he 'expected her'.",
+   "evidence": "S09 intentional change: 'he expected her this time: renewed routine'; SC2 timeline: 'expectant -> delighted', 'a week later he expected her'",
+   "suggestion": "Reword to 'he got ready in case she came: renewed routine (narrative, not a product effect)' and timeline 'hopeful -> delighted'."
+  },
+  {
+   "ref": "L011 / Section 2 ambiguities",
+   "severity": "MINOR",
+   "issue": "L011 ('Same time next Sunday, I said') quotes a promise the audience never sees. SC1 ends on S08 with Maya still at the shelf. The ellipsis works dramatically, but the plan lists 'Ambiguities: none' and treats L011 as 'the promise kept' without noting the promise happened off-screen. The dialogue must not change.",
+   "evidence": "Section 2 ambiguities: 'none'; L011 viewer takeaway: 'a week later; the promise kept'; SEG01 ends on S08",
+   "suggestion": "Record it as an intentional off-screen beat under ambiguities. Make sure S09's playful delivery and Otis's 'hopeful but unsure' reaction carry it. No visual or dialogue addition is needed."
+  },
+  {
+   "ref": "S12",
+   "severity": "MINOR",
+   "issue": "This is an opinion on physical realism. Swirling a just-warmed ceramic teapot 'with both hands' on its body reads oddly. People normally swirl a pot by the handle, because the body is hot.",
+   "evidence": "S12 actions: 'teapot swirled with both hands'; object handling: 'teapot steadied by its body'",
+   "suggestion": "Swirl by the handle, with the other hand on the lid. The kettle still goes down first, so both hands stay on the pot and the state out stays valid."
+  }
+ ]
+}

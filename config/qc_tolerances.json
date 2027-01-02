@@ -1,0 +1,16 @@
+{
+ "_comment": "Phase 11: how AI QC findings treat targets the plan itself marks as approximate (live finding: 'about 3 s' graded as a fail). A timing 'fail' within tolerance becomes an uncertain note for the owner, never a defect or a repair trigger. Protected requirements (script, identity, product, claims) are never relaxed here.",
+ "approximate_markers": [
+  "about",
+  "around",
+  "approximately",
+  "roughly",
+  "~"
+ ],
+ "timing_tolerance_seconds": 0.75,
+ "timing_categories": [
+  "shot_pacing",
+  "physical_realism",
+  "chronology"
+ ]
+}

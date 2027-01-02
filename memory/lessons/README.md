@@ -1,0 +1,68 @@
+# Lessons (copied from Claude's working memory)
+
+Every lesson Claude learned while making the ads, one file each, linked below.
+Refreshed by `tools/sync_memory_lessons.py` (run it after any memory change, then commit).
+
+- [Owner wants full autonomy](owner-wants-full-autonomy.md) — only ask approval for character sheet + each Revana segment, plus critical questions
+- [No approvals for derived assets](owner-no-approval-for-derived-assets.md) — never ask owner to approve crops/frames/voice samples; OD-028 auto-validates them in code
+- [QC: check joins and staging](qc-check-joins-and-staging.md) — owner caught a doubled word at a repair join and a seat swap; check across joins/shots, plan coverage + performance; dense frames after every cut for repeated actions (Jen re-walking stairs)
+- [Segment length ~25 s+](segment-length-flexible.md) — owner 2026-12-09: ~25+ s, end on a whole shot, next segment opens on a new angle; never pad
+- [Seamless segment continuity](seamless-segment-continuity.md) — owner rejects any difference between segments; lock voices/set/props with refs from approved footage first
+- [Seedance staging lessons](seedance-staging-lessons.md) — two-shots across a table land behind the seated person; give each speaker their own close-up; bracket words get spoken
+- [Geography follows movement](geography-follows-movement.md) — after someone moves, stage every later shot from the NEW positions; never copy a pre-move framing (owner FB-000031)
+- [Voice reference for every character](voice-reference-every-character.md) — owner OD-023: cut an approved voice sample after each character's first speaking segment
+- [Skim earlier segments first](skim-earlier-segments-first.md) — owner OD-025: env_skim.py + environment notes before every segment; reference frames per background
+- [PowerShell vars are case-insensitive](powershell-case-insensitive-vars.md) — $p and $P collide; caused a failed approve call
+- [Motivation and emotional logic](motivation-and-emotional-logic.md) — every action visibly motivated; faces fit the real emotion (a 'normal voice' mask is never a smile)
+
+- [Be reasonable on time](owner-speed-fewer-review-rounds.md) — owner 2026-12-09 (latest): quality, but no ridiculous time; one review round, fix directly, lock framing in edits
+- [graphify code graph](graphify-code-graph.md) — query tools/graphify-out before reading code; engine in ~/.graphify-venv
+- [Pronunciation: get it right first](pronunciation-get-it-right-first.md) — respell by sound before generating (soft-jells, gar-lick, one-word S-allylcysteine); never make the owner re-listen
+- [Props and build consistency](props-and-build-consistency.md) — props start placed and are picked up on camera; per-shot muscular-build rule; avoid top-down lying poses
+- [Revana only](revana-only-provider.md) — every generated asset via Revana through the pipeline (OD-074); no spending limit wanted; music = pipeline.generate_music
+- [Final-edit audio preferences](final-edit-audio-preferences.md) — voice -2 st (formants kept), music ~20 dB under speech; never mute words on visible mouths
+- [Cleanup after each ad](cleanup-after-each-ad.md) — tools/cleanup_project.py dry run, owner OK, then --apply; use find-skills at the start of each ad
+- [Re-voice workflow](revoice-workflow.md) — voice/music split gives voice + music only; Seed-VC needs mains power + keep-awake; trim turns to real speech
+- [Use any connector](owner-use-any-connectors.md) — owner pre-approved using any plugin/connector/skill (incl. uploading footage) when it improves the ad; Revana-only generation still stands
+- [Assertive narration voice](narration-voice-assertive.md) — owner wants confident, expressive narration (chose Liam, v4 + firm cues); never flat/monotone
+- [Objects read instantly](objects-read-instantly.md) — garlic must look like garlic, orange Rx bottles for 'medicine', science visuals must make physical sense (FB-000090)
+- [Fix by editing the shot](fix-by-editing-the-shot.md) — owner FB-000098: Seedance edit mode on the defective shot only (edit_instruction); never regenerate big chunks
+- [ELI5 narration choice](eli5-open-voice-item.md) — owner picked narration v3 (SEG04 v6/v10); use it for all later muxes
+- [Body-stage image edits](body-stage-image-edits.md) — weight stages: small steps from a lean base; 2nd image as body target pulls the face too
+- [ChatGPT only on request](gpt-in-every-ad.md) — OD-085: no ChatGPT and no data-grant commands unless the owner asks for it on that ad
+- [Change camera angle often](camera-angle-changes-often.md) — owner FB-000115: no 5 s static angle; ~2-3 s per angle; geography identical across cuts
+- [Follow script visuals exactly](follow-script-visual-cues-exactly.md) — owner: every VISUAL cue shown clearly (game winner, sweat); cue-coverage map; split segments freely; teams on court; fixed court map
+- [Whoosh SFX on fast action](whoosh-sfx-on-fast-action.md) — owner likes whooshes on fast moves (Earl's spin); keep them, never on quiet beats or over dialogue
+- [Check asset approvals ahead](check-asset-approvals-ahead.md) — dry-run the gate for ALL remaining segments before an unattended run; hand over asset approve commands up front
+- [Check repair plan size before paying](check-repair-plan-size-before-paying.md) — read level + credits of the repair plan first; a narration re-take became a 728-credit whole-scene re-take
+- [Self-repair before presenting](self-repair-before-presenting.md) — owner 2026-12-14: watch every segment for flaws, fix them yourself until flawless, then present (say what was fixed)
+- [Edit mode colour changes](edit-mode-colour-changes.md) — edit mode recolours only the main subject and drifts protected clothes; darkening grades are clean, brightening ones grainy
+- [Family looks related](family-looks-related.md) — owner FB-000140: in-laws share the family's ethnic look; kids mix both parents
+- [Protagonist visible progression](protagonist-visible-progression.md) — one sheet stage per time point, so a time jump reads clearly; follow the script
+- [Scream and repair tactics](scream-and-repair-tactics.md) — 'hands to face' kills screamed lines; composite best shots across takes; shot-exact findings keep repairs small
+- [Observation needs ending frame](observation-needs-ending-frame.md) — always draft-observation --extract-frame; keep env_refs/voice samples when rebuilding the plan
+- [Common words can misrender](common-words-can-misrender.md) — wrong script word: owner wants the exact word; fix = TTS via Revana + Seed-VC (F0 off) word-only splice, not re-takes
+- [Delivery change: split composite](delivery-change-split-composite.md) — a re-take can drop a neighbouring line; composite the new shot into the approved take (frame-exact); gate review traps
+- [Untouched footage stays bit-exact](untouched-footage-bit-exact.md) — owner FB-000143: stream-copy unaffected parts, encode only the fixed span (keyframes sit on Seedance cuts)
+- [One locked voice per character](one-locked-voice-per-character.md) — same voice across the whole ad incl. re-takes; never patch words from another take; run voice_audit.py on the joined ad before showing it
+- [Taller via stretch, not re-take](taller-via-stretch-not-retake.md) — repair re-takes copy the original framing; "make him taller" = free 6-8% vertical stretch of that shot (setsar=1), rest bit-exact
+- [Reuse prehook for the payoff](reuse-prehook-for-payoff.md) — owner FB-000150: a moment shown in the prehook flash-forward must reuse that exact footage later; match the target clip encoder/audio settings
+- [Retime picture with sound](retime-picture-with-sound.md) — moving a pause on an on-camera speaker: swap the same frames in picture + sound, cut in measured silence
+- [Room tone must be silent](room-tone-must-be-silent.md) — re-measure + transcribe a room-tone span in the CURRENT file; a stale 'quiet' span once put ghost words under a splice
+- [Narration slice must be muxed](narration-slice-must-be-muxed.md) — voice-over clips carry the planned audio_slice, not the model's sound; never reject a missing_line flag unheard
+- [Captions after final assembly](captions-after-final-assembly.md) — owner drops the assembled ad in the folder -> burn captions in the project's reference-video style (script words, Whisper timing)
+- [Record lessons in project](record-lessons-in-project.md) — owner 2026-12-21: run tools/sync_memory_lessons.py after any memory change and commit memory/lessons/
+- [Upscale the captioned ad](upscale-the-final-captioned-ad.md) — owner: upscale the final captioned ad, not clips; Revana 1080P in ≤60 s keyframe pieces, original audio remuxed
+- [Keep private info off GitHub](keep-private-info-off-github.md) — no keys, personal details, chat quotes or small talk in committed files or the GitHub copy
+- [Shared, self-learning SOP](project-goal-shared-sop.md) — new editors get it from GitHub; save only what improves ads; no keys; cleanup after every ad unprompted
+- [Founder ad lessons](founder-ad-seedance-lessons.md) — room + "not a selfie" in every shot; "dim" renders black; picture-only edit for wrong backgrounds; check small words before approving
+- [Shot and continuity rules](shot-and-continuity-rules.md) — 20 short rules from the first ads: seats, reverse shots, props, light, falls, close-ups, edit mode; read before planning and QC
+- [Talking shots: retake, never edit](talking-shots-never-picture-only-edit.md) — on Muse both kinds of edit break lip-sync; film the one shot again and splice it in
+- [Muse: packets and offer shots](muse-product-packet-and-offer-shots.md) — picture-only edit fixes a redesigned packet; widen the interval after a failed edit; state packet counts at first and last frame
+- [Look at every shot full size](look-at-every-shot-full-size.md) — small contact sheets hide pasted-on props, bad hands, floating cloth; fresh reviewer per shot, cheap fixes first
+- [Natural voice under existing lips](natural-voice-under-existing-lips.md) — AI-sounding voice: natural speech take aligned word by word; avoid "gravelly" descriptions on Muse
+- [Repair takes and packet leaks](repair-takes-and-packet-leaks.md) — no_edge_frames, packet counts per shot, wipe static logos locally, early captioned test edit
+- [Standard fast process](standard-fast-process.md) — OD-084: plan once, clips back to back with templates/clip-kit, full-size check before delivery, finished captioned videos
+- [Repair all clips together](repair-all-clips-together.md) — every ad: make all clips first, then one repair round for all clips at once, join, watch, repeat; only flaws later clips would copy are fixed earlier (OD-088)
+- [Approve clips last](approve-clips-last.md) — every ad: no clip approval until the joined ad is watched and clean, so the owner never has to unlock (only edits after the final showing need it)
+- [Real artwork on packets](real-artwork-on-packets.md) — Muse redraws packets every take: lay the real product picture on them locally (free), also while they move, before paying for refilms

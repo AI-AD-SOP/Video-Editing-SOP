@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "project_id": "<project-id>",
+  "claims": [
+    {"claim_id": "CLM001", "line_ids": ["L0xx"], "text": "<exact claim wording from the script>",
+     "status": "needs_compliance_review", "evidence_ref": null, "decided_by": null}
+  ]
+}

@@ -1,0 +1,4717 @@
+{
+ "schema_version": 2,
+ "project_id": "synthetic-hearthstone-sunday",
+ "plan_version": 5,
+ "provenance": {
+  "authored_by": "Claude (creative-director role, main session), 2026-11-24 — SYNTHETIC demo",
+  "deterministic": [
+   "script parsing",
+   "knowledge retrieval",
+   "validation",
+   "rendering",
+   "brief compilation"
+  ]
+ },
+ "creative_direction": {
+  "logline": "A grandfather who keeps setting out his late wife's teacup finds the ritual alive again when his granddaughter takes her seat.",
+  "intended_experience": "Recognition and warmth: a small ache in the first scene, a smile at the return, quiet contentment at the end.",
+  "tone": "Gentle, intimate, lightly humorous; never melodramatic.",
+  "message": "Some rituals are worth keeping (the scripted line; no product benefit implied).",
+  "narrative_structure": "Story spine: routine (two cups) → disruption (Maya arrives, takes the seat) → consequence (the empty tin) → time jump → resolution (the ritual handed on).",
+  "emotional_arc": [
+   "S01 loneliness",
+   "S05 tender courage",
+   "S08 exposed grief",
+   "S09-S10 joy",
+   "S13 healing",
+   "S14-S15 contentment"
+  ],
+  "opening_concept": "Frame 1: an untouched violet teacup soft in the foreground; Otis alone behind it; a voice calls from off-screen.",
+  "ending_concept": "The same violet cup now in Maya's hands at the table; focus pulls to the new tin as the narrator gives the CTA.",
+  "key_decisions": [
+   {
+    "decision": "Open on the untouched second cup with Maya's voice off-screen",
+    "rationale": "the premise is visible in frame 1 and the voice adds motion",
+    "research": [
+     "CP-00001",
+     "CP-00003"
+    ],
+    "lessons": []
+   },
+   {
+    "decision": "Keep Maya screen-left and Otis screen-right across both days and every segment",
+    "rationale": "orientation and continuity across the generated joins",
+    "research": [
+     "CP-00012",
+     "CP-00027"
+    ],
+    "lessons": []
+   },
+   {
+    "decision": "Signal the one-week jump with light, location and wardrobe, not on-screen text",
+    "rationale": "no captions are allowed; cheap, clear visual change",
+    "research": [
+     "CP-00016"
+    ],
+    "lessons": []
+   },
+   {
+    "decision": "The product appears only as a story object (a gift, used in the ritual) and in a focus pull at the end",
+    "rationale": "in-scene branding, no claims",
+    "research": [
+     "CP-00021",
+     "CP-00020",
+     "CP-00005"
+    ],
+    "lessons": []
+   },
+   {
+    "decision": "End with a framing rhyme of S05 where the second cup is finally used",
+    "rationale": "the payoff of the opening question",
+    "research": [
+     "CP-00018",
+     "CP-00029"
+    ],
+    "lessons": []
+   },
+   {
+    "decision": "Restate wardrobe in every shot and brief",
+    "rationale": "critical project lesson",
+    "research": [],
+    "lessons": [
+     "LES-000001"
+    ]
+   },
+   {
+    "decision": "Stage two-shots on vertical diagonals with depth (S02, S05, S09, S14)",
+    "rationale": "review C: side-by-side staging wastes the 9:16 frame",
+    "research": [
+     "CP-00003",
+     "CP-00014"
+    ],
+    "lessons": []
+   }
+  ]
+ },
+ "script_interpretation": {
+  "lines": [
+   {
+    "line_id": "L002",
+    "meaning": "Maya has arrived unannounced and is worried",
+    "intent": "check on him",
+    "delivery": "warm, concerned, off-screen",
+    "subtext": "you shouldn't leave the door open",
+    "viewer_takeaway": "someone cares about him",
+    "visual_opportunity": "voice first, face later"
+   },
+   {
+    "line_id": "L003",
+    "meaning": "the open door is deliberate",
+    "intent": "brush it off",
+    "delivery": "dry",
+    "subtext": "Sundays still belong to her",
+    "viewer_takeaway": "a ritual exists",
+    "visual_opportunity": "the shrug"
+   },
+   {
+    "line_id": "L004",
+    "meaning": "she has seen this before",
+    "intent": "gently name the grief",
+    "delivery": "soft",
+    "subtext": "you're still waiting for her",
+    "viewer_takeaway": "this happens every week",
+    "visual_opportunity": "her glance at the cups"
+   },
+   {
+    "line_id": "L005",
+    "meaning": "the cup is his wife's",
+    "intent": "explain without self-pity",
+    "delivery": "fond",
+    "subtext": "I miss her",
+    "viewer_takeaway": "she has passed",
+    "visual_opportunity": "mug set down beside her cup"
+   },
+   {
+    "line_id": "L006",
+    "meaning": "Maya offers to fill the place",
+    "intent": "comfort through action",
+    "delivery": "gentle, waiting for permission",
+    "subtext": "you don't have to be alone",
+    "viewer_takeaway": "turning point",
+    "visual_opportunity": "she sits after his nod"
+   },
+   {
+    "line_id": "L007",
+    "meaning": "he accepts by sharing the special tin",
+    "intent": "invite her in",
+    "delivery": "brightening",
+    "subtext": "you're welcome here",
+    "viewer_takeaway": "the tin is special",
+    "visual_opportunity": "pointing finger leads the eye"
+   },
+   {
+    "line_id": "L008",
+    "meaning": "the tin is almost empty",
+    "intent": "tender observation",
+    "delivery": "soft",
+    "subtext": "it's been a while",
+    "viewer_takeaway": "time has passed since her death",
+    "visual_opportunity": "glance inside the tin"
+   },
+   {
+    "line_id": "L009",
+    "meaning": "he couldn't finish it without her",
+    "intent": "confess",
+    "delivery": "quiet (script note: quietly)",
+    "subtext": "finishing it means accepting she's gone",
+    "viewer_takeaway": "emotional low point",
+    "visual_opportunity": "close-up, held beat"
+   },
+   {
+    "line_id": "L011",
+    "meaning": "she kept her promise and brought a new tin",
+    "intent": "tease him lovingly",
+    "delivery": "playful",
+    "subtext": "I'm not going anywhere",
+    "viewer_takeaway": "a week later; the promise kept",
+    "visual_opportunity": "the tin lifted on 'new tin'"
+   },
+   {
+    "line_id": "L012",
+    "meaning": "he didn't expect it",
+    "intent": "express gratitude",
+    "delivery": "warm disbelief",
+    "subtext": "people usually don't come back",
+    "viewer_takeaway": "it matters to him",
+    "visual_opportunity": "reaction close-up"
+   },
+   {
+    "line_id": "L013",
+    "meaning": "he passes on her rule",
+    "intent": "teach",
+    "delivery": "mock-stern",
+    "subtext": "she's still part of this",
+    "viewer_takeaway": "the ritual continues",
+    "visual_opportunity": "tapping the teapot"
+   },
+   {
+    "line_id": "L014",
+    "meaning": "Maya tries it",
+    "intent": "seek approval",
+    "delivery": "tentative",
+    "subtext": "I want to do it right",
+    "viewer_takeaway": "she's taking it seriously",
+    "visual_opportunity": "insert on her hands"
+   },
+   {
+    "line_id": "L015",
+    "meaning": "she does it exactly like his wife",
+    "intent": "affirm",
+    "delivery": "proud, half to himself",
+    "subtext": "she lives on in you",
+    "viewer_takeaway": "healing",
+    "visual_opportunity": "his recognition"
+   },
+   {
+    "line_id": "L016",
+    "meaning": "brand and theme line",
+    "intent": "name the brand on the emotional resolution",
+    "delivery": "warm narrator",
+    "subtext": "none (no benefit claimed)",
+    "viewer_takeaway": "brand = shared rituals",
+    "visual_opportunity": "the cups raised together"
+   },
+   {
+    "line_id": "L017",
+    "meaning": "call to action",
+    "intent": "tell viewers where to find it",
+    "delivery": "clear, friendly",
+    "subtext": "none",
+    "viewer_takeaway": "next step",
+    "visual_opportunity": "focus pull to the tin"
+   }
+  ],
+  "turning_points": [
+   "L006 Maya takes the seat",
+   "L009 the confession",
+   "L011 the promise kept",
+   "L015 recognition"
+  ],
+  "claims_flags": [
+   "no product benefit, health or performance claim in the script; 'rituals worth keeping' is thematic",
+   "review G: Otis's brighter Day 8 state must read as caused by Maya's return, not the product; no action is synced to the brand words",
+   "review G: 'the good tin' then 'a new tin' could imply the grandmother favoured this brand; the old tin stays unbranded (hard check in SEG01)"
+  ],
+  "ambiguities": [
+   "L011 quotes a promise ('Same time next Sunday, I said') that is never shown: an intentional off-screen beat carried by S09's playful delivery and Otis's 'hopeful but unsure' reaction. No dialogue or visual is added (review v2, B)"
+  ]
+ },
+ "style_bible": {
+  "reference_asset_id": null,
+  "reference_role": "style_only (no reference video supplied for this demo)",
+  "items": [
+   {
+    "aspect": "animation medium",
+    "value": "2D digital animation with soft painterly shading",
+    "status": "creative_decision"
+   },
+   {
+    "aspect": "rendering",
+    "value": "clean, slightly textured brush fills; no outlines heavier than 2 px at 480p",
+    "status": "creative_decision"
+   },
+   {
+    "aspect": "character modelling",
+    "value": "simple rounded shapes; distinct silhouettes (Maya tall and slim, Otis short and rounded)",
+    "status": "creative_decision"
+   },
+   {
+    "aspect": "facial animation",
+    "value": "subtle, natural; expression changes led by the eyes; no cartoon squash-and-stretch",
+    "status": "creative_decision"
+   },
+   {
+    "aspect": "body movement",
+    "value": "naturalistic weight and timing, unhurried",
+    "status": "creative_decision"
+   },
+   {
+    "aspect": "colour palette",
+    "value": "warm ambers, mustard, sage green, cream; Day 8 adds soft sky blues",
+    "status": "creative_decision"
+   },
+   {
+    "aspect": "saturation and contrast",
+    "value": "medium-low saturation, soft contrast",
+    "status": "creative_decision"
+   },
+   {
+    "aspect": "lighting",
+    "value": "motivated window light; Day 1 warm and low, Day 8 brighter and cooler",
+    "status": "creative_decision"
+   },
+   {
+    "aspect": "shadows",
+    "value": "soft-edged, gentle",
+    "status": "creative_decision"
+   },
+   {
+    "aspect": "environment detail",
+    "value": "sparse: story props only",
+    "status": "creative_decision"
+   },
+   {
+    "aspect": "depth of field",
+    "value": "shallow on close-ups, moderate on wides",
+    "status": "creative_decision"
+   },
+   {
+    "aspect": "camera movement",
+    "value": "mostly static; one push-in (S09) and one focus pull (S15)",
+    "status": "creative_decision"
+   },
+   {
+    "aspect": "composition",
+    "value": "vertical 9:16, faces in the upper third, key props in the safe zone",
+    "status": "creative_decision"
+   },
+   {
+    "aspect": "movement fluidity",
+    "value": "smooth, no frame stutter",
+    "status": "creative_decision"
+   },
+   {
+    "aspect": "overall quality",
+    "value": "consistent line and fill quality in every segment",
+    "status": "creative_decision"
+   }
+  ],
+  "consistency_rules": [
+   "identical style in all three segments",
+   "same kitchen layout on Day 1 and Day 8",
+   "characters must match AST_CHARSHEET_V1",
+   "no style drift toward 3D or photoreal"
+  ],
+  "format": {
+   "aspect_ratio": "9:16",
+   "resolution": "480p"
+  }
+ },
+ "characters": [
+  {
+   "character_id": "CHAR_MAYA",
+   "name": "Maya",
+   "role": "granddaughter; protagonist of the action",
+   "identity_asset_ids": [
+    "AST_CHARSHEET_V1"
+   ],
+   "voice_id": "V_MAYA",
+   "speaking": true,
+   "identity_status": "creative decision; the character sheet is a synthetic placeholder and cannot be inspected",
+   "identity": {
+    "age": "early 30s",
+    "face_shape": "oval",
+    "facial_structure": "soft cheekbones, small pointed chin",
+    "hair": "dark brown, shoulder length",
+    "hairline": "soft, slightly widow's-peaked",
+    "eyebrows": "straight, medium thick",
+    "eyes": "warm brown, almond-shaped",
+    "nose": "small, straight",
+    "mouth": "medium, expressive",
+    "facial_hair": "none",
+    "skin": "warm medium-brown",
+    "proportions": "tall, slim, long arms",
+    "height_relation": "a head taller than Otis",
+    "distinguishing_features": "small gold hoop earrings; a tiny mole under the left eye",
+    "baseline_posture": "upright, relaxed"
+   },
+   "personality": "practical, warm, quietly determined",
+   "mannerisms": "tucks her hair behind her ear when she is unsure",
+   "emotional_tendencies": "shows care through action more than words",
+   "movement": "light, brisk, purposeful",
+   "identity_preservation": [
+    "face, eyes, skin tone and mole",
+    "height relative to Otis",
+    "gold hoops"
+   ],
+   "variable_states": [
+    "wardrobe by day",
+    "hairstyle: bun on Day 1, down on Day 8",
+    "expression and posture"
+   ]
+  },
+  {
+   "character_id": "CHAR_OTIS",
+   "name": "Otis",
+   "role": "grandfather; emotional centre",
+   "identity_asset_ids": [
+    "AST_CHARSHEET_V1"
+   ],
+   "voice_id": "V_OTIS",
+   "speaking": true,
+   "identity_status": "creative decision; the character sheet is a synthetic placeholder and cannot be inspected",
+   "identity": {
+    "age": "late 70s",
+    "face_shape": "round",
+    "facial_structure": "full cheeks, deep smile lines",
+    "hair": "white, thin on top",
+    "hairline": "receded",
+    "eyebrows": "bushy white",
+    "eyes": "pale blue, slightly hooded",
+    "nose": "broad, rounded",
+    "mouth": "thin lips, upturned corners",
+    "facial_hair": "none (stubble on Day 1)",
+    "skin": "fair, lightly weathered",
+    "proportions": "short, rounded, slight stoop",
+    "height_relation": "a head shorter than Maya",
+    "distinguishing_features": "thin wire-rimmed glasses; large gentle hands",
+    "baseline_posture": "slightly stooped, steady"
+   },
+   "personality": "dry humour, gentle, proud",
+   "mannerisms": "taps objects with one finger when explaining",
+   "emotional_tendencies": "deflects with humour; feelings show in his eyes",
+   "movement": "slow, careful, economical",
+   "identity_preservation": [
+    "face shape and smile lines",
+    "glasses",
+    "height and stoop"
+   ],
+   "variable_states": [
+    "shirt by day (cardigan constant)",
+    "grooming: stubble on Day 1, shaved on Day 8",
+    "emotional state"
+   ]
+  }
+ ],
+ "voices": [
+  {
+   "voice_id": "V_MAYA",
+   "character_id": "CHAR_MAYA",
+   "description": "warm mid-range female voice, natural conversational pace, light humour"
+  },
+  {
+   "voice_id": "V_OTIS",
+   "character_id": "CHAR_OTIS",
+   "description": "soft, slightly gravelly older male voice, slower pace, dry humour"
+  },
+  {
+   "voice_id": "V_NARRATOR",
+   "character_id": "CHAR_NARRATOR",
+   "description": "warm, unhurried narrator; friendly, no hard sell"
+  }
+ ],
+ "character_development": [
+  {
+   "character_id": "CHAR_OTIS",
+   "scene_id": "SC1",
+   "emotional_condition": "lonely → touched → grieving",
+   "confidence": "low",
+   "posture": "slightly stooped, still",
+   "expression": "absorbed, then fond, then glistening eyes",
+   "grooming": "grey stubble",
+   "wardrobe_state_id": "WARD_OTIS_D1",
+   "behavior": "keeps the ritual alone",
+   "reason_for_change": "Maya's arrival and offer bring the grief to the surface"
+  },
+  {
+   "character_id": "CHAR_MAYA",
+   "scene_id": "SC1",
+   "emotional_condition": "worried → decisive → tender",
+   "confidence": "growing",
+   "posture": "upright",
+   "expression": "concern, then gentle resolve",
+   "grooming": "loose bun",
+   "wardrobe_state_id": "WARD_MAYA_D1",
+   "behavior": "acts to fill the empty seat",
+   "reason_for_change": "she sees the second cup and decides to help"
+  },
+  {
+   "character_id": "CHAR_OTIS",
+   "scene_id": "SC2",
+   "emotional_condition": "hopeful → delighted",
+   "confidence": "returning",
+   "posture": "more upright",
+   "expression": "suppressed smile, then broad smile",
+   "grooming": "freshly shaved, combed",
+   "wardrobe_state_id": "WARD_OTIS_D8",
+   "behavior": "waiting at the door for her",
+   "reason_for_change": "a week later he got ready in case she came; renewed routine (narrative, not a product effect)"
+  },
+  {
+   "character_id": "CHAR_MAYA",
+   "scene_id": "SC2",
+   "emotional_condition": "playful, confident",
+   "confidence": "high",
+   "posture": "light, energetic",
+   "expression": "teasing grin",
+   "grooming": "hair down",
+   "wardrobe_state_id": "WARD_MAYA_D8",
+   "behavior": "keeps her promise",
+   "reason_for_change": "she returns as promised"
+  },
+  {
+   "character_id": "CHAR_OTIS",
+   "scene_id": "SC3",
+   "emotional_condition": "teacherly → moved → at peace",
+   "confidence": "restored",
+   "posture": "relaxed",
+   "expression": "mock-stern, then proud, glistening",
+   "grooming": "freshly shaved, combed",
+   "wardrobe_state_id": "WARD_OTIS_D8",
+   "behavior": "passes on his wife's ritual",
+   "reason_for_change": "sees his wife's ritual alive in Maya"
+  },
+  {
+   "character_id": "CHAR_MAYA",
+   "scene_id": "SC3",
+   "emotional_condition": "eager → content",
+   "confidence": "high",
+   "posture": "attentive",
+   "expression": "focused, then content",
+   "grooming": "hair down",
+   "wardrobe_state_id": "WARD_MAYA_D8",
+   "behavior": "learns the ritual",
+   "reason_for_change": "she becomes part of the tradition"
+  }
+ ],
+ "wardrobe": [
+  {
+   "wardrobe_state_id": "WARD_MAYA_D1",
+   "character_id": "CHAR_MAYA",
+   "story_days": [
+    1
+   ],
+   "description": "mustard chunky-knit cardigan over a plain white t-shirt, dark blue jeans; gold hoops"
+  },
+  {
+   "wardrobe_state_id": "WARD_OTIS_D1",
+   "character_id": "CHAR_OTIS",
+   "story_days": [
+    1
+   ],
+   "description": "heather-grey wool cardigan with leather buttons over a brown checked collared shirt, dark brown trousers; wire glasses"
+  },
+  {
+   "wardrobe_state_id": "WARD_MAYA_D8",
+   "character_id": "CHAR_MAYA",
+   "story_days": [
+    8
+   ],
+   "description": "light-wash denim jacket over a navy-and-white striped top, black trousers; gold hoops"
+  },
+  {
+   "wardrobe_state_id": "WARD_OTIS_D8",
+   "character_id": "CHAR_OTIS",
+   "story_days": [
+    8
+   ],
+   "description": "the same heather-grey cardigan (his habit) over a pale blue collared shirt, dark brown trousers; wire glasses"
+  }
+ ],
+ "chronology": [
+  {
+   "scene_id": "SC1",
+   "story_day": 1,
+   "time_of_day": "morning",
+   "elapsed_since_previous": "n/a (opening)",
+   "location_id": "LOC_KITCHEN",
+   "wardrobe": {
+    "CHAR_MAYA": "WARD_MAYA_D1",
+    "CHAR_OTIS": "WARD_OTIS_D1"
+   },
+   "lighting": "warm low morning sun",
+   "cause": "Sunday ritual; Maya visits",
+   "time_jump": false,
+   "flashback": false
+  },
+  {
+   "scene_id": "SC2",
+   "story_day": 8,
+   "time_of_day": "morning",
+   "elapsed_since_previous": "7 days",
+   "location_id": "LOC_PORCH",
+   "wardrobe": {
+    "CHAR_MAYA": "WARD_MAYA_D8",
+    "CHAR_OTIS": "WARD_OTIS_D8"
+   },
+   "lighting": "bright, cooler morning sun",
+   "cause": "Maya promised to return next Sunday",
+   "time_jump": true,
+   "flashback": false
+  },
+  {
+   "scene_id": "SC3",
+   "story_day": 8,
+   "time_of_day": "morning",
+   "elapsed_since_previous": "a few minutes",
+   "location_id": "LOC_KITCHEN",
+   "wardrobe": {
+    "CHAR_MAYA": "WARD_MAYA_D8",
+    "CHAR_OTIS": "WARD_OTIS_D8"
+   },
+   "lighting": "bright kitchen light",
+   "cause": "they go inside to make tea",
+   "time_jump": false,
+   "flashback": false
+  }
+ ],
+ "environments": [
+  {
+   "location_id": "LOC_KITCHEN",
+   "name": "Otis's small kitchen",
+   "layout": "doorway on the left wall; small square wooden table centre; counter and stove along the right wall with an open shelf above; window on the back wall, left of centre",
+   "furniture": [
+    {
+     "item": "square wooden table",
+     "position": "centre"
+    },
+    {
+     "item": "Otis's chair",
+     "position": "right side of the table"
+    },
+    {
+     "item": "grandmother's chair",
+     "position": "left side of the table"
+    },
+    {
+     "item": "stove and counter",
+     "position": "right wall"
+    },
+    {
+     "item": "open shelf",
+     "position": "above the counter, right wall; flour jar and old tin on the top shelf"
+    }
+   ],
+   "light_sources": "back-left window (sun); no practical lamps",
+   "camera_orientation": "master faces the back wall; Maya side = left, Otis side = right",
+   "ambience": "fridge hum, distant clock tick",
+   "continuity_rules": [
+    "layout identical on Day 1 and Day 8",
+    "window always back-left",
+    "the shelf stays above the counter"
+   ]
+  },
+  {
+   "location_id": "LOC_PORCH",
+   "name": "Front porch",
+   "layout": "three wooden steps up from a garden path on the left to a narrow porch; green front door on the right, opening inward; white railing; potted red geranium beside the door",
+   "furniture": [
+    {
+     "item": "wooden steps (3)",
+     "position": "left, up from the path"
+    },
+    {
+     "item": "green front door",
+     "position": "right"
+    },
+    {
+     "item": "potted red geranium",
+     "position": "beside the door"
+    }
+   ],
+   "light_sources": "low morning sun from screen-right",
+   "camera_orientation": "from the garden path; door on the right",
+   "ambience": "birdsong, light breeze",
+   "continuity_rules": [
+    "door on the right",
+    "geranium beside the door"
+   ]
+  }
+ ],
+ "props": [
+  {
+   "prop_id": "CUP_OTIS",
+   "description": "white enamel mug with a thin blue rim",
+   "home_location": "table, right side",
+   "continuity_notes": "same mug both days"
+  },
+  {
+   "prop_id": "CUP_GRANDMA",
+   "description": "cream china teacup with painted violets and a matching saucer",
+   "home_location": "table, left side",
+   "continuity_notes": "untouched on Day 1; used by Maya on Day 8"
+  },
+  {
+   "prop_id": "TIN_OLD",
+   "description": "dented copper-coloured tin, loose lid, unbranded (NOT the product)",
+   "home_location": "top shelf behind the flour jar",
+   "continuity_notes": "Day 1 only"
+  },
+  {
+   "prop_id": "TIN_NEW",
+   "description": "the Hearthstone product tin: appearance must follow approved reference AST_PRODUCT_V1 (details unknown)",
+   "home_location": "brought by Maya on Day 8",
+   "continuity_notes": "counter (S11), then table (S15)"
+  },
+  {
+   "prop_id": "KETTLE",
+   "description": "stovetop kettle",
+   "home_location": "stove",
+   "continuity_notes": "Day 8"
+  },
+  {
+   "prop_id": "TEAPOT",
+   "description": "round brown ceramic teapot",
+   "home_location": "counter",
+   "continuity_notes": "Day 8"
+  },
+  {
+   "prop_id": "FLOUR_JAR",
+   "description": "glass flour jar",
+   "home_location": "top shelf",
+   "continuity_notes": "hides the old tin"
+  }
+ ],
+ "product": {
+  "appears": true,
+  "asset_ids": [
+   "AST_PRODUCT_V1"
+  ],
+  "packaging_version": "unknown (synthetic placeholder)",
+  "details": {
+   "container_shape": {
+    "value": "unknown",
+    "status": "unknown"
+   },
+   "proportions": {
+    "value": "unknown",
+    "status": "unknown"
+   },
+   "label_arrangement": {
+    "value": "unknown",
+    "status": "unknown"
+   },
+   "visible_branding": {
+    "value": "unknown",
+    "status": "unknown"
+   },
+   "colours": {
+    "value": "unknown",
+    "status": "unknown"
+   },
+   "typography": {
+    "value": "unknown",
+    "status": "unknown"
+   },
+   "lid_or_seal": {
+    "value": "unknown",
+    "status": "unknown"
+   }
+  },
+  "handling_rules": [
+   "label turned toward camera (at least three-quarter) whenever the tin is visible; fully legible in S15",
+   "Maya carries it level in two hands",
+   "never opened on camera (contents unknown)"
+  ],
+  "prohibited": [
+   "no redesign or invented label text",
+   "no benefit claims or implied effects",
+   "no before/after or transformation imagery"
+  ],
+  "introduced_in_shot": "S09"
+ },
+ "audio_bible": {
+  "dialogue_rules": [
+   "exact ledger lines only; no added reactions or ad-libs",
+   "narrator lines play over picture with no lip movement",
+   "dialogue may carry over a reaction cut, but never altered"
+  ],
+  "ambience_by_location": {
+   "LOC_KITCHEN": "fridge hum and a distant clock tick (Day 8 slightly brighter: a window ajar, faint birds)",
+   "LOC_PORCH": "birdsong and a light breeze"
+  },
+  "music": {
+   "authorized": false,
+   "note": "no music unless the owner approves"
+  },
+  "silence_rules": [
+   "pauses keep room tone; never digital silence",
+   "1 s holds after L009, L015 and L017"
+  ],
+  "speech_rate_wps": 2.5,
+  "speech_rate_is_provisional": true
+ },
+ "scenes": [
+  {
+   "scene_id": "SC1",
+   "title": "The second cup",
+   "story_day": 1,
+   "time_of_day": "morning",
+   "location_id": "LOC_KITCHEN",
+   "characters": [
+    "CHAR_MAYA",
+    "CHAR_OTIS"
+   ],
+   "line_ids": [
+    "L002",
+    "L003",
+    "L004",
+    "L005",
+    "L006",
+    "L007",
+    "L008",
+    "L009"
+   ],
+   "wardrobe": {
+    "CHAR_MAYA": "WARD_MAYA_D1",
+    "CHAR_OTIS": "WARD_OTIS_D1"
+   },
+   "narrative_purpose": "Establish Otis's grief ritual and Maya's decision to join him; discover the nearly empty tin.",
+   "emotional_purpose": "Loneliness to tender connection to exposed grief.",
+   "beginning_state": "Otis alone with two cups; the front door open",
+   "ending_state": "Maya holding the old tin; Otis admitting he couldn't finish it",
+   "main_actions": [
+    "Maya arrives",
+    "Maya takes the empty seat",
+    "Maya fetches the old tin",
+    "Otis confesses"
+   ],
+   "camera_strategy": "Set the axis in a wide (S02), then matching singles/OTS, a two-shot for the decision, and a tighter close-up for the confession",
+   "pacing_strategy": "Unhurried; each cut adds information or emotion; pauses only where lines need to land",
+   "product_visibility": "none (the old tin is unbranded and is not the product)",
+   "audio": "kitchen room tone throughout; no music",
+   "prev_scene_id": null,
+   "next_scene_id": "SC2",
+   "generation_challenges": [
+    "two cups and the old tin must stay consistent",
+    "restrained grief"
+   ],
+   "research": [
+    "CP-00001",
+    "CP-00004",
+    "CP-00012",
+    "CP-00024"
+   ],
+   "lessons": [
+    "LES-000001"
+   ]
+  },
+  {
+   "scene_id": "SC2",
+   "title": "A promise kept",
+   "story_day": 8,
+   "time_of_day": "morning",
+   "location_id": "LOC_PORCH",
+   "characters": [
+    "CHAR_MAYA",
+    "CHAR_OTIS"
+   ],
+   "line_ids": [
+    "L011",
+    "L012"
+   ],
+   "wardrobe": {
+    "CHAR_MAYA": "WARD_MAYA_D8",
+    "CHAR_OTIS": "WARD_OTIS_D8"
+   },
+   "narrative_purpose": "One week later Maya returns with a new tin, as promised.",
+   "emotional_purpose": "Lightness and joy.",
+   "beginning_state": "Maya approaching the porch with the new tin",
+   "ending_state": "Otis stepping aside to let her in",
+   "main_actions": [
+    "Maya climbs the steps",
+    "Otis reacts"
+   ],
+   "camera_strategy": "Wide push-in for the approach, then a reaction single",
+   "pacing_strategy": "Brisk and bright, contrasting with SC1",
+   "product_visibility": "the new tin in Maya's hands (S09)",
+   "audio": "outdoor birdsong and breeze",
+   "prev_scene_id": "SC1",
+   "next_scene_id": "SC3",
+   "generation_challenges": [
+    "time-jump legibility without text",
+    "product accuracy in a wide"
+   ],
+   "research": [
+    "CP-00016",
+    "CP-00021",
+    "CP-00027"
+   ],
+   "lessons": [
+    "LES-000001"
+   ]
+  },
+  {
+   "scene_id": "SC3",
+   "title": "Warm the pot first",
+   "story_day": 8,
+   "time_of_day": "morning",
+   "location_id": "LOC_KITCHEN",
+   "characters": [
+    "CHAR_MAYA",
+    "CHAR_OTIS"
+   ],
+   "line_ids": [
+    "L013",
+    "L014",
+    "L015",
+    "L016",
+    "L017"
+   ],
+   "wardrobe": {
+    "CHAR_MAYA": "WARD_MAYA_D8",
+    "CHAR_OTIS": "WARD_OTIS_D8"
+   },
+   "narrative_purpose": "Otis teaches Maya the grandmother's ritual; they share tea at the table.",
+   "emotional_purpose": "Gentle humour to healing to contentment.",
+   "beginning_state": "Both at the counter, the new tin on the counter",
+   "ending_state": "Both sipping at the table; tin in focus",
+   "main_actions": [
+    "the teapot is warmed",
+    "Otis's recognition",
+    "shared tea at the table"
+   ],
+   "camera_strategy": "The same kitchen axis as SC1 in brighter light; an insert for the ritual; a framing rhyme with S05 at the end",
+   "pacing_strategy": "Warm and steady; ends promptly after the CTA",
+   "product_visibility": "the new tin on the counter (S11) and table (S15)",
+   "audio": "brighter kitchen room tone; narrator for L016-L017",
+   "prev_scene_id": "SC2",
+   "next_scene_id": null,
+   "generation_challenges": [
+    "pouring liquid",
+    "light steam",
+    "product label legibility"
+   ],
+   "research": [
+    "CP-00021",
+    "CP-00028",
+    "CP-00029"
+   ],
+   "lessons": [
+    "LES-000003",
+    "LES-000001"
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "shot_id": "S01",
+   "scene_id": "SC1",
+   "segment_id": "SEG01",
+   "prev_shot_id": null,
+   "next_shot_id": "S02",
+   "order": 1,
+   "est_start_seconds": 0.0,
+   "story_day": 1,
+   "story_time": "morning",
+   "location_id": "LOC_KITCHEN",
+   "flashback": false,
+   "characters": [
+    {
+     "character_id": "CHAR_OTIS",
+     "reference_asset_ids": [
+      "AST_CHARSHEET_V1"
+     ],
+     "wardrobe_state_id": "WARD_OTIS_D1",
+     "grooming": "grey stubble, white hair a little flattened on one side",
+     "accessories": "thin wire-rimmed glasses",
+     "emotional_state": "lonely, absorbed in memory",
+     "start_pose": "seated, both hands wrapped around his mug",
+     "screen_position": "right of centre, midground",
+     "gaze_target": "the untouched violet cup in the foreground",
+     "body_orientation": "three-quarter toward camera-left",
+     "hands": "both hands cupped around CUP_OTIS on the table",
+     "props_held": [
+      "CUP_OTIS"
+     ]
+    }
+   ],
+   "environment": {
+    "layout": "doorway on the left wall; small square wooden table centre; counter and stove along the right wall with an open shelf above; window on the back wall, left of centre",
+    "light_direction": "warm low morning sun entering from the back-wall window (left of centre); screen side per shot",
+    "props_visible": "violet cup full with a dry, unused spoon on its saucer and no steam (gone cold); a light wisp of steam from the white mug in Otis's hands",
+    "light_screen_side": "window light from behind Otis, screen-left; warm rim on the screen-left side of his face"
+   },
+   "camera": {
+    "shot_size": "medium close-up",
+    "angle": "level across the table",
+    "height": "seated eye level",
+    "screen_direction": "Otis faces screen-left toward the doorway",
+    "focal_subject": "Otis's face",
+    "framing": "untouched violet cup soft in the left foreground, Otis sharp on the right third, eyes upper third",
+    "visible": "both cups, Otis's hands, window light",
+    "excluded": "doorway, Maya",
+    "movement": {
+     "type": "static",
+     "start_composition": "medium close-up",
+     "end_composition": "medium close-up",
+     "motivation": "static: the performance carries the moment"
+    }
+   },
+   "performance": {
+    "actions": [
+     "Otis stares at the violet cup",
+     "on 'Grandpa?' his head lifts and turns toward screen-left"
+    ],
+    "timing": "head turn starts on the first word of L002",
+    "expressions": "soft, unfocused gaze becoming alert",
+    "body_language": "still, contained",
+    "object_handling": "hands stay around the mug; mug stays on the table",
+    "supporting_behavior": "none (alone in frame)"
+   },
+   "performance_detail": {
+    "eye_contact": "none (looks at the cup, then off-screen left)",
+    "head_movement": "small lift and quarter-turn left on the voice",
+    "hand_gestures": "thumbs tighten slightly on the mug",
+    "begin_action": "motionless, looking at the violet cup",
+    "action_progression": "eyes move first, then head turns toward the doorway",
+    "end_action": "looking off-screen left, eyebrows raised",
+    "natural_details": "slow breath, a blink as the voice lands",
+    "listener_reactions": "his surprise is the reaction to the off-screen voice"
+   },
+   "audio": {
+    "lines": [
+     {
+      "line_id": "L002",
+      "text": "Grandpa? Your front door was open.",
+      "speaker": "CHAR_MAYA",
+      "delivery": "warm, slightly concerned, called from the hallway",
+      "presence": "off_screen"
+     }
+    ],
+    "ambience": "quiet kitchen room tone: fridge hum, distant clock tick",
+    "sound_cues": "front door creak off-screen left just before L002",
+    "music": "none (no music authorized)",
+    "lip_sync": "match visible mouth to the line; no mouth movement when silent"
+   },
+   "dialogue_detail": {
+    "continues_across_cut": false,
+    "pace": "natural, unhurried",
+    "pauses": "none beyond natural breath"
+   },
+   "timing": {
+    "estimated_seconds": 3.0
+   },
+   "purpose": "Open on the premise already in motion: a man alone with a second, untouched cup, interrupted by a voice.",
+   "emotional_purpose": "Quiet loneliness, then a flicker of surprise.",
+   "advertising_purpose": "Hook: the untouched cup poses a question in the first second.",
+   "new_information": "Otis, his habit of two cups, and that someone has arrived.",
+   "cinematography_rationale": "Foreground cup against a sharp face states the premise without words; the cold cup vs. the steaming mug reads even with the sound off.",
+   "state_in": {
+    "characters": {
+     "CHAR_OTIS": {
+      "position": "seated in his chair, right side of the table",
+      "posture": "upright but shoulders slightly rounded",
+      "holding": [
+       "CUP_OTIS"
+      ]
+     }
+    }
+   },
+   "state_out": {
+    "characters": {
+     "CHAR_OTIS": {
+      "position": "seated in his chair, right side of the table",
+      "posture": "upright but shoulders slightly rounded",
+      "holding": [
+       "CUP_OTIS"
+      ]
+     }
+    }
+   },
+   "boundary": {
+    "first_state": "Otis motionless, looking at the untouched violet cup",
+    "last_state": "Otis looking off-screen left toward the voice",
+    "completed_action": "head turn complete on the end of L002",
+    "props_state": "violet cup full on the table; mug in Otis's hands",
+    "gaze": "off-screen left",
+    "camera_relationship": "across the table, Otis right of frame",
+    "failure_modes": [
+     "violet cup shows steam",
+     "Otis looks into camera"
+    ],
+    "pass_fail_evidence": [
+     "first frame shows two cups and Otis alone"
+    ],
+    "transition_to_next": "motivated_angle_change",
+    "carry_forward": [
+     "wardrobe",
+     "props",
+     "screen sides"
+    ],
+    "intentional_changes": [],
+    "day_change_cue": null
+   },
+   "engagement": {
+    "why_necessary": "establishes character and the central image in under 3 seconds",
+    "interest": "unexplained second cup + voice",
+    "stagnation_risk": "low: the head turn gives motion",
+    "reinforcement": "the voice explains why he looks up"
+   },
+   "generation": {
+    "essential_refs": [
+     "AST_CHARSHEET_V1"
+    ],
+    "optional_refs": [],
+    "critical_instructions": [
+     "the violet cup is full, cold and untouched (dry spoon on its saucer, no steam)",
+     "only Otis's mug shows a light wisp of steam",
+     "Otis holds his mug with both hands"
+    ],
+    "flexibility": "exact background object placement may vary within the layout",
+    "prohibited_changes": [
+     "do not show Maya",
+     "do not move the violet cup",
+     "no text"
+    ],
+    "failure_modes": [
+     "Otis turns the wrong way",
+     "extra cups appear",
+     "violet cup steaming"
+    ],
+    "qc_criteria": [
+     "two cups visible, one untouched",
+     "head turn toward screen-left on the line",
+     "identity matches sheet"
+    ]
+   },
+   "product": {
+    "appears": false,
+    "asset_ids": []
+   },
+   "generation_restrictions": [
+    "no captions, subtitles or on-screen text",
+    "no logos except the approved tin label",
+    "no extra characters",
+    "keep the 2D painterly style of the style bible"
+   ],
+   "research": [
+    "CP-00001",
+    "CP-00003",
+    "CP-00014"
+   ],
+   "lessons": [
+    "LES-000001"
+   ]
+  },
+  {
+   "shot_id": "S02",
+   "scene_id": "SC1",
+   "segment_id": "SEG01",
+   "prev_shot_id": "S01",
+   "next_shot_id": "S03",
+   "order": 2,
+   "est_start_seconds": 3.0,
+   "story_day": 1,
+   "story_time": "morning",
+   "location_id": "LOC_KITCHEN",
+   "flashback": false,
+   "characters": [
+    {
+     "character_id": "CHAR_MAYA",
+     "reference_asset_ids": [
+      "AST_CHARSHEET_V1"
+     ],
+     "wardrobe_state_id": "WARD_MAYA_D1",
+     "grooming": "hair in a loose low bun",
+     "accessories": "small gold hoop earrings",
+     "emotional_state": "relieved but uncertain",
+     "start_pose": "pausing in the doorway",
+     "screen_position": "left third",
+     "gaze_target": "Otis",
+     "body_orientation": "facing screen-right",
+     "hands": "one hand still on the door frame",
+     "props_held": []
+    },
+    {
+     "character_id": "CHAR_OTIS",
+     "reference_asset_ids": [
+      "AST_CHARSHEET_V1"
+     ],
+     "wardrobe_state_id": "WARD_OTIS_D1",
+     "grooming": "grey stubble, white hair a little flattened on one side",
+     "accessories": "thin wire-rimmed glasses",
+     "emotional_state": "mildly surprised, then wry",
+     "start_pose": "seated, mug in hands",
+     "screen_position": "right third",
+     "gaze_target": "Maya",
+     "body_orientation": "turned toward screen-left",
+     "hands": "both hands on CUP_OTIS",
+     "props_held": [
+      "CUP_OTIS"
+     ]
+    }
+   ],
+   "environment": {
+    "layout": "doorway on the left wall; small square wooden table centre; counter and stove along the right wall with an open shelf above; window on the back wall, left of centre",
+    "light_direction": "warm low morning sun entering from the back-wall window (left of centre); screen side per shot",
+    "props_visible": "both cups on the table, mug in Otis's hands, flour jar on the top shelf",
+    "light_screen_side": "window light from upper screen-left (camera faces the back wall)"
+   },
+   "camera": {
+    "shot_size": "wide",
+    "angle": "eye level from the front-right of the room, facing the back wall",
+    "height": "standing eye level",
+    "screen_direction": "Maya left facing right; Otis right facing left (axis set here)",
+    "focal_subject": "both characters",
+    "framing": "vertical diagonal depth: Otis three-quarter in the lower-right foreground, Maya in the doorway upper-left midground; shelf with flour jar visible at the upper right edge",
+    "visible": "doorway, table, both cups, shelf, window",
+    "excluded": "ceiling, hallway beyond",
+    "movement": {
+     "type": "static",
+     "start_composition": "wide",
+     "end_composition": "wide",
+     "motivation": "static: the performance carries the moment"
+    }
+   },
+   "performance": {
+    "actions": [
+     "Maya steps into the doorway",
+     "Otis answers with a small shrug, not getting up"
+    ],
+    "timing": "Maya settles in the doorway before Otis speaks",
+    "expressions": "Maya: relieved smile; Otis: wry half-smile",
+    "body_language": "Maya hesitant; Otis comfortable in his chair",
+    "object_handling": "Otis keeps the mug in both hands",
+    "supporting_behavior": "Maya listens, a small exhale of relief at 'Old habit'"
+   },
+   "performance_detail": {
+    "eye_contact": "they look at each other",
+    "head_movement": "Otis tilts his head on 'Old habit'",
+    "hand_gestures": "Maya's hand slides off the door frame",
+    "begin_action": "Maya arriving in the doorway",
+    "action_progression": "Otis replies with a shrug",
+    "end_action": "Maya takes two steps inside",
+    "natural_details": "Maya glances around the room once",
+    "listener_reactions": "Maya's relieved exhale"
+   },
+   "audio": {
+    "lines": [
+     {
+      "line_id": "L003",
+      "text": "It always is on Sundays. Old habit.",
+      "speaker": "CHAR_OTIS",
+      "delivery": "dry, matter-of-fact, a small shrug of habit",
+      "presence": "on_screen"
+     }
+    ],
+    "ambience": "quiet kitchen room tone: fridge hum, distant clock tick",
+    "sound_cues": "none",
+    "music": "none (no music authorized)",
+    "lip_sync": "match visible mouth to the line; no mouth movement when silent"
+   },
+   "dialogue_detail": {
+    "continues_across_cut": false,
+    "pace": "natural, unhurried",
+    "pauses": "none beyond natural breath"
+   },
+   "timing": {
+    "estimated_seconds": 3.5
+   },
+   "purpose": "Reveal Maya and the room's geography; Otis's dry reply shows the habit is old and deliberate.",
+   "emotional_purpose": "Gentle awkwardness between two people who love each other.",
+   "advertising_purpose": "Story clarity: who, where, relationship.",
+   "new_information": "Maya is family; the kitchen layout; the door is always open on Sundays.",
+   "cinematography_rationale": "Wide establishes the 180-degree line (Maya left, Otis right) for the whole scene and shows the shelf that pays off in S07.",
+   "state_in": {
+    "characters": {
+     "CHAR_MAYA": {
+      "position": "in the kitchen doorway, left",
+      "posture": "standing, coat-free, weight on back foot",
+      "holding": []
+     },
+     "CHAR_OTIS": {
+      "position": "seated in his chair, right side of the table",
+      "posture": "upright but shoulders slightly rounded",
+      "holding": [
+       "CUP_OTIS"
+      ]
+     }
+    }
+   },
+   "state_out": {
+    "characters": {
+     "CHAR_MAYA": {
+      "position": "two steps inside, left of the table",
+      "posture": "standing, relaxed, hands loosely clasped",
+      "holding": []
+     },
+     "CHAR_OTIS": {
+      "position": "seated in his chair, right side of the table",
+      "posture": "upright but shoulders slightly rounded",
+      "holding": [
+       "CUP_OTIS"
+      ]
+     }
+    }
+   },
+   "boundary": {
+    "first_state": "Maya in the doorway, Otis seated looking at her",
+    "last_state": "Maya two steps inside, Otis seated",
+    "completed_action": "L003 delivered; Maya steps in",
+    "props_state": "unchanged",
+    "gaze": "mutual",
+    "camera_relationship": "wide from the front-right, facing the back wall",
+    "failure_modes": [
+     "Maya enters from the right",
+     "Otis stands up"
+    ],
+    "pass_fail_evidence": [
+     "Maya left, Otis right"
+    ],
+    "transition_to_next": "motivated_angle_change",
+    "carry_forward": [
+     "wardrobe",
+     "props",
+     "screen sides"
+    ],
+    "intentional_changes": [
+     {
+      "field": "state:CHAR_MAYA",
+      "to": "two steps inside",
+      "reason": "she enters after hearing his reply"
+     }
+    ],
+    "day_change_cue": null
+   },
+   "engagement": {
+    "why_necessary": "geography and relationship in one image",
+    "interest": "first sight of Maya; Otis's dry humour",
+    "stagnation_risk": "low: entrance movement",
+    "reinforcement": "the open door seen behind Maya matches her line"
+   },
+   "generation": {
+    "essential_refs": [
+     "AST_CHARSHEET_V1"
+    ],
+    "optional_refs": [],
+    "critical_instructions": [
+     "Maya enters from screen-left",
+     "Otis stays seated holding his mug"
+    ],
+    "flexibility": "Maya's exact stride can vary",
+    "prohibited_changes": [
+     "no third person",
+     "do not change the layout"
+    ],
+    "failure_modes": [
+     "characters swap sides",
+     "Otis drops the mug"
+    ],
+    "qc_criteria": [
+     "axis set: Maya left, Otis right",
+     "shelf with flour jar visible"
+    ]
+   },
+   "product": {
+    "appears": false,
+    "asset_ids": []
+   },
+   "generation_restrictions": [
+    "no captions, subtitles or on-screen text",
+    "no logos except the approved tin label",
+    "no extra characters",
+    "keep the 2D painterly style of the style bible"
+   ],
+   "research": [
+    "CP-00012",
+    "CP-00014",
+    "CP-00007"
+   ],
+   "lessons": [
+    "LES-000001"
+   ]
+  },
+  {
+   "shot_id": "S03",
+   "scene_id": "SC1",
+   "segment_id": "SEG01",
+   "prev_shot_id": "S02",
+   "next_shot_id": "S04",
+   "order": 3,
+   "est_start_seconds": 6.5,
+   "story_day": 1,
+   "story_time": "morning",
+   "location_id": "LOC_KITCHEN",
+   "flashback": false,
+   "characters": [
+    {
+     "character_id": "CHAR_MAYA",
+     "reference_asset_ids": [
+      "AST_CHARSHEET_V1"
+     ],
+     "wardrobe_state_id": "WARD_MAYA_D1",
+     "grooming": "hair in a loose low bun",
+     "accessories": "small gold hoop earrings",
+     "emotional_state": "tender, noticing",
+     "start_pose": "standing near the table",
+     "screen_position": "left two-thirds, facing screen-right",
+     "gaze_target": "the two cups on the table",
+     "body_orientation": "three-quarter toward camera",
+     "hands": "hands loosely clasped",
+     "props_held": []
+    },
+    {
+     "character_id": "CHAR_OTIS",
+     "reference_asset_ids": [
+      "AST_CHARSHEET_V1"
+     ],
+     "wardrobe_state_id": "WARD_OTIS_D1",
+     "grooming": "grey stubble, white hair a little flattened on one side",
+     "accessories": "thin wire-rimmed glasses",
+     "emotional_state": "listening",
+     "start_pose": "seated, back of shoulder in frame",
+     "screen_position": "right edge, out of focus",
+     "gaze_target": "Maya",
+     "body_orientation": "back to camera",
+     "hands": "around the mug",
+     "props_held": [
+      "CUP_OTIS"
+     ]
+    }
+   ],
+   "environment": {
+    "layout": "doorway on the left wall; small square wooden table centre; counter and stove along the right wall with an open shelf above; window on the back wall, left of centre",
+    "light_direction": "warm low morning sun entering from the back-wall window (left of centre); screen side per shot",
+    "props_visible": "edge of table with both cups",
+    "light_screen_side": "window light from screen-right, beyond Maya, across her face"
+   },
+   "camera": {
+    "shot_size": "medium shot",
+    "angle": "over Otis's shoulder",
+    "height": "seated eye level",
+    "screen_direction": "Maya faces screen-right",
+    "focal_subject": "Maya's face",
+    "framing": "Otis's shoulder soft right foreground; Maya left of centre, eyes upper third",
+    "visible": "Maya, edge of table",
+    "excluded": "doorway",
+    "movement": {
+     "type": "static",
+     "start_composition": "medium shot",
+     "end_composition": "medium shot",
+     "motivation": "static: the performance carries the moment"
+    }
+   },
+   "performance": {
+    "actions": [
+     "Maya's eyes drop to the cups, then return to Otis"
+    ],
+    "timing": "look down before the line",
+    "expressions": "soft smile fading into concern",
+    "body_language": "still, hands clasped",
+    "object_handling": "none",
+    "supporting_behavior": "Otis's shoulder shifts slightly as he listens"
+   },
+   "performance_detail": {
+    "eye_contact": "returns to Otis at the end of the line",
+    "head_movement": "slight tilt",
+    "hand_gestures": "fingers tighten",
+    "begin_action": "looking at the cups",
+    "action_progression": "speaks while looking",
+    "end_action": "eyes back on Otis",
+    "natural_details": "one blink before speaking",
+    "listener_reactions": "Otis's shoulder lowers slightly"
+   },
+   "audio": {
+    "lines": [
+     {
+      "line_id": "L004",
+      "text": "You set out two cups again.",
+      "speaker": "CHAR_MAYA",
+      "delivery": "gentle, observational, not accusing",
+      "presence": "on_screen"
+     }
+    ],
+    "ambience": "quiet kitchen room tone: fridge hum, distant clock tick",
+    "sound_cues": "none",
+    "music": "none (no music authorized)",
+    "lip_sync": "match visible mouth to the line; no mouth movement when silent"
+   },
+   "dialogue_detail": {
+    "continues_across_cut": false,
+    "pace": "natural, unhurried",
+    "pauses": "none beyond natural breath"
+   },
+   "timing": {
+    "estimated_seconds": 2.5
+   },
+   "purpose": "Maya names what the audience already noticed: the second cup.",
+   "emotional_purpose": "Tenderness; the grief surfaces.",
+   "advertising_purpose": "Keeps the hook question alive.",
+   "new_information": "This happens every week ('again').",
+   "cinematography_rationale": "Over-the-shoulder keeps both characters connected and respects the axis.",
+   "state_in": {
+    "characters": {
+     "CHAR_MAYA": {
+      "position": "two steps inside, left of the table",
+      "posture": "standing, relaxed, hands loosely clasped",
+      "holding": []
+     },
+     "CHAR_OTIS": {
+      "position": "seated in his chair, right side of the table",
+      "posture": "upright but shoulders slightly rounded",
+      "holding": [
+       "CUP_OTIS"
+      ]
+     }
+    }
+   },
+   "state_out": {
+    "characters": {
+     "CHAR_MAYA": {
+      "position": "two steps inside, left of the table",
+      "posture": "standing, relaxed, hands loosely clasped",
+      "holding": []
+     },
+     "CHAR_OTIS": {
+      "position": "seated in his chair, right side of the table",
+      "posture": "upright but shoulders slightly rounded",
+      "holding": [
+       "CUP_OTIS"
+      ]
+     }
+    }
+   },
+   "boundary": {
+    "first_state": "Maya looking at the cups",
+    "last_state": "Maya looking at Otis",
+    "completed_action": "L004 delivered",
+    "props_state": "unchanged",
+    "gaze": "Maya to Otis",
+    "camera_relationship": "OTS from Otis's side",
+    "failure_modes": [
+     "Maya on the wrong side"
+    ],
+    "pass_fail_evidence": [
+     "Maya left of frame"
+    ],
+    "transition_to_next": "reaction",
+    "carry_forward": [
+     "wardrobe",
+     "props",
+     "screen sides"
+    ],
+    "intentional_changes": [],
+    "day_change_cue": null
+   },
+   "engagement": {
+    "why_necessary": "turns the image into an issue between them",
+    "interest": "the word 'again'",
+    "stagnation_risk": "low (2.5 s)",
+    "reinforcement": "her glance shows the cups she mentions"
+   },
+   "generation": {
+    "essential_refs": [
+     "AST_CHARSHEET_V1"
+    ],
+    "optional_refs": [],
+    "critical_instructions": [
+     "Maya stays on the left side of frame"
+    ],
+    "flexibility": "OTS framing can be slightly wider",
+    "prohibited_changes": [
+     "no new props"
+    ],
+    "failure_modes": [
+     "axis flip"
+    ],
+    "qc_criteria": [
+     "matching OTS coverage with S04"
+    ]
+   },
+   "product": {
+    "appears": false,
+    "asset_ids": []
+   },
+   "generation_restrictions": [
+    "no captions, subtitles or on-screen text",
+    "no logos except the approved tin label",
+    "no extra characters",
+    "keep the 2D painterly style of the style bible"
+   ],
+   "research": [
+    "CP-00013",
+    "CP-00009"
+   ],
+   "lessons": [
+    "LES-000001"
+   ]
+  },
+  {
+   "shot_id": "S04",
+   "scene_id": "SC1",
+   "segment_id": "SEG01",
+   "prev_shot_id": "S03",
+   "next_shot_id": "S05",
+   "order": 4,
+   "est_start_seconds": 9.0,
+   "story_day": 1,
+   "story_time": "morning",
+   "location_id": "LOC_KITCHEN",
+   "flashback": false,
+   "characters": [
+    {
+     "character_id": "CHAR_OTIS",
+     "reference_asset_ids": [
+      "AST_CHARSHEET_V1"
+     ],
+     "wardrobe_state_id": "WARD_OTIS_D1",
+     "grooming": "grey stubble, white hair a little flattened on one side",
+     "accessories": "thin wire-rimmed glasses",
+     "emotional_state": "fond grief",
+     "start_pose": "seated, lowering his mug",
+     "screen_position": "right of centre",
+     "gaze_target": "the violet cup",
+     "body_orientation": "three-quarter toward camera",
+     "hands": "sets CUP_OTIS down beside the violet cup",
+     "props_held": [
+      "CUP_OTIS"
+     ]
+    },
+    {
+     "character_id": "CHAR_MAYA",
+     "reference_asset_ids": [
+      "AST_CHARSHEET_V1"
+     ],
+     "wardrobe_state_id": "WARD_MAYA_D1",
+     "grooming": "hair in a loose low bun",
+     "accessories": "small gold hoop earrings",
+     "emotional_state": "listening",
+     "start_pose": "standing, back of shoulder in frame",
+     "screen_position": "left edge, out of focus",
+     "gaze_target": "Otis",
+     "body_orientation": "back to camera",
+     "hands": "clasped",
+     "props_held": []
+    }
+   ],
+   "environment": {
+    "layout": "doorway on the left wall; small square wooden table centre; counter and stove along the right wall with an open shelf above; window on the back wall, left of centre",
+    "light_direction": "warm low morning sun entering from the back-wall window (left of centre); screen side per shot",
+    "props_visible": "both cups side by side after the mug is set down",
+    "light_screen_side": "window light from screen-left behind Maya's shoulder"
+   },
+   "camera": {
+    "shot_size": "medium close-up",
+    "angle": "reverse over standing Maya's shoulder, gentle high angle",
+    "height": "standing shoulder height",
+    "screen_direction": "Otis faces screen-left",
+    "focal_subject": "Otis's eyes",
+    "framing": "matching size to S03; Otis right of centre, violet cup in lower frame",
+    "visible": "Otis, both cups",
+    "excluded": "doorway",
+    "movement": {
+     "type": "static",
+     "start_composition": "medium close-up",
+     "end_composition": "medium close-up",
+     "motivation": "static: the performance carries the moment"
+    }
+   },
+   "performance": {
+    "actions": [
+     "Otis lowers his mug onto the table",
+     "a beat of quiet",
+     "he speaks looking at the violet cup"
+    ],
+    "timing": "mug down, 0.5 s pause, then L005",
+    "expressions": "small fond smile, eyes heavy",
+    "body_language": "shoulders settle",
+    "object_handling": "mug placed gently beside the violet cup; handles both face right",
+    "supporting_behavior": "Maya's shoulder stays still"
+   },
+   "performance_detail": {
+    "eye_contact": "on the violet cup, not Maya",
+    "head_movement": "slight nod on 'alone'",
+    "hand_gestures": "fingertips rest on the mug after placing it",
+    "begin_action": "mug in hands",
+    "action_progression": "places the mug, pauses, speaks",
+    "end_action": "fingertips on the mug, looking at the violet cup",
+    "natural_details": "a slow exhale before speaking",
+    "listener_reactions": "Maya's silhouette tilts her head"
+   },
+   "audio": {
+    "lines": [
+     {
+      "line_id": "L005",
+      "text": "Your grandmother never let me drink tea alone.",
+      "speaker": "CHAR_OTIS",
+      "delivery": "soft, a fond smile under the sadness",
+      "presence": "on_screen"
+     }
+    ],
+    "ambience": "quiet kitchen room tone: fridge hum, distant clock tick",
+    "sound_cues": "none",
+    "music": "none (no music authorized)",
+    "lip_sync": "match visible mouth to the line; no mouth movement when silent"
+   },
+   "dialogue_detail": {
+    "continues_across_cut": false,
+    "pace": "natural, unhurried",
+    "pauses": "none beyond natural breath"
+   },
+   "timing": {
+    "estimated_seconds": 4.0
+   },
+   "purpose": "Otis explains the habit; the empty chair becomes his late wife's.",
+   "emotional_purpose": "Grief held gently; love for her.",
+   "advertising_purpose": "Emotional stakes of the story.",
+   "new_information": "The second cup was his wife's; she has passed.",
+   "cinematography_rationale": "Matching reverse coverage keeps the conversation balanced; the placed mug puts the two cups together.",
+   "state_in": {
+    "characters": {
+     "CHAR_OTIS": {
+      "position": "seated in his chair, right side of the table",
+      "posture": "upright but shoulders slightly rounded",
+      "holding": [
+       "CUP_OTIS"
+      ]
+     },
+     "CHAR_MAYA": {
+      "position": "two steps inside, left of the table",
+      "posture": "standing, relaxed, hands loosely clasped",
+      "holding": []
+     }
+    }
+   },
+   "state_out": {
+    "characters": {
+     "CHAR_OTIS": {
+      "position": "seated in his chair, right side of the table",
+      "posture": "upright but shoulders slightly rounded",
+      "holding": []
+     },
+     "CHAR_MAYA": {
+      "position": "two steps inside, left of the table",
+      "posture": "standing, relaxed, hands loosely clasped",
+      "holding": []
+     }
+    }
+   },
+   "boundary": {
+    "first_state": "Otis holding his mug",
+    "last_state": "mug on the table, Otis's fingertips on it",
+    "completed_action": "mug set down; L005 delivered",
+    "props_state": "both cups on the table side by side",
+    "gaze": "Otis to the violet cup",
+    "camera_relationship": "reverse OTS",
+    "failure_modes": [
+     "mug spills",
+     "the mug changes colour"
+    ],
+    "pass_fail_evidence": [
+     "mug clearly on the table at the end"
+    ],
+    "transition_to_next": "motivated_angle_change",
+    "carry_forward": [
+     "wardrobe",
+     "props",
+     "screen sides"
+    ],
+    "intentional_changes": [
+     {
+      "field": "prop:CUP_OTIS",
+      "to": "on the table",
+      "reason": "he sets it down to speak about her"
+     }
+    ],
+    "day_change_cue": null
+   },
+   "engagement": {
+    "why_necessary": "delivers the emotional backstory",
+    "interest": "revelation about the grandmother",
+    "stagnation_risk": "medium if held too long; 4 s with a deliberate pause",
+    "reinforcement": "his eyes on the cup match his words"
+   },
+   "generation": {
+    "essential_refs": [
+     "AST_CHARSHEET_V1"
+    ],
+    "optional_refs": [],
+    "critical_instructions": [
+     "Otis sets the white mug down before speaking",
+     "half-second pause before the line"
+    ],
+    "flexibility": "the exact position of the mug on the table can vary slightly",
+    "prohibited_changes": [
+     "no tears streaming (eyes only heavy)"
+    ],
+    "failure_modes": [
+     "mug floats or merges with the table",
+     "over-exaggerated crying"
+    ],
+    "qc_criteria": [
+     "pause precedes the line",
+     "mug ends on the table"
+    ]
+   },
+   "product": {
+    "appears": false,
+    "asset_ids": []
+   },
+   "generation_restrictions": [
+    "no captions, subtitles or on-screen text",
+    "no logos except the approved tin label",
+    "no extra characters",
+    "keep the 2D painterly style of the style bible"
+   ],
+   "research": [
+    "CP-00023",
+    "CP-00013",
+    "CP-00009"
+   ],
+   "lessons": [
+    "LES-000001",
+    "LES-000002"
+   ]
+  },
+  {
+   "shot_id": "S05",
+   "scene_id": "SC1",
+   "segment_id": "SEG01",
+   "prev_shot_id": "S04",
+   "next_shot_id": "S06",
+   "order": 5,
+   "est_start_seconds": 13.0,
+   "story_day": 1,
+   "story_time": "morning",
+   "location_id": "LOC_KITCHEN",
+   "flashback": false,
+   "characters": [
+    {
+     "character_id": "CHAR_MAYA",
+     "reference_asset_ids": [
+      "AST_CHARSHEET_V1"
+     ],
+     "wardrobe_state_id": "WARD_MAYA_D1",
+     "grooming": "hair in a loose low bun",
+     "accessories": "small gold hoop earrings",
+     "emotional_state": "decisive, warm",
+     "start_pose": "stepping to the empty chair",
+     "screen_position": "left third",
+     "gaze_target": "Otis",
+     "body_orientation": "turned toward screen-right",
+     "hands": "rests a hand on the chair back, then sits",
+     "props_held": []
+    },
+    {
+     "character_id": "CHAR_OTIS",
+     "reference_asset_ids": [
+      "AST_CHARSHEET_V1"
+     ],
+     "wardrobe_state_id": "WARD_OTIS_D1",
+     "grooming": "grey stubble, white hair a little flattened on one side",
+     "accessories": "thin wire-rimmed glasses",
+     "emotional_state": "touched, hesitant",
+     "start_pose": "seated",
+     "screen_position": "right third",
+     "gaze_target": "Maya",
+     "body_orientation": "turned toward screen-left",
+     "hands": "fingertips on his mug on the table",
+     "props_held": []
+    }
+   ],
+   "environment": {
+    "layout": "doorway on the left wall; small square wooden table centre; counter and stove along the right wall with an open shelf above; window on the back wall, left of centre",
+    "light_direction": "warm low morning sun entering from the back-wall window (left of centre); screen side per shot",
+    "props_visible": "both cups, the grandmother's chair",
+    "light_screen_side": "window light from upper screen-left"
+   },
+   "camera": {
+    "shot_size": "medium two-shot",
+    "angle": "three-quarter diagonal from the front-left",
+    "height": "seated eye level",
+    "screen_direction": "Maya left facing right; Otis right facing left",
+    "focal_subject": "both faces",
+    "framing": "vertical diagonal: Maya nearer the camera lower-left, Otis across the table upper-right; equal eye height once she sits",
+    "visible": "both chairs, both cups",
+    "excluded": "doorway",
+    "movement": {
+     "type": "static",
+     "start_composition": "medium two-shot",
+     "end_composition": "medium two-shot",
+     "motivation": "static: the performance carries the moment"
+    }
+   },
+   "performance": {
+    "actions": [
+     "Maya steps to the chair and rests a hand on its back",
+     "she asks",
+     "Otis gives a small nod",
+     "she sits"
+    ],
+    "timing": "asks standing; Otis nods in the pause after 'today'; sits on 'with you'",
+    "expressions": "Maya: gentle smile with a question in her eyes; Otis: lips press, then a slight smile",
+    "body_language": "Maya moves deliberately; Otis softens",
+    "object_handling": "Maya pulls the chair out quietly",
+    "supporting_behavior": "Otis's nod is the listener's answer"
+   },
+   "performance_detail": {
+    "eye_contact": "sustained between them",
+    "head_movement": "Otis's small nod",
+    "hand_gestures": "Maya's hand on the chair back",
+    "begin_action": "Maya standing by the chair",
+    "action_progression": "asks, receives the nod, sits",
+    "end_action": "Maya seated facing Otis",
+    "natural_details": "a soft chair scrape as she sits",
+    "listener_reactions": "Otis's nod and lip press"
+   },
+   "audio": {
+    "lines": [
+     {
+      "line_id": "L006",
+      "text": "Then I'll take her seat today. If that's alright with you.",
+      "speaker": "CHAR_MAYA",
+      "delivery": "warm and gentle; a small pause after 'today' while she waits for permission",
+      "presence": "on_screen"
+     }
+    ],
+    "ambience": "quiet kitchen room tone: fridge hum, distant clock tick",
+    "sound_cues": "soft chair scrape as Maya sits",
+    "music": "none (no music authorized)",
+    "lip_sync": "match visible mouth to the line; no mouth movement when silent"
+   },
+   "dialogue_detail": {
+    "continues_across_cut": false,
+    "pace": "natural, unhurried",
+    "pauses": "none beyond natural breath"
+   },
+   "timing": {
+    "estimated_seconds": 5.5
+   },
+   "purpose": "Maya chooses to fill the empty seat: the turning point of the first scene.",
+   "emotional_purpose": "Courage and love; Otis is moved.",
+   "advertising_purpose": "Turning point that makes the ritual shared again.",
+   "new_information": "Maya will join him; Otis accepts.",
+   "cinematography_rationale": "The two-shot lets the audience watch the permission happen between them; equal heights after sitting signal partnership.",
+   "state_in": {
+    "characters": {
+     "CHAR_MAYA": {
+      "position": "two steps inside, left of the table",
+      "posture": "standing, relaxed, hands loosely clasped",
+      "holding": []
+     },
+     "CHAR_OTIS": {
+      "position": "seated in his chair, right side of the table",
+      "posture": "upright but shoulders slightly rounded",
+      "holding": []
+     }
+    }
+   },
+   "state_out": {
+    "characters": {
+     "CHAR_MAYA": {
+      "position": "seated in grandmother's chair, left side of the table",
+      "posture": "upright, leaning slightly toward Otis",
+      "holding": []
+     },
+     "CHAR_OTIS": {
+      "position": "seated in his chair, right side of the table",
+      "posture": "upright but shoulders slightly rounded",
+      "holding": []
+     }
+    }
+   },
+   "boundary": {
+    "first_state": "Maya standing beside the empty chair",
+    "last_state": "Maya seated in the grandmother's chair",
+    "completed_action": "she sits after the nod",
+    "props_state": "unchanged",
+    "gaze": "mutual",
+    "camera_relationship": "three-quarter diagonal two-shot",
+    "failure_modes": [
+     "Maya sits before asking",
+     "Otis doesn't react"
+    ],
+    "pass_fail_evidence": [
+     "nod visible in the pause"
+    ],
+    "transition_to_next": "motivated_angle_change",
+    "carry_forward": [
+     "wardrobe",
+     "props",
+     "screen sides"
+    ],
+    "intentional_changes": [
+     {
+      "field": "state:CHAR_MAYA",
+      "to": "seated in grandmother's chair",
+      "reason": "she accepts the empty seat"
+     }
+    ],
+    "day_change_cue": null
+   },
+   "engagement": {
+    "why_necessary": "the decision that drives the story",
+    "interest": "will he let her?",
+    "stagnation_risk": "low: action plus a reaction",
+    "reinforcement": "sitting shows 'take her seat' literally"
+   },
+   "generation": {
+    "essential_refs": [
+     "AST_CHARSHEET_V1"
+    ],
+    "optional_refs": [],
+    "critical_instructions": [
+     "Otis nods in the pause after 'today'",
+     "Maya sits only after the nod"
+    ],
+    "flexibility": "chair-pull speed can vary",
+    "prohibited_changes": [
+     "no tears",
+     "no hug (not scripted)"
+    ],
+    "failure_modes": [
+     "listener frozen",
+     "Maya sits on the wrong side"
+    ],
+    "qc_criteria": [
+     "visible nod",
+     "Maya seated on the left at the end"
+    ]
+   },
+   "product": {
+    "appears": false,
+    "asset_ids": []
+   },
+   "generation_restrictions": [
+    "no captions, subtitles or on-screen text",
+    "no logos except the approved tin label",
+    "no extra characters",
+    "keep the 2D painterly style of the style bible"
+   ],
+   "research": [
+    "CP-00022",
+    "CP-00010",
+    "CP-00008"
+   ],
+   "lessons": [
+    "LES-000002",
+    "LES-000001"
+   ]
+  },
+  {
+   "shot_id": "S06",
+   "scene_id": "SC1",
+   "segment_id": "SEG01",
+   "prev_shot_id": "S05",
+   "next_shot_id": "S07",
+   "order": 6,
+   "est_start_seconds": 18.5,
+   "story_day": 1,
+   "story_time": "morning",
+   "location_id": "LOC_KITCHEN",
+   "flashback": false,
+   "characters": [
+    {
+     "character_id": "CHAR_OTIS",
+     "reference_asset_ids": [
+      "AST_CHARSHEET_V1"
+     ],
+     "wardrobe_state_id": "WARD_OTIS_D1",
+     "grooming": "grey stubble, white hair a little flattened on one side",
+     "accessories": "thin wire-rimmed glasses",
+     "emotional_state": "warming, a flicker of his old humour",
+     "start_pose": "seated",
+     "screen_position": "right of centre",
+     "gaze_target": "Maya, then up toward the shelf",
+     "body_orientation": "three-quarter toward camera-left",
+     "hands": "lifts one index finger toward the shelf",
+     "props_held": []
+    }
+   ],
+   "environment": {
+    "layout": "doorway on the left wall; small square wooden table centre; counter and stove along the right wall with an open shelf above; window on the back wall, left of centre",
+    "light_direction": "warm low morning sun entering from the back-wall window (left of centre); screen side per shot",
+    "props_visible": "both cups at the lower edge of frame",
+    "light_screen_side": "window light from screen-left"
+   },
+   "camera": {
+    "shot_size": "medium close-up",
+    "angle": "eye level",
+    "height": "seated eye level",
+    "screen_direction": "Otis faces screen-left",
+    "focal_subject": "Otis's face and pointing hand",
+    "framing": "Otis right of centre; hand points up and to screen-right toward the shelf, leading the eye",
+    "visible": "Otis",
+    "excluded": "the shelf itself",
+    "movement": {
+     "type": "static",
+     "start_composition": "medium close-up",
+     "end_composition": "medium close-up",
+     "motivation": "static: the performance carries the moment"
+    }
+   },
+   "performance": {
+    "actions": [
+     "Otis looks at Maya",
+     "his eyes lift to the shelf",
+     "he points with one finger"
+    ],
+    "timing": "eyes move before the finger (anticipation)",
+    "expressions": "small amused smile, eyebrows up",
+    "body_language": "leans back slightly, more relaxed",
+    "object_handling": "none",
+    "supporting_behavior": "Otis keeps his eyeline on the shelf; only the off-screen chair scrape signals Maya rising to fetch the tin (v3, review B)"
+   },
+   "performance_detail": {
+    "eye_contact": "Maya first, then the shelf",
+    "head_movement": "chin lifts toward the shelf",
+    "hand_gestures": "index finger points up-right",
+    "begin_action": "looking at Maya",
+    "action_progression": "eyes, then finger to the shelf",
+    "end_action": "finger lowering, smiling",
+    "natural_details": "a soft chuckle before speaking",
+    "listener_reactions": "Maya rising is heard off-screen"
+   },
+   "audio": {
+    "lines": [
+     {
+      "line_id": "L007",
+      "text": "She'd insist on the good tin. Top shelf, behind the flour.",
+      "speaker": "CHAR_OTIS",
+      "delivery": "brightening; a little conspiratorial on 'Top shelf, behind the flour'",
+      "presence": "on_screen"
+     }
+    ],
+    "ambience": "quiet kitchen room tone: fridge hum, distant clock tick",
+    "sound_cues": "soft chair scrape off-screen at the end of the line (Maya rising)",
+    "music": "none (no music authorized)",
+    "lip_sync": "match visible mouth to the line; no mouth movement when silent"
+   },
+   "dialogue_detail": {
+    "continues_across_cut": false,
+    "pace": "natural, unhurried",
+    "pauses": "none beyond natural breath"
+   },
+   "timing": {
+    "estimated_seconds": 4.5
+   },
+   "purpose": "Otis invites her into the ritual by sending her for the special tin.",
+   "emotional_purpose": "The first lift of joy.",
+   "advertising_purpose": "Introduces the tin as a story object (sets up the product without a sales beat).",
+   "new_information": "A 'good tin' exists, kept hidden.",
+   "cinematography_rationale": "The pointing gesture and eyeline lead the viewer's eye to where S07 opens (eye-trace cut).",
+   "state_in": {
+    "characters": {
+     "CHAR_OTIS": {
+      "position": "seated in his chair, right side of the table",
+      "posture": "upright but shoulders slightly rounded",
+      "holding": []
+     }
+    }
+   },
+   "state_out": {
+    "characters": {
+     "CHAR_OTIS": {
+      "position": "seated in his chair, right side of the table",
+      "posture": "upright but shoulders slightly rounded",
+      "holding": []
+     }
+    }
+   },
+   "boundary": {
+    "first_state": "Otis looking at Maya",
+    "last_state": "Otis smiling, finger lowering toward the shelf",
+    "completed_action": "L007 delivered",
+    "props_state": "unchanged",
+    "gaze": "up-right to the shelf",
+    "camera_relationship": "single on Otis",
+    "failure_modes": [
+     "points the wrong way"
+    ],
+    "pass_fail_evidence": [
+     "gaze and finger up-right"
+    ],
+    "transition_to_next": "motivated_angle_change",
+    "carry_forward": [
+     "wardrobe",
+     "props",
+     "screen sides"
+    ],
+    "intentional_changes": [],
+    "day_change_cue": null
+   },
+   "engagement": {
+    "why_necessary": "motivates the next action and lifts the mood",
+    "interest": "what is the 'good tin'?",
+    "stagnation_risk": "low",
+    "reinforcement": "the point shows where the tin is"
+   },
+   "generation": {
+    "essential_refs": [
+     "AST_CHARSHEET_V1"
+    ],
+    "optional_refs": [],
+    "critical_instructions": [
+     "eyes move before the hand",
+     "points up and to screen-right"
+    ],
+    "flexibility": "finger shape can vary",
+    "prohibited_changes": [
+     "do not show the tin yet"
+    ],
+    "failure_modes": [
+     "exaggerated cartoon wink"
+    ],
+    "qc_criteria": [
+     "eyeline to the shelf",
+     "chair-scrape audio at the end"
+    ]
+   },
+   "product": {
+    "appears": false,
+    "asset_ids": []
+   },
+   "generation_restrictions": [
+    "no captions, subtitles or on-screen text",
+    "no logos except the approved tin label",
+    "no extra characters",
+    "keep the 2D painterly style of the style bible"
+   ],
+   "research": [
+    "CP-00009",
+    "CP-00017",
+    "CP-00002"
+   ],
+   "lessons": []
+  },
+  {
+   "shot_id": "S07",
+   "scene_id": "SC1",
+   "segment_id": "SEG01",
+   "prev_shot_id": "S06",
+   "next_shot_id": "S08",
+   "order": 7,
+   "est_start_seconds": 23.0,
+   "story_day": 1,
+   "story_time": "morning",
+   "location_id": "LOC_KITCHEN",
+   "flashback": false,
+   "characters": [
+    {
+     "character_id": "CHAR_MAYA",
+     "reference_asset_ids": [
+      "AST_CHARSHEET_V1"
+     ],
+     "wardrobe_state_id": "WARD_MAYA_D1",
+     "grooming": "hair in a loose low bun",
+     "accessories": "small gold hoop earrings",
+     "emotional_state": "curious, then tender",
+     "start_pose": "on tiptoe at the shelf",
+     "screen_position": "centre",
+     "gaze_target": "the tin as it comes down, then into the tin",
+     "body_orientation": "back three-quarter, then turning toward camera",
+     "hands": "lowers the tin from the shelf, thumbs the lid up",
+     "props_held": [
+      "TIN_OLD"
+     ]
+    }
+   ],
+   "environment": {
+    "layout": "doorway on the left wall; small square wooden table centre; counter and stove along the right wall with an open shelf above; window on the back wall, left of centre",
+    "light_direction": "warm low morning sun entering from the back-wall window (left of centre); screen side per shot",
+    "props_visible": "flour jar, dented copper tin",
+    "light_screen_side": "window light from ahead-left in frame (camera at the front end of the counter, back-wall window beyond)"
+   },
+   "camera": {
+    "shot_size": "medium shot",
+    "angle": "eye level from the front end of the counter, looking along the right wall toward the shelf",
+    "height": "standing eye level",
+    "screen_direction": "Maya faces the wall, then turns screen-left toward Otis",
+    "focal_subject": "Maya's hands and the old tin",
+    "framing": "shelf upper frame, Maya centred, flour jar beside the tin",
+    "visible": "shelf, flour jar, old tin",
+    "excluded": "Otis",
+    "movement": {
+     "type": "static",
+     "start_composition": "medium shot",
+     "end_composition": "medium shot",
+     "motivation": "static: the performance carries the moment"
+    }
+   },
+   "performance": {
+    "actions": [
+     "Maya brings the dented copper tin down from behind the flour jar",
+     "holds it in her left hand and lifts the loose lid with her right thumb",
+     "speaks toward Otis"
+    ],
+    "timing": "line starts as she looks inside",
+    "expressions": "brief smile at finding it, softening to sadness",
+    "body_language": "careful, respectful handling",
+    "object_handling": "tin in the left hand; right thumb lifts the lid a few centimetres",
+    "supporting_behavior": "none"
+   },
+   "performance_detail": {
+    "eye_contact": "into the tin, then toward Otis (off-screen left)",
+    "head_movement": "turns left on 'Grandpa'",
+    "hand_gestures": "left hand holds the tin, right thumb on the lid",
+    "begin_action": "the tin already coming down from the shelf",
+    "action_progression": "lowers, thumbs the lid up, looks",
+    "end_action": "holding the open tin, looking toward Otis",
+    "natural_details": "the lid gives a tiny metallic rattle",
+    "listener_reactions": "n/a"
+   },
+   "audio": {
+    "lines": [
+     {
+      "line_id": "L008",
+      "text": "It's nearly empty, Grandpa.",
+      "speaker": "CHAR_MAYA",
+      "delivery": "gentle, a little sad; 'Grandpa' softens it",
+      "presence": "on_screen"
+     }
+    ],
+    "ambience": "quiet kitchen room tone: fridge hum, distant clock tick",
+    "sound_cues": "small metallic rattle of the loose lid",
+    "music": "none (no music authorized)",
+    "lip_sync": "match visible mouth to the line; no mouth movement when silent"
+   },
+   "dialogue_detail": {
+    "continues_across_cut": false,
+    "pace": "natural, unhurried",
+    "pauses": "none beyond natural breath"
+   },
+   "timing": {
+    "estimated_seconds": 3.5
+   },
+   "purpose": "Find the good tin and discover it is nearly empty: her absence made concrete.",
+   "emotional_purpose": "Tender sadness.",
+   "advertising_purpose": "Story object that later motivates the new tin.",
+   "new_information": "The old tin is almost empty.",
+   "cinematography_rationale": "Opens where S06's pointing finger led the eye; the tin is already coming down, so the action is short and readable.",
+   "state_in": {
+    "characters": {
+     "CHAR_MAYA": {
+      "position": "at the shelf above the counter, right",
+      "posture": "standing, arms raised to the shelf",
+      "holding": [
+       "TIN_OLD"
+      ],
+      "hand_of": {
+       "TIN_OLD": "left"
+      }
+     }
+    }
+   },
+   "state_out": {
+    "characters": {
+     "CHAR_MAYA": {
+      "position": "at the shelf above the counter, right",
+      "posture": "standing flat-footed at the counter, tin in left hand, turned toward Otis",
+      "holding": [
+       "TIN_OLD"
+      ],
+      "hand_of": {
+       "TIN_OLD": "left"
+      }
+     }
+    }
+   },
+   "boundary": {
+    "first_state": "Maya lowering the tin from the shelf",
+    "last_state": "Maya holding the open old tin, looking toward Otis",
+    "completed_action": "tin retrieved and opened; L008 delivered",
+    "props_state": "TIN_OLD in Maya's hands, lid lifted",
+    "gaze": "toward Otis off-screen left",
+    "camera_relationship": "from the front end of the counter",
+    "failure_modes": [
+     "tin looks new",
+     "tin shows a label or brand"
+    ],
+    "pass_fail_evidence": [
+     "old tin is dented copper, unbranded"
+    ],
+    "transition_to_next": "motivated_angle_change",
+    "carry_forward": [
+     "wardrobe",
+     "props",
+     "screen sides"
+    ],
+    "intentional_changes": [
+     {
+      "field": "state:CHAR_MAYA",
+      "to": "standing at the shelf",
+      "reason": "she rose during Otis's line (chair scrape heard in S06)"
+     },
+     {
+      "field": "prop:TIN_OLD",
+      "to": "in Maya's left hand",
+      "reason": "she takes it down from the shelf"
+     },
+     {
+      "field": "screen_side:CHAR_MAYA",
+      "to": "on Otis's right while at the shelf",
+      "reason": "intentional: the shelf is on the right wall; she returns to the left side when seated in S14"
+     }
+    ],
+    "day_change_cue": null
+   },
+   "engagement": {
+    "why_necessary": "pays off S06 and raises the emotional stakes",
+    "interest": "the reveal inside the tin",
+    "stagnation_risk": "low",
+    "reinforcement": "the glance inside shows the emptiness she names"
+   },
+   "generation": {
+    "essential_refs": [
+     "AST_CHARSHEET_V1"
+    ],
+    "optional_refs": [],
+    "critical_instructions": [
+     "the old tin is a dented, unbranded copper tin (NOT the product)",
+     "she rose from the chair during S06"
+    ],
+    "flexibility": "flour jar shape can vary",
+    "prohibited_changes": [
+     "the old tin must not resemble the Hearthstone product tin"
+    ],
+    "failure_modes": [
+     "hands fuse with the tin",
+     "the product tin appears"
+    ],
+    "qc_criteria": [
+     "unbranded old tin",
+     "lid lifted"
+    ]
+   },
+   "product": {
+    "appears": false,
+    "asset_ids": []
+   },
+   "generation_restrictions": [
+    "no captions, subtitles or on-screen text",
+    "no logos except the approved tin label",
+    "no extra characters",
+    "keep the 2D painterly style of the style bible"
+   ],
+   "research": [
+    "CP-00017",
+    "CP-00026",
+    "CP-00014"
+   ],
+   "lessons": [
+    "LES-000001"
+   ]
+  },
+  {
+   "shot_id": "S08",
+   "scene_id": "SC1",
+   "segment_id": "SEG01",
+   "prev_shot_id": "S07",
+   "next_shot_id": "S09",
+   "order": 8,
+   "est_start_seconds": 26.5,
+   "story_day": 1,
+   "story_time": "morning",
+   "location_id": "LOC_KITCHEN",
+   "flashback": false,
+   "characters": [
+    {
+     "character_id": "CHAR_OTIS",
+     "reference_asset_ids": [
+      "AST_CHARSHEET_V1"
+     ],
+     "wardrobe_state_id": "WARD_OTIS_D1",
+     "grooming": "grey stubble, white hair a little flattened on one side",
+     "accessories": "thin wire-rimmed glasses",
+     "emotional_state": "raw grief, quietly admitted",
+     "start_pose": "seated",
+     "screen_position": "right of centre, closer than S04",
+     "gaze_target": "the violet cup",
+     "body_orientation": "three-quarter toward camera-left",
+     "hands": "hands resting either side of his mug",
+     "props_held": []
+    }
+   ],
+   "environment": {
+    "layout": "doorway on the left wall; small square wooden table centre; counter and stove along the right wall with an open shelf above; window on the back wall, left of centre",
+    "light_direction": "warm low morning sun entering from the back-wall window (left of centre); screen side per shot",
+    "props_visible": "none in focus",
+    "light_screen_side": "soft window light from screen-left"
+   },
+   "camera": {
+    "shot_size": "close-up",
+    "angle": "eye level",
+    "height": "seated eye level",
+    "screen_direction": "Otis faces screen-left",
+    "focal_subject": "Otis's eyes",
+    "framing": "tighter than S04 (intentional escalation); eyes upper third",
+    "visible": "Otis's face",
+    "excluded": "everything else",
+    "movement": {
+     "type": "motivated",
+     "start_composition": "close-up",
+     "end_composition": "slightly tighter close-up",
+     "motivation": "very slow push-in as he confesses; adds quiet movement to a static first segment"
+    }
+   },
+   "performance": {
+    "actions": [
+     "Otis looks at the violet cup",
+     "speaks quietly",
+     "swallows and looks down and to screen-left after the line (away from Maya at the shelf)"
+    ],
+    "timing": "1 s hold after the line before the cut",
+    "expressions": "eyes glisten, lips press, no tears falling",
+    "body_language": "very still",
+    "object_handling": "none",
+    "supporting_behavior": "none"
+   },
+   "performance_detail": {
+    "eye_contact": "on the violet cup",
+    "head_movement": "a small turn away after the line",
+    "hand_gestures": "none visible",
+    "begin_action": "looking at the violet cup",
+    "action_progression": "speaks, swallows",
+    "end_action": "looking down and away, still",
+    "natural_details": "a blink as the line ends (thought change)",
+    "listener_reactions": "n/a"
+   },
+   "audio": {
+    "lines": [
+     {
+      "line_id": "L009",
+      "text": "I couldn't bring myself to finish it without her.",
+      "speaker": "CHAR_OTIS",
+      "delivery": "quiet, almost a whisper; held breath after 'her'",
+      "presence": "on_screen"
+     }
+    ],
+    "ambience": "quiet kitchen room tone: fridge hum, distant clock tick",
+    "sound_cues": "none",
+    "music": "none (no music authorized)",
+    "lip_sync": "match visible mouth to the line; no mouth movement when silent"
+   },
+   "dialogue_detail": {
+    "continues_across_cut": false,
+    "pace": "natural, unhurried",
+    "pauses": "none beyond natural breath"
+   },
+   "timing": {
+    "estimated_seconds": 4.0
+   },
+   "purpose": "The emotional bottom of the story: he couldn't finish it without her.",
+   "emotional_purpose": "Grief, exposed and honest.",
+   "advertising_purpose": "Deepens empathy before the time jump (no product).",
+   "new_information": "Why the tin is nearly empty.",
+   "cinematography_rationale": "The close-up isolates the confession; holding 1 s lets it land before the time jump.",
+   "state_in": {
+    "characters": {
+     "CHAR_OTIS": {
+      "position": "seated in his chair, right side of the table",
+      "posture": "upright but shoulders slightly rounded",
+      "holding": []
+     }
+    }
+   },
+   "state_out": {
+    "characters": {
+     "CHAR_OTIS": {
+      "position": "seated in his chair, right side of the table",
+      "posture": "upright but shoulders slightly rounded",
+      "holding": []
+     }
+    }
+   },
+   "boundary": {
+    "first_state": "Otis looking at the violet cup",
+    "last_state": "Otis looking down and to screen-left, still",
+    "completed_action": "L009 delivered and held",
+    "props_state": "unchanged",
+    "gaze": "down, screen-left",
+    "camera_relationship": "close single",
+    "failure_modes": [
+     "tears streaming",
+     "melodramatic sobbing"
+    ],
+    "pass_fail_evidence": [
+     "restrained expression; 1 s hold; final gaze down-left"
+    ],
+    "transition_to_next": "scene_change",
+    "carry_forward": [
+     "wardrobe",
+     "props",
+     "screen sides"
+    ],
+    "intentional_changes": [],
+    "day_change_cue": null
+   },
+   "engagement": {
+    "why_necessary": "emotional low point that makes the return meaningful",
+    "interest": "honesty",
+    "stagnation_risk": "medium: kept to 4 s",
+    "reinforcement": "his look at the violet cup ties the tin to her"
+   },
+   "generation": {
+    "essential_refs": [
+     "AST_CHARSHEET_V1"
+    ],
+    "optional_refs": [],
+    "critical_instructions": [
+     "restrained grief: glistening eyes only",
+     "hold 1 second after the line"
+    ],
+    "flexibility": "exact head angle can vary",
+    "prohibited_changes": [
+     "no crying sounds",
+     "no music swell"
+    ],
+    "failure_modes": [
+     "over-acting"
+    ],
+    "qc_criteria": [
+     "restraint",
+     "segment ends on the completed line"
+    ]
+   },
+   "product": {
+    "appears": false,
+    "asset_ids": []
+   },
+   "generation_restrictions": [
+    "no captions, subtitles or on-screen text",
+    "no logos except the approved tin label",
+    "no extra characters",
+    "keep the 2D painterly style of the style bible"
+   ],
+   "research": [
+    "CP-00023",
+    "CP-00022",
+    "CP-00015"
+   ],
+   "lessons": []
+  },
+  {
+   "shot_id": "S09",
+   "scene_id": "SC2",
+   "segment_id": "SEG02",
+   "prev_shot_id": "S08",
+   "next_shot_id": "S10",
+   "order": 9,
+   "est_start_seconds": 30.5,
+   "story_day": 8,
+   "story_time": "morning",
+   "location_id": "LOC_PORCH",
+   "flashback": false,
+   "characters": [
+    {
+     "character_id": "CHAR_MAYA",
+     "reference_asset_ids": [
+      "AST_CHARSHEET_V1"
+     ],
+     "wardrobe_state_id": "WARD_MAYA_D8",
+     "grooming": "hair down, tucked behind her ears",
+     "accessories": "small gold hoop earrings",
+     "emotional_state": "bright, playful",
+     "start_pose": "walking up the porch steps",
+     "screen_position": "left third, moving toward centre",
+     "gaze_target": "Otis in the doorway",
+     "body_orientation": "facing screen-right",
+     "hands": "holds the new tin in both hands at chest height",
+     "props_held": [
+      "TIN_NEW"
+     ]
+    },
+    {
+     "character_id": "CHAR_OTIS",
+     "reference_asset_ids": [
+      "AST_CHARSHEET_V1"
+     ],
+     "wardrobe_state_id": "WARD_OTIS_D8",
+     "grooming": "freshly shaved, white hair neatly combed back",
+     "accessories": "thin wire-rimmed glasses",
+     "emotional_state": "hopeful but unsure",
+     "start_pose": "standing in the doorway",
+     "screen_position": "right third",
+     "gaze_target": "Maya",
+     "body_orientation": "facing screen-left",
+     "hands": "one hand on the door frame",
+     "props_held": []
+    }
+   ],
+   "environment": {
+    "layout": "three wooden steps up from a garden path on the left to a narrow porch; green front door on the right, opening inward; white railing; potted red geranium beside the door",
+    "light_direction": "low morning sun from screen-right, warm rim light on faces",
+    "props_visible": "the new tin in Maya's hands"
+   },
+   "camera": {
+    "shot_size": "wide",
+    "angle": "eye level from the garden path",
+    "height": "standing eye level",
+    "screen_direction": "Maya left moving right; Otis right (same sides as Day 1)",
+    "focal_subject": "Maya, then both",
+    "framing": "vertical diagonal: the path runs from bottom-left to the door upper-right; Maya climbs along it toward Otis framed in the doorway",
+    "visible": "steps, door, geranium, railing",
+    "excluded": "street",
+    "movement": {
+     "type": "motivated",
+     "start_composition": "wide on the steps",
+     "end_composition": "medium-wide on both at the door",
+     "motivation": "slow push-in follows Maya's approach and closes the distance between them"
+    }
+   },
+   "performance": {
+    "actions": [
+     "Maya climbs the three steps",
+     "stops on the top step",
+     "speaks, lifting the tin slightly on 'new tin'"
+    ],
+    "timing": "line starts on the second step",
+    "expressions": "Maya: teasing grin; Otis: trying not to smile",
+    "body_language": "Maya energetic; Otis upright, waiting",
+    "object_handling": "tin offered toward Otis at a natural three-quarter angle (label legibility not required in this wide)",
+    "supporting_behavior": "Otis's mouth twitches toward a smile"
+   },
+   "performance_detail": {
+    "eye_contact": "mutual",
+    "head_movement": "Maya tilts her head on 'I said'",
+    "hand_gestures": "small lift of the tin",
+    "begin_action": "Maya at the foot of the steps",
+    "action_progression": "climbs while speaking",
+    "end_action": "Maya on the top step offering the tin",
+    "natural_details": "a breeze moves a strand of her hair",
+    "listener_reactions": "Otis suppresses a smile"
+   },
+   "audio": {
+    "lines": [
+     {
+      "line_id": "L011",
+      "text": "Same time next Sunday, I said. I brought a new tin.",
+      "speaker": "CHAR_MAYA",
+      "delivery": "playful, teasing; lifts the tin a little on 'new tin'",
+      "presence": "on_screen"
+     }
+    ],
+    "ambience": "outdoor morning: birdsong, light breeze",
+    "sound_cues": "footsteps on the wooden steps",
+    "music": "none (no music authorized)",
+    "lip_sync": "visible mouths match the lines"
+   },
+   "dialogue_detail": {
+    "continues_across_cut": false,
+    "pace": "natural, unhurried",
+    "pauses": "none beyond natural breath"
+   },
+   "timing": {
+    "estimated_seconds": 5.5
+   },
+   "purpose": "One week later Maya keeps her promise and arrives with a new tin.",
+   "emotional_purpose": "Lightness and warmth after the grief.",
+   "advertising_purpose": "The product enters naturally as a gift inside the story.",
+   "new_information": "A week has passed; she kept her word; a new tin.",
+   "cinematography_rationale": "The wide plus brighter, cooler light plus new outfits signal the time jump without on-screen text; sides match Day 1.",
+   "state_in": {
+    "characters": {
+     "CHAR_MAYA": {
+      "position": "at the foot of the porch steps, left",
+      "posture": "walking upright, brisk and light",
+      "holding": [
+       "TIN_NEW"
+      ]
+     },
+     "CHAR_OTIS": {
+      "position": "standing in the open front doorway, right",
+      "posture": "upright, one hand on the door frame",
+      "holding": []
+     }
+    }
+   },
+   "state_out": {
+    "characters": {
+     "CHAR_MAYA": {
+      "position": "on the top porch step, left, facing Otis",
+      "posture": "standing, tin held at chest height",
+      "holding": [
+       "TIN_NEW"
+      ]
+     },
+     "CHAR_OTIS": {
+      "position": "standing in the open front doorway, right",
+      "posture": "upright, one hand on the door frame",
+      "holding": []
+     }
+    }
+   },
+   "boundary": {
+    "first_state": "Maya at the foot of the steps with the new tin",
+    "last_state": "Maya on the top step offering the tin",
+    "completed_action": "L011 delivered",
+    "props_state": "TIN_NEW in Maya's hands, offered three-quarter toward Otis",
+    "gaze": "mutual",
+    "camera_relationship": "wide pushing in",
+    "failure_modes": [
+     "the tin's label is distorted",
+     "text appears"
+    ],
+    "pass_fail_evidence": [
+     "tin matches the approved reference"
+    ],
+    "transition_to_next": "reaction",
+    "carry_forward": [
+     "wardrobe: Otis's habitual grey cardigan",
+     "screen sides",
+     "identities"
+    ],
+    "intentional_changes": [
+     {
+      "field": "wardrobe:CHAR_MAYA",
+      "to": "WARD_MAYA_D8",
+      "reason": "new day"
+     },
+     {
+      "field": "wardrobe:CHAR_OTIS",
+      "to": "WARD_OTIS_D8",
+      "reason": "new day: new shirt; he keeps his habitual grey cardigan"
+     },
+     {
+      "field": "grooming:CHAR_OTIS",
+      "to": "freshly shaved, hair combed",
+      "reason": "he got ready in case she came: renewed routine (narrative, not a product effect)"
+     }
+    ],
+    "day_change_cue": "Exterior porch, brighter morning light, both in new outfits, Otis freshly shaved, the new tin in Maya's hands"
+   },
+   "engagement": {
+    "why_necessary": "establishes the time jump and the kept promise",
+    "interest": "change of place, light and mood",
+    "stagnation_risk": "low: movement",
+    "reinforcement": "the tin she lifts is the 'new tin' she mentions"
+   },
+   "generation": {
+    "essential_refs": [
+     "AST_CHARSHEET_V1",
+     "AST_PRODUCT_V1"
+    ],
+    "optional_refs": [],
+    "critical_instructions": [
+     "the new tin matches AST_PRODUCT_V1 in shape and colour; label legibility NOT required in this wide",
+     "Otis is freshly shaved"
+    ],
+    "flexibility": "path and geranium details may vary",
+    "prohibited_changes": [
+     "no label redesign",
+     "no on-screen 'one week later' text"
+    ],
+    "failure_modes": [
+     "the tin is redesigned",
+     "Maya enters from the right"
+    ],
+    "qc_criteria": [
+     "Day 8 wardrobe correct",
+     "the tin is recognisably the product (shape and colour)"
+    ]
+   },
+   "product": {
+    "appears": true,
+    "asset_ids": [
+     "AST_PRODUCT_V1"
+    ]
+   },
+   "generation_restrictions": [
+    "no captions, subtitles or on-screen text",
+    "no logos except the approved tin label",
+    "no extra characters",
+    "keep the 2D painterly style of the style bible"
+   ],
+   "research": [
+    "CP-00016",
+    "CP-00021",
+    "CP-00020",
+    "CP-00027"
+   ],
+   "lessons": [
+    "LES-000001"
+   ]
+  },
+  {
+   "shot_id": "S10",
+   "scene_id": "SC2",
+   "segment_id": "SEG02",
+   "prev_shot_id": "S09",
+   "next_shot_id": "S11",
+   "order": 10,
+   "est_start_seconds": 36.0,
+   "story_day": 8,
+   "story_time": "morning",
+   "location_id": "LOC_PORCH",
+   "flashback": false,
+   "characters": [
+    {
+     "character_id": "CHAR_OTIS",
+     "reference_asset_ids": [
+      "AST_CHARSHEET_V1"
+     ],
+     "wardrobe_state_id": "WARD_OTIS_D8",
+     "grooming": "freshly shaved, white hair neatly combed back",
+     "accessories": "thin wire-rimmed glasses",
+     "emotional_state": "moved, delighted",
+     "start_pose": "standing in the doorway",
+     "screen_position": "right of centre",
+     "gaze_target": "Maya",
+     "body_orientation": "facing screen-left",
+     "hands": "hand slips from the door frame",
+     "props_held": []
+    }
+   ],
+   "environment": {
+    "layout": "three wooden steps up from a garden path on the left to a narrow porch; green front door on the right, opening inward; white railing; potted red geranium beside the door",
+    "light_direction": "low morning sun from screen-right, warm rim light on faces",
+    "props_visible": "door frame"
+   },
+   "camera": {
+    "shot_size": "medium close-up",
+    "angle": "eye level",
+    "height": "standing eye level",
+    "screen_direction": "Otis faces screen-left",
+    "focal_subject": "Otis's face",
+    "framing": "Otis right of centre, door edge behind him; eyes upper third",
+    "visible": "Otis",
+    "excluded": "Maya",
+    "movement": {
+     "type": "static",
+     "start_composition": "medium close-up",
+     "end_composition": "medium close-up",
+     "motivation": "static: the performance carries the moment"
+    }
+   },
+   "performance": {
+    "actions": [
+     "the suppressed smile from S09 breaks into a broad smile",
+     "speaks",
+     "lets go of the door frame and steps aside to make room"
+    ],
+    "timing": "smile builds before the line",
+    "expressions": "eyes crinkle, smile widens",
+    "body_language": "opens up",
+    "object_handling": "none",
+    "supporting_behavior": "n/a"
+   },
+   "performance_detail": {
+    "eye_contact": "on Maya (off-screen left)",
+    "head_movement": "small shake of disbelief",
+    "hand_gestures": "hand leaves the frame",
+    "begin_action": "suppressed smile (continuing S09)",
+    "action_progression": "smile breaks, line",
+    "end_action": "stepping aside to let her in",
+    "natural_details": "a little laugh of breath",
+    "listener_reactions": "n/a"
+   },
+   "audio": {
+    "lines": [
+     {
+      "line_id": "L012",
+      "text": "You actually meant it.",
+      "speaker": "CHAR_OTIS",
+      "delivery": "warm disbelief, a catch of emotion on 'meant'",
+      "presence": "on_screen"
+     }
+    ],
+    "ambience": "outdoor morning: birdsong, light breeze",
+    "sound_cues": "none",
+    "music": "none (no music authorized)",
+    "lip_sync": "match visible mouth to the line; no mouth movement when silent"
+   },
+   "dialogue_detail": {
+    "continues_across_cut": false,
+    "pace": "natural, unhurried",
+    "pauses": "none beyond natural breath"
+   },
+   "timing": {
+    "estimated_seconds": 3.0
+   },
+   "purpose": "Otis's reaction: someone kept a promise to him.",
+   "emotional_purpose": "Joy breaking through.",
+   "advertising_purpose": "Emotional payoff of the setup.",
+   "new_information": "It matters to him deeply.",
+   "cinematography_rationale": "The reaction shot carries the emotion of Maya's line (research: reactions carry the emotion).",
+   "state_in": {
+    "characters": {
+     "CHAR_OTIS": {
+      "position": "standing in the open front doorway, right",
+      "posture": "upright, one hand on the door frame",
+      "holding": []
+     }
+    }
+   },
+   "state_out": {
+    "characters": {
+     "CHAR_OTIS": {
+      "position": "stepping aside inside the doorway, right",
+      "posture": "upright, hands free, turned to let her in",
+      "holding": []
+     }
+    }
+   },
+   "boundary": {
+    "first_state": "Otis in the doorway with a suppressed smile",
+    "last_state": "Otis smiling, stepping aside",
+    "completed_action": "L012 delivered",
+    "props_state": "n/a",
+    "gaze": "toward Maya, screen-left",
+    "camera_relationship": "single",
+    "failure_modes": [
+     "no smile change"
+    ],
+    "pass_fail_evidence": [
+     "visible smile build"
+    ],
+    "transition_to_next": "scene_change",
+    "carry_forward": [
+     "wardrobe",
+     "props",
+     "screen sides"
+    ],
+    "intentional_changes": [],
+    "day_change_cue": null
+   },
+   "engagement": {
+    "why_necessary": "shows the impact of the kept promise",
+    "interest": "emotional lift",
+    "stagnation_risk": "low (3 s)",
+    "reinforcement": "his expression matches 'You actually meant it'"
+   },
+   "generation": {
+    "essential_refs": [
+     "AST_CHARSHEET_V1"
+    ],
+    "optional_refs": [],
+    "critical_instructions": [
+     "freshly shaved Otis"
+    ],
+    "flexibility": "smile intensity within natural range",
+    "prohibited_changes": [
+     "no tears streaming"
+    ],
+    "failure_modes": [
+     "cartoonish grin"
+    ],
+    "qc_criteria": [
+     "natural smile build"
+    ]
+   },
+   "product": {
+    "appears": false,
+    "asset_ids": []
+   },
+   "generation_restrictions": [
+    "no captions, subtitles or on-screen text",
+    "no logos except the approved tin label",
+    "no extra characters",
+    "keep the 2D painterly style of the style bible"
+   ],
+   "research": [
+    "CP-00022",
+    "CP-00002"
+   ],
+   "lessons": [
+    "LES-000001"
+   ]
+  },
+  {
+   "shot_id": "S11",
+   "scene_id": "SC3",
+   "segment_id": "SEG02",
+   "prev_shot_id": "S10",
+   "next_shot_id": "S12",
+   "order": 11,
+   "est_start_seconds": 39.0,
+   "story_day": 8,
+   "story_time": "morning",
+   "location_id": "LOC_KITCHEN",
+   "flashback": false,
+   "characters": [
+    {
+     "character_id": "CHAR_OTIS",
+     "reference_asset_ids": [
+      "AST_CHARSHEET_V1"
+     ],
+     "wardrobe_state_id": "WARD_OTIS_D8",
+     "grooming": "freshly shaved, white hair neatly combed back",
+     "accessories": "thin wire-rimmed glasses",
+     "emotional_state": "purposeful, teacherly",
+     "start_pose": "at the counter by the stove",
+     "screen_position": "right third",
+     "gaze_target": "the brown teapot, then Maya",
+     "body_orientation": "facing screen-left",
+     "hands": "taps the teapot lid",
+     "props_held": []
+    },
+    {
+     "character_id": "CHAR_MAYA",
+     "reference_asset_ids": [
+      "AST_CHARSHEET_V1"
+     ],
+     "wardrobe_state_id": "WARD_MAYA_D8",
+     "grooming": "hair down, tucked behind her ears",
+     "accessories": "small gold hoop earrings",
+     "emotional_state": "attentive, eager",
+     "start_pose": "at the counter beside Otis",
+     "screen_position": "left third",
+     "gaze_target": "the teapot",
+     "body_orientation": "turned toward screen-right",
+     "hands": "reaches for the kettle at the end",
+     "props_held": []
+    }
+   ],
+   "environment": {
+    "layout": "doorway on the left wall; small square wooden table centre; counter and stove along the right wall with an open shelf above; window on the back wall, left of centre",
+    "light_direction": "brighter, cooler morning sun from the same back-wall window; screen side per shot",
+    "props_visible": "brown teapot, kettle on the stove, new tin on the counter",
+    "light_screen_side": "window light from screen-left"
+   },
+   "camera": {
+    "shot_size": "medium-wide",
+    "angle": "eye level from the table",
+    "height": "standing eye level",
+    "screen_direction": "Maya left, Otis right (same sides)",
+    "focal_subject": "both at the counter",
+    "framing": "counter centre; the new tin on the counter, label toward camera; light steam from the kettle",
+    "visible": "counter, teapot, kettle, new tin",
+    "excluded": "the table",
+    "movement": {
+     "type": "static",
+     "start_composition": "medium-wide",
+     "end_composition": "medium-wide",
+     "motivation": "static: the performance carries the moment"
+    }
+   },
+   "performance": {
+    "actions": [
+     "Otis taps the teapot lid",
+     "speaks",
+     "Maya lifts the kettle from the stove"
+    ],
+    "timing": "Maya lifts the kettle as the line ends",
+    "expressions": "Otis: mock-stern brow, smiling eyes; Maya: amused focus",
+    "body_language": "side by side, comfortable",
+    "object_handling": "Maya lifts the kettle by its handle",
+    "supporting_behavior": "Maya nods at 'strict'"
+   },
+   "performance_detail": {
+    "eye_contact": "Otis glances at Maya on 'She'",
+    "head_movement": "Maya nods",
+    "hand_gestures": "Otis's finger taps the lid twice",
+    "begin_action": "both at the counter",
+    "action_progression": "instruction, nod",
+    "end_action": "Maya holding the kettle",
+    "natural_details": "light wisps of steam only",
+    "listener_reactions": "Maya's amused nod"
+   },
+   "audio": {
+    "lines": [
+     {
+      "line_id": "L013",
+      "text": "Warm the pot first. She was very strict about that.",
+      "speaker": "CHAR_OTIS",
+      "delivery": "instructive, with affectionate exasperation on 'very strict'",
+      "presence": "on_screen"
+     }
+    ],
+    "ambience": "Day 8 kitchen: fridge hum, faint birdsong through a window left ajar",
+    "sound_cues": "none",
+    "music": "none (no music authorized)",
+    "lip_sync": "match visible mouth to the line; no mouth movement when silent"
+   },
+   "dialogue_detail": {
+    "continues_across_cut": false,
+    "pace": "natural, unhurried",
+    "pauses": "none beyond natural breath"
+   },
+   "timing": {
+    "estimated_seconds": 5.0
+   },
+   "purpose": "Otis passes on her ritual: the tradition continues through him.",
+   "emotional_purpose": "Warm, gently humorous.",
+   "advertising_purpose": "Shows the ritual of making tea (the product in use, without claims).",
+   "new_information": "The grandmother's rule: warm the pot first.",
+   "cinematography_rationale": "Same kitchen, same axis as Day 1 but brighter: the room is the same, the mood has changed.",
+   "state_in": {
+    "characters": {
+     "CHAR_OTIS": {
+      "position": "at the counter beside the stove, right",
+      "posture": "standing, slight forward lean",
+      "holding": []
+     },
+     "CHAR_MAYA": {
+      "position": "at the counter, left of Otis",
+      "posture": "standing, attentive, turned toward Otis",
+      "holding": []
+     }
+    }
+   },
+   "state_out": {
+    "characters": {
+     "CHAR_OTIS": {
+      "position": "at the counter beside the stove, right",
+      "posture": "standing, slight forward lean",
+      "holding": []
+     },
+     "CHAR_MAYA": {
+      "position": "at the counter, left of Otis",
+      "posture": "standing, attentive, turned toward Otis",
+      "holding": [
+       "KETTLE"
+      ]
+     }
+    }
+   },
+   "boundary": {
+    "first_state": "both at the counter, the new tin on the counter",
+    "last_state": "Maya holding the kettle",
+    "completed_action": "L013 delivered; kettle lifted",
+    "props_state": "new tin on the counter; kettle in Maya's hand",
+    "gaze": "Maya to the teapot",
+    "camera_relationship": "medium-wide from the table",
+    "failure_modes": [
+     "heavy steam",
+     "the kitchen layout changes"
+    ],
+    "pass_fail_evidence": [
+     "layout matches Day 1"
+    ],
+    "transition_to_next": "insert",
+    "carry_forward": [
+     "wardrobe",
+     "props",
+     "screen sides"
+    ],
+    "intentional_changes": [
+     {
+      "field": "location",
+      "to": "LOC_KITCHEN",
+      "reason": "they went inside after S10"
+     },
+     {
+      "field": "state:CHAR_OTIS",
+      "to": "at the counter",
+      "reason": "moved inside to make tea"
+     },
+     {
+      "field": "prop:TIN_NEW",
+      "to": "on the counter",
+      "reason": "Maya set it down on entering"
+     },
+     {
+      "field": "prop:KETTLE",
+      "to": "in Maya's hand",
+      "reason": "she lifts it to warm the pot"
+     }
+    ],
+    "day_change_cue": null
+   },
+   "engagement": {
+    "why_necessary": "the ritual is handed on",
+    "interest": "the humour of the grandmother's rule",
+    "stagnation_risk": "low",
+    "reinforcement": "the tap on the teapot points to 'the pot'"
+   },
+   "generation": {
+    "essential_refs": [
+     "AST_CHARSHEET_V1",
+     "AST_PRODUCT_V1"
+    ],
+    "optional_refs": [],
+    "critical_instructions": [
+     "same kitchen layout as Day 1",
+     "steam light",
+     "new tin matches AST_PRODUCT_V1"
+    ],
+    "flexibility": "counter clutter minimal and may vary",
+    "prohibited_changes": [
+     "no label redesign"
+    ],
+    "failure_modes": [
+     "warped kettle or hands"
+    ],
+    "qc_criteria": [
+     "layout consistency",
+     "light steam"
+    ]
+   },
+   "product": {
+    "appears": true,
+    "asset_ids": [
+     "AST_PRODUCT_V1"
+    ]
+   },
+   "generation_restrictions": [
+    "no captions, subtitles or on-screen text",
+    "no logos except the approved tin label",
+    "no extra characters",
+    "keep the 2D painterly style of the style bible"
+   ],
+   "research": [
+    "CP-00015",
+    "CP-00021",
+    "CP-00012"
+   ],
+   "lessons": [
+    "LES-000003",
+    "LES-000001"
+   ]
+  },
+  {
+   "shot_id": "S12",
+   "scene_id": "SC3",
+   "segment_id": "SEG02",
+   "prev_shot_id": "S11",
+   "next_shot_id": "S13",
+   "order": 12,
+   "est_start_seconds": 44.0,
+   "story_day": 8,
+   "story_time": "morning",
+   "location_id": "LOC_KITCHEN",
+   "flashback": false,
+   "characters": [
+    {
+     "character_id": "CHAR_MAYA",
+     "reference_asset_ids": [
+      "AST_CHARSHEET_V1"
+     ],
+     "wardrobe_state_id": "WARD_MAYA_D8",
+     "grooming": "hair down, tucked behind her ears",
+     "accessories": "small gold hoop earrings",
+     "emotional_state": "concentrating",
+     "start_pose": "hands only, pouring",
+     "screen_position": "centre (hands)",
+     "gaze_target": "the teapot",
+     "body_orientation": "n/a (hands)",
+     "hands": "pours a splash of hot water into the teapot and swirls it",
+     "props_held": [
+      "KETTLE"
+     ]
+    }
+   ],
+   "environment": {
+    "layout": "doorway on the left wall; small square wooden table centre; counter and stove along the right wall with an open shelf above; window on the back wall, left of centre",
+    "light_direction": "brighter, cooler morning sun from the same back-wall window; screen side per shot",
+    "props_visible": "brown teapot, kettle",
+    "light_screen_side": "soft light from screen-left"
+   },
+   "camera": {
+    "shot_size": "close-up insert",
+    "angle": "high angle",
+    "height": "above counter",
+    "screen_direction": "pour from screen-left to right",
+    "focal_subject": "the teapot and the pour",
+    "framing": "teapot centre, kettle spout entering from the left; Maya's denim cuff visible",
+    "visible": "hands, kettle, teapot",
+    "excluded": "faces",
+    "movement": {
+     "type": "static",
+     "start_composition": "close-up insert",
+     "end_composition": "close-up insert",
+     "motivation": "static: the performance carries the moment"
+    }
+   },
+   "performance": {
+    "actions": [
+     "a small splash poured",
+     "kettle set down on the counter",
+     "teapot swirled by its handle, other hand on the lid"
+    ],
+    "timing": "line on the swirl",
+    "expressions": "n/a (hands)",
+    "body_language": "careful hands",
+    "object_handling": "kettle held by the handle; teapot swirled by its handle with the other hand on the lid (the body is hot)",
+    "supporting_behavior": "n/a"
+   },
+   "performance_detail": {
+    "eye_contact": "n/a",
+    "head_movement": "n/a",
+    "hand_gestures": "careful pour and swirl",
+    "begin_action": "kettle spout over the pot",
+    "action_progression": "pour, set the kettle down, swirl",
+    "end_action": "teapot settled, both hands on it, kettle on the counter",
+    "natural_details": "light wisp of steam",
+    "listener_reactions": "n/a"
+   },
+   "audio": {
+    "lines": [
+     {
+      "line_id": "L014",
+      "text": "Like this?",
+      "speaker": "CHAR_MAYA",
+      "delivery": "uncertain, seeking approval",
+      "presence": "off_screen"
+     }
+    ],
+    "ambience": "Day 8 kitchen: fridge hum, faint birdsong through a window left ajar",
+    "sound_cues": "none",
+    "music": "none (no music authorized)",
+    "lip_sync": "match visible mouth to the line; no mouth movement when silent"
+   },
+   "dialogue_detail": {
+    "continues_across_cut": false,
+    "pace": "short, tentative",
+    "pauses": "brief pause before 'this?'"
+   },
+   "timing": {
+    "estimated_seconds": 3.5
+   },
+   "purpose": "Maya performs the ritual for the first time.",
+   "emotional_purpose": "Earnest care.",
+   "advertising_purpose": "Detail of the ritual (sensory, no claims).",
+   "new_information": "She is doing it his wife's way.",
+   "cinematography_rationale": "An insert slows the moment and makes the instruction concrete; the voice stays off-screen so no lip sync is needed.",
+   "state_in": {
+    "characters": {
+     "CHAR_MAYA": {
+      "position": "at the counter, left of Otis",
+      "posture": "standing, attentive, turned toward Otis",
+      "holding": [
+       "KETTLE"
+      ]
+     }
+    }
+   },
+   "state_out": {
+    "characters": {
+     "CHAR_MAYA": {
+      "position": "at the counter, left of Otis",
+      "posture": "standing, attentive, turned toward Otis",
+      "holding": []
+     }
+    }
+   },
+   "boundary": {
+    "first_state": "kettle spout over the teapot",
+    "last_state": "teapot swirled, kettle set down on the counter",
+    "completed_action": "warming pour done; L014 asked",
+    "props_state": "kettle on the counter",
+    "gaze": "n/a",
+    "camera_relationship": "high insert",
+    "failure_modes": [
+     "water spills unnaturally",
+     "extra hands"
+    ],
+    "pass_fail_evidence": [
+     "two hands, plausible pour"
+    ],
+    "transition_to_next": "reaction",
+    "carry_forward": [
+     "wardrobe",
+     "props",
+     "screen sides"
+    ],
+    "intentional_changes": [
+     {
+      "field": "prop:KETTLE",
+      "to": "on the counter",
+      "reason": "set down so both hands can swirl the pot"
+     }
+    ],
+    "day_change_cue": null
+   },
+   "engagement": {
+    "why_necessary": "turns the instruction into action",
+    "interest": "tactile detail",
+    "stagnation_risk": "low (3.5 s)",
+    "reinforcement": "her question is about what we see"
+   },
+   "generation": {
+    "essential_refs": [
+     "AST_CHARSHEET_V1"
+    ],
+    "optional_refs": [],
+    "critical_instructions": [
+     "Maya's light denim jacket cuff visible; Otis is not in frame",
+     "plausible liquid; light steam",
+     "exactly two hands"
+    ],
+    "flexibility": "pour amount may vary",
+    "prohibited_changes": [
+     "no face shown"
+    ],
+    "failure_modes": [
+     "warped hands or teapot",
+     "dense steam"
+    ],
+    "qc_criteria": [
+     "two hands",
+     "plausible pour"
+    ]
+   },
+   "product": {
+    "appears": false,
+    "asset_ids": []
+   },
+   "generation_restrictions": [
+    "no captions, subtitles or on-screen text",
+    "no logos except the approved tin label",
+    "no extra characters",
+    "keep the 2D painterly style of the style bible"
+   ],
+   "research": [
+    "CP-00015",
+    "CP-00014"
+   ],
+   "lessons": [
+    "LES-000003",
+    "LES-000001"
+   ]
+  },
+  {
+   "shot_id": "S13",
+   "scene_id": "SC3",
+   "segment_id": "SEG02",
+   "prev_shot_id": "S12",
+   "next_shot_id": "S14",
+   "order": 13,
+   "est_start_seconds": 47.5,
+   "story_day": 8,
+   "story_time": "morning",
+   "location_id": "LOC_KITCHEN",
+   "flashback": false,
+   "characters": [
+    {
+     "character_id": "CHAR_OTIS",
+     "reference_asset_ids": [
+      "AST_CHARSHEET_V1"
+     ],
+     "wardrobe_state_id": "WARD_OTIS_D8",
+     "grooming": "freshly shaved, white hair neatly combed back",
+     "accessories": "thin wire-rimmed glasses",
+     "emotional_state": "pride and love, eyes welling",
+     "start_pose": "at the counter",
+     "screen_position": "right of centre",
+     "gaze_target": "Maya (off-screen left)",
+     "body_orientation": "three-quarter toward camera-left",
+     "hands": "hands rest on the counter edge",
+     "props_held": []
+    }
+   ],
+   "environment": {
+    "layout": "doorway on the left wall; small square wooden table centre; counter and stove along the right wall with an open shelf above; window on the back wall, left of centre",
+    "light_direction": "brighter, cooler morning sun from the same back-wall window; screen side per shot",
+    "props_visible": "counter edge",
+    "light_screen_side": "window light from screen-left"
+   },
+   "camera": {
+    "shot_size": "close-up",
+    "angle": "eye level",
+    "height": "standing eye level",
+    "screen_direction": "Otis faces screen-left",
+    "focal_subject": "Otis's eyes",
+    "framing": "same close-up size as S08 (deliberate rhyme); eyes upper third; bright light",
+    "visible": "Otis",
+    "excluded": "Maya",
+    "movement": {
+     "type": "static",
+     "start_composition": "close-up",
+     "end_composition": "close-up",
+     "motivation": "static: the performance carries the moment"
+    }
+   },
+   "performance": {
+    "actions": [
+     "Otis watches",
+     "looks up at Maya",
+     "speaks",
+     "small nod"
+    ],
+    "timing": "1 s hold after the line",
+    "expressions": "eyes glisten, proud gentle smile",
+    "body_language": "relaxed, leaning on the counter",
+    "object_handling": "none",
+    "supporting_behavior": "n/a"
+   },
+   "performance_detail": {
+    "eye_contact": "on Maya",
+    "head_movement": "small nod on 'Exactly'",
+    "hand_gestures": "fingers lift slightly off the counter",
+    "begin_action": "watching the teapot",
+    "action_progression": "looks up, speaks",
+    "end_action": "smiling, nodding, still",
+    "natural_details": "a blink and swallow after the line",
+    "listener_reactions": "n/a"
+   },
+   "audio": {
+    "lines": [
+     {
+      "line_id": "L015",
+      "text": "Just like that. Exactly like she did.",
+      "speaker": "CHAR_OTIS",
+      "delivery": "soft, proud; 'Exactly like she did' almost to himself",
+      "presence": "on_screen"
+     }
+    ],
+    "ambience": "Day 8 kitchen: fridge hum, faint birdsong through a window left ajar",
+    "sound_cues": "none",
+    "music": "none (no music authorized)",
+    "lip_sync": "match visible mouth to the line; no mouth movement when silent"
+   },
+   "dialogue_detail": {
+    "continues_across_cut": false,
+    "pace": "natural, unhurried",
+    "pauses": "none beyond natural breath"
+   },
+   "timing": {
+    "estimated_seconds": 4.5
+   },
+   "purpose": "Otis sees his wife's ritual alive in his granddaughter.",
+   "emotional_purpose": "Joy and grief together: healing.",
+   "advertising_purpose": "Emotional climax that the brand line will echo.",
+   "new_information": "The tradition lives on.",
+   "cinematography_rationale": "Mirrors S08's close framing but in bright light: the visual rhyme of grief turned into warmth.",
+   "state_in": {
+    "characters": {
+     "CHAR_OTIS": {
+      "position": "at the counter beside the stove, right",
+      "posture": "standing, slight forward lean",
+      "holding": []
+     }
+    }
+   },
+   "state_out": {
+    "characters": {
+     "CHAR_OTIS": {
+      "position": "at the counter beside the stove, right",
+      "posture": "standing, slight forward lean",
+      "holding": []
+     }
+    }
+   },
+   "boundary": {
+    "first_state": "Otis watching the teapot",
+    "last_state": "Otis smiling and nodding",
+    "completed_action": "L015 delivered and held",
+    "props_state": "n/a",
+    "gaze": "toward Maya",
+    "camera_relationship": "single",
+    "failure_modes": [
+     "sobbing"
+    ],
+    "pass_fail_evidence": [
+     "restrained, warm expression"
+    ],
+    "transition_to_next": "scene_change",
+    "carry_forward": [
+     "wardrobe",
+     "props",
+     "screen sides"
+    ],
+    "intentional_changes": [],
+    "day_change_cue": null
+   },
+   "engagement": {
+    "why_necessary": "emotional climax",
+    "interest": "resolution of his grief",
+    "stagnation_risk": "low",
+    "reinforcement": "his look of recognition matches 'Exactly like she did'"
+   },
+   "generation": {
+    "essential_refs": [
+     "AST_CHARSHEET_V1"
+    ],
+    "optional_refs": [],
+    "critical_instructions": [
+     "restrained emotion"
+    ],
+    "flexibility": "smile intensity within natural range",
+    "prohibited_changes": [
+     "no music swell"
+    ],
+    "failure_modes": [
+     "over-acting"
+    ],
+    "qc_criteria": [
+     "segment ends on the completed line"
+    ]
+   },
+   "product": {
+    "appears": false,
+    "asset_ids": []
+   },
+   "generation_restrictions": [
+    "no captions, subtitles or on-screen text",
+    "no logos except the approved tin label",
+    "no extra characters",
+    "keep the 2D painterly style of the style bible"
+   ],
+   "research": [
+    "CP-00022",
+    "CP-00023"
+   ],
+   "lessons": [
+    "LES-000001"
+   ]
+  },
+  {
+   "shot_id": "S14",
+   "scene_id": "SC3",
+   "segment_id": "SEG03",
+   "prev_shot_id": "S13",
+   "next_shot_id": "S15",
+   "order": 14,
+   "est_start_seconds": 52.0,
+   "story_day": 8,
+   "story_time": "morning",
+   "location_id": "LOC_KITCHEN",
+   "flashback": false,
+   "characters": [
+    {
+     "character_id": "CHAR_MAYA",
+     "reference_asset_ids": [
+      "AST_CHARSHEET_V1"
+     ],
+     "wardrobe_state_id": "WARD_MAYA_D8",
+     "grooming": "hair down, tucked behind her ears",
+     "accessories": "small gold hoop earrings",
+     "emotional_state": "content",
+     "start_pose": "seated, raising the violet cup",
+     "screen_position": "left third",
+     "gaze_target": "Otis",
+     "body_orientation": "turned toward screen-right",
+     "hands": "holds the violet cup in both hands",
+     "props_held": [
+      "CUP_GRANDMA"
+     ]
+    },
+    {
+     "character_id": "CHAR_OTIS",
+     "reference_asset_ids": [
+      "AST_CHARSHEET_V1"
+     ],
+     "wardrobe_state_id": "WARD_OTIS_D8",
+     "grooming": "freshly shaved, white hair neatly combed back",
+     "accessories": "thin wire-rimmed glasses",
+     "emotional_state": "at peace",
+     "start_pose": "seated, raising his mug",
+     "screen_position": "right third",
+     "gaze_target": "Maya",
+     "body_orientation": "turned toward screen-left",
+     "hands": "holds his white mug",
+     "props_held": [
+      "CUP_OTIS"
+     ]
+    }
+   ],
+   "environment": {
+    "layout": "doorway on the left wall; small square wooden table centre; counter and stove along the right wall with an open shelf above; window on the back wall, left of centre",
+    "light_direction": "brighter, cooler morning sun from the same back-wall window; screen side per shot",
+    "props_visible": "both cups now full and in use; teapot centre; the new tin at the front-right corner of the table, label to camera",
+    "light_screen_side": "window light from upper screen-left"
+   },
+   "camera": {
+    "shot_size": "medium two-shot",
+    "angle": "three-quarter diagonal from the front-left (same as S05)",
+    "height": "seated eye level",
+    "screen_direction": "Maya left, Otis right (same as Day 1)",
+    "focal_subject": "both, the raised cups",
+    "framing": "rhymes with S05 framing; bright light",
+    "visible": "both cups lifted, table",
+    "excluded": "doorway",
+    "movement": {
+     "type": "static",
+     "start_composition": "medium two-shot",
+     "end_composition": "medium two-shot",
+     "motivation": "static: the performance carries the moment"
+    }
+   },
+   "performance": {
+    "actions": [
+     "they lift their cups slightly toward each other",
+     "small shared smile"
+    ],
+    "timing": "cups lift BEFORE the narration starts; no action is synced to the brand words",
+    "expressions": "relaxed smiles",
+    "body_language": "mirrored, leaning in",
+    "object_handling": "cups held level",
+    "supporting_behavior": "both listen to the moment; no lip movement (narration)"
+   },
+   "performance_detail": {
+    "eye_contact": "mutual",
+    "head_movement": "slight tilt toward each other",
+    "hand_gestures": "gentle cup lift",
+    "begin_action": "seated with full cups",
+    "action_progression": "cups lift",
+    "end_action": "first sip begins",
+    "natural_details": "light steam from both cups",
+    "listener_reactions": "n/a"
+   },
+   "audio": {
+    "lines": [
+     {
+      "line_id": "L016",
+      "text": "Hearthstone Tea. Some rituals are worth keeping.",
+      "speaker": "CHAR_NARRATOR",
+      "delivery": "warm, unhurried narrator; no hard sell",
+      "presence": "narration"
+     }
+    ],
+    "ambience": "Day 8 kitchen: fridge hum, faint birdsong through a window left ajar",
+    "sound_cues": "none",
+    "music": "none (no music authorized)",
+    "lip_sync": "match visible mouth to the line; no mouth movement when silent"
+   },
+   "dialogue_detail": {
+    "continues_across_cut": true,
+    "pace": "unhurried",
+    "pauses": "narration continues into S15 without a gap"
+   },
+   "timing": {
+    "estimated_seconds": 4.0
+   },
+   "purpose": "Resolution: the second cup is finally used; the ritual is shared again.",
+   "emotional_purpose": "Quiet contentment.",
+   "advertising_purpose": "Brand line lands on the emotional resolution, not on a claim.",
+   "new_information": "The untouched cup is now in use.",
+   "cinematography_rationale": "Exact framing rhyme with S05 shows the change: the empty seat is filled and the second cup is used.",
+   "state_in": {
+    "characters": {
+     "CHAR_MAYA": {
+      "position": "seated in grandmother's chair, left side of the table",
+      "posture": "upright, leaning slightly toward Otis",
+      "holding": [
+       "CUP_GRANDMA"
+      ]
+     },
+     "CHAR_OTIS": {
+      "position": "seated in his chair, right side of the table",
+      "posture": "upright but shoulders slightly rounded",
+      "holding": [
+       "CUP_OTIS"
+      ]
+     }
+    }
+   },
+   "state_out": {
+    "characters": {
+     "CHAR_MAYA": {
+      "position": "seated in grandmother's chair, left side of the table",
+      "posture": "upright, leaning slightly toward Otis",
+      "holding": [
+       "CUP_GRANDMA"
+      ]
+     },
+     "CHAR_OTIS": {
+      "position": "seated in his chair, right side of the table",
+      "posture": "upright but shoulders slightly rounded",
+      "holding": [
+       "CUP_OTIS"
+      ]
+     }
+    }
+   },
+   "boundary": {
+    "first_state": "both seated with full cups",
+    "last_state": "sipping",
+    "completed_action": "L016 narrated",
+    "props_state": "cups in hand, teapot on the table",
+    "gaze": "mutual",
+    "camera_relationship": "three-quarter diagonal two-shot",
+    "failure_modes": [
+     "the violet cup changes pattern"
+    ],
+    "pass_fail_evidence": [
+     "the same violet cup as Day 1"
+    ],
+    "transition_to_next": "motivated_angle_change",
+    "carry_forward": [
+     "wardrobe",
+     "props",
+     "screen sides"
+    ],
+    "intentional_changes": [
+     {
+      "field": "state:CHAR_MAYA",
+      "to": "seated in grandmother's chair",
+      "reason": "tea brewed; they sit down"
+     },
+     {
+      "field": "state:CHAR_OTIS",
+      "to": "seated in his chair",
+      "reason": "tea brewed; they sit down"
+     },
+     {
+      "field": "prop:CUP_GRANDMA",
+      "to": "in Maya's hands",
+      "reason": "she now drinks from her grandmother's cup"
+     },
+     {
+      "field": "prop:CUP_OTIS",
+      "to": "in Otis's hands",
+      "reason": "he drinks with her"
+     }
+    ],
+    "day_change_cue": null
+   },
+   "engagement": {
+    "why_necessary": "payoff of the opening image",
+    "interest": "visual rhyme",
+    "stagnation_risk": "low",
+    "reinforcement": "'rituals worth keeping' over the shared cups"
+   },
+   "generation": {
+    "essential_refs": [
+     "AST_CHARSHEET_V1",
+     "AST_PRODUCT_V1"
+    ],
+    "optional_refs": [],
+    "critical_instructions": [
+     "the same violet cup as Day 1",
+     "no lip movement during narration"
+    ],
+    "flexibility": "steam amount may vary",
+    "prohibited_changes": [
+     "no product claims",
+     "no text"
+    ],
+    "failure_modes": [
+     "the cup design changes"
+    ],
+    "qc_criteria": [
+     "visual rhyme with S05",
+     "no lip sync on narration"
+    ]
+   },
+   "product": {
+    "appears": true,
+    "asset_ids": [
+     "AST_PRODUCT_V1"
+    ]
+   },
+   "generation_restrictions": [
+    "no captions, subtitles or on-screen text",
+    "no logos except the approved tin label",
+    "no extra characters",
+    "keep the 2D painterly style of the style bible"
+   ],
+   "research": [
+    "CP-00029",
+    "CP-00018",
+    "CP-00004"
+   ],
+   "lessons": [
+    "LES-000001"
+   ]
+  },
+  {
+   "shot_id": "S15",
+   "scene_id": "SC3",
+   "segment_id": "SEG03",
+   "prev_shot_id": "S14",
+   "next_shot_id": null,
+   "order": 15,
+   "est_start_seconds": 56.0,
+   "story_day": 8,
+   "story_time": "morning",
+   "location_id": "LOC_KITCHEN",
+   "flashback": false,
+   "characters": [
+    {
+     "character_id": "CHAR_MAYA",
+     "reference_asset_ids": [
+      "AST_CHARSHEET_V1"
+     ],
+     "wardrobe_state_id": "WARD_MAYA_D8",
+     "grooming": "hair down, tucked behind her ears",
+     "accessories": "small gold hoop earrings",
+     "emotional_state": "content",
+     "start_pose": "seated, sipping (soft background)",
+     "screen_position": "background left",
+     "gaze_target": "Otis",
+     "body_orientation": "turned toward screen-right",
+     "hands": "holds the violet cup",
+     "props_held": [
+      "CUP_GRANDMA"
+     ]
+    },
+    {
+     "character_id": "CHAR_OTIS",
+     "reference_asset_ids": [
+      "AST_CHARSHEET_V1"
+     ],
+     "wardrobe_state_id": "WARD_OTIS_D8",
+     "grooming": "freshly shaved, white hair neatly combed back",
+     "accessories": "thin wire-rimmed glasses",
+     "emotional_state": "content",
+     "start_pose": "seated, sipping (soft background)",
+     "screen_position": "background right",
+     "gaze_target": "Maya",
+     "body_orientation": "turned toward screen-left",
+     "hands": "holds his mug",
+     "props_held": [
+      "CUP_OTIS"
+     ]
+    }
+   ],
+   "environment": {
+    "layout": "doorway on the left wall; small square wooden table centre; counter and stove along the right wall with an open shelf above; window on the back wall, left of centre",
+    "light_direction": "brighter, cooler morning sun from the same back-wall window; screen side per shot",
+    "props_visible": "new tin on the table foreground, cups",
+    "light_screen_side": "window light from upper screen-left"
+   },
+   "camera": {
+    "shot_size": "close shot",
+    "angle": "table level",
+    "height": "table height",
+    "screen_direction": "unchanged",
+    "focal_subject": "the new tin",
+    "framing": "new tin sharp in the right foreground, label to camera; Maya and Otis soft behind",
+    "visible": "tin (with its own approved label), both characters soft",
+    "excluded": "added text, captions or extra logos (the tin's own label stays)",
+    "movement": {
+     "type": "motivated",
+     "start_composition": "tin slightly soft",
+     "end_composition": "tin sharp",
+     "motivation": "slow focus pull from the couple to the tin as the narrator names it"
+    }
+   },
+   "performance": {
+    "actions": [
+     "they sip in soft focus",
+     "focus settles on the tin"
+    ],
+    "timing": "focus completes before the URL is spoken",
+    "expressions": "soft smiles (background)",
+    "body_language": "relaxed",
+    "object_handling": "tin untouched on the table",
+    "supporting_behavior": "background sipping"
+   },
+   "performance_detail": {
+    "eye_contact": "between them (soft)",
+    "head_movement": "none",
+    "hand_gestures": "cups to lips",
+    "begin_action": "focus on the couple",
+    "action_progression": "focus pulls to the tin",
+    "end_action": "tin sharp; 1 s hold",
+    "natural_details": "light steam",
+    "listener_reactions": "n/a"
+   },
+   "audio": {
+    "lines": [
+     {
+      "line_id": "L017",
+      "text": "Find your tin at hearthstone tea dot example.",
+      "speaker": "CHAR_NARRATOR",
+      "delivery": "clear, friendly call to action; no urgency",
+      "presence": "narration"
+     }
+    ],
+    "ambience": "Day 8 kitchen: fridge hum, faint birdsong through a window left ajar",
+    "sound_cues": "none",
+    "music": "none (no music authorized)",
+    "lip_sync": "match visible mouth to the line; no mouth movement when silent"
+   },
+   "dialogue_detail": {
+    "continues_across_cut": false,
+    "pace": "natural, unhurried",
+    "pauses": "none beyond natural breath"
+   },
+   "timing": {
+    "estimated_seconds": 4.0
+   },
+   "purpose": "Close on the product in the story world and the call to action.",
+   "emotional_purpose": "Calm warmth.",
+   "advertising_purpose": "Clear, readable next step (spoken only; no on-screen text).",
+   "new_information": "Where to find the tea.",
+   "cinematography_rationale": "In-scene product moment instead of a hard packshot; the focus pull guides the eye to the brand as it is named.",
+   "state_in": {
+    "characters": {
+     "CHAR_MAYA": {
+      "position": "seated in grandmother's chair, left side of the table",
+      "posture": "upright, leaning slightly toward Otis",
+      "holding": [
+       "CUP_GRANDMA"
+      ]
+     },
+     "CHAR_OTIS": {
+      "position": "seated in his chair, right side of the table",
+      "posture": "upright but shoulders slightly rounded",
+      "holding": [
+       "CUP_OTIS"
+      ]
+     }
+    }
+   },
+   "state_out": {
+    "characters": {
+     "CHAR_MAYA": {
+      "position": "seated in grandmother's chair, left side of the table",
+      "posture": "upright, leaning slightly toward Otis",
+      "holding": [
+       "CUP_GRANDMA"
+      ]
+     },
+     "CHAR_OTIS": {
+      "position": "seated in his chair, right side of the table",
+      "posture": "upright but shoulders slightly rounded",
+      "holding": [
+       "CUP_OTIS"
+      ]
+     }
+    }
+   },
+   "boundary": {
+    "first_state": "focus on the couple",
+    "last_state": "tin sharp, couple soft, 1 s hold",
+    "completed_action": "L017 narrated and held 1 s",
+    "props_state": "tin on the table, label to camera",
+    "gaze": "n/a",
+    "camera_relationship": "table-level close",
+    "failure_modes": [
+     "the tin's label distorted",
+     "on-screen URL text added"
+    ],
+    "pass_fail_evidence": [
+     "tin matches the reference",
+     "no text"
+    ],
+    "transition_to_next": "end",
+    "carry_forward": [
+     "wardrobe",
+     "props",
+     "screen sides"
+    ],
+    "intentional_changes": [],
+    "day_change_cue": null
+   },
+   "engagement": {
+    "why_necessary": "the call to action",
+    "interest": "calm resolution",
+    "stagnation_risk": "low (4 s, ends promptly)",
+    "reinforcement": "the tin is visible when 'your tin' is said"
+   },
+   "generation": {
+    "essential_refs": [
+     "AST_CHARSHEET_V1",
+     "AST_PRODUCT_V1"
+    ],
+    "optional_refs": [],
+    "critical_instructions": [
+     "the tin must match AST_PRODUCT_V1 exactly, label legible",
+     "end 1 s after the line"
+    ],
+    "flexibility": "background blur may vary; if a focus pull is unsupported, use a static shot with the tin sharp",
+    "prohibited_changes": [
+     "no label redesign",
+     "no on-screen URL or added text",
+     "no extra time after 1 s"
+    ],
+    "failure_modes": [
+     "label warped or mirrored",
+     "padding"
+    ],
+    "qc_criteria": [
+     "product accuracy",
+     "no padding"
+    ]
+   },
+   "product": {
+    "appears": true,
+    "asset_ids": [
+     "AST_PRODUCT_V1"
+    ]
+   },
+   "generation_restrictions": [
+    "no captions, subtitles or on-screen text",
+    "no logos except the approved tin label",
+    "no extra characters",
+    "keep the 2D painterly style of the style bible"
+   ],
+   "research": [
+    "CP-00020",
+    "CP-00021",
+    "CP-00028"
+   ],
+   "lessons": [
+    "LES-000001"
+   ]
+  }
+ ],
+ "segments": [
+  {
+   "segment_id": "SEG01",
+   "index": 1,
+   "shot_ids": [
+    "S01",
+    "S02",
+    "S03",
+    "S04",
+    "S05",
+    "S06",
+    "S07",
+    "S08"
+   ],
+   "is_final": false,
+   "planned_seconds": 30.5,
+   "rationale": "the whole Day 1 scene; ends on Otis's completed confession (L009) and a held beat. Fallback if the verified provider cannot sustain 30.5 s with 8 internal shots: owner-approved split after S04 (completed line, natural reaction cut)",
+   "generation_unit": "single_request",
+   "fallback_splits": [
+    {
+     "between": [
+      "S04",
+      "S05"
+     ],
+     "status": "planned; used only if the verified provider cannot sustain 30.5 s / 8 shots, and only with owner approval",
+     "reason": "L005 is complete at the end of S04 and S05 opens a new angle: a natural cut with no line or action crossing it"
+    }
+   ],
+   "reference_strategy": "AST_CHARSHEET_V1 for both characters; kitchen layout described; no product",
+   "start_state": "Otis alone at the table with two cups, Day 1 morning",
+   "end_state": "Otis in close-up looking down and away after L009; Maya at the shelf holding the old tin"
+  },
+  {
+   "segment_id": "SEG02",
+   "index": 2,
+   "shot_ids": [
+    "S09",
+    "S10",
+    "S11",
+    "S12",
+    "S13"
+   ],
+   "is_final": false,
+   "planned_seconds": 21.5,
+   "rationale": "Day 8 arrival and the ritual handover end naturally on L015; extending to 30 s would mean padding or splitting the closing scene. Fallback if the verified provider cannot sustain 5 internal shots with a location change: owner-approved split at S10 -> S11 (already a location change and a natural boundary)",
+   "fallback_splits": [
+    {
+     "between": [
+      "S10",
+      "S11"
+     ],
+     "status": "planned; used only if the verified provider cannot sustain 5 shots with a location change, and only with owner approval",
+     "reason": "already a location change: L012 is complete and Otis has stepped aside before the cut"
+    }
+   ],
+   "generation_unit": "single_request",
+   "reference_strategy": "AST_CHARSHEET_V1 + AST_PRODUCT_V1 (tin visible in S09 and S11)",
+   "start_state": "Maya at the foot of the porch steps with the new tin, Day 8",
+   "end_state": "Otis at the counter smiling and nodding after L015"
+  },
+  {
+   "segment_id": "SEG03",
+   "index": 3,
+   "shot_ids": [
+    "S14",
+    "S15"
+   ],
+   "is_final": true,
+   "planned_seconds": 8.0,
+   "rationale": "only the two narrator lines and the closing image remain; never padded",
+   "generation_unit": "single_request",
+   "reference_strategy": "AST_CHARSHEET_V1 + AST_PRODUCT_V1",
+   "start_state": "own first frame: both already seated at the table with full cups, tin at the front-right corner (not seeded from SEG02's last frame)",
+   "end_state": "tin in sharp focus, couple soft behind, 1 s hold after L017"
+  }
+ ],
+ "transitions": [
+  {
+   "from_shot": "S01",
+   "to_shot": "S02",
+   "kind": "motivated_cut",
+   "rationale": "Otis's head turns to the voice; cut to what he sees",
+   "boundary": false,
+   "story_time_advances": false,
+   "location_changes": false,
+   "must_match": [],
+   "may_change": [],
+   "audio": "room tone continues"
+  },
+  {
+   "from_shot": "S02",
+   "to_shot": "S03",
+   "kind": "angle_change",
+   "rationale": "from geography to Maya noticing the cups; axis kept",
+   "boundary": false,
+   "story_time_advances": false,
+   "location_changes": false,
+   "must_match": [],
+   "may_change": [],
+   "audio": "room tone continues"
+  },
+  {
+   "from_shot": "S03",
+   "to_shot": "S04",
+   "kind": "reaction_cut",
+   "rationale": "matching reverse to Otis as he answers",
+   "boundary": false,
+   "story_time_advances": false,
+   "location_changes": false,
+   "must_match": [],
+   "may_change": [],
+   "audio": "room tone continues"
+  },
+  {
+   "from_shot": "S04",
+   "to_shot": "S05",
+   "kind": "angle_change",
+   "rationale": "widen to a two-shot for the decision that needs both faces. Pre-written as the SEG01 fallback split point (v3, review F)",
+   "boundary": false,
+   "story_time_advances": false,
+   "location_changes": false,
+   "must_match": [
+    "Day 1 wardrobe (WARD_MAYA_D1, WARD_OTIS_D1)",
+    "Day 1 grooming: Maya's loose low bun, Otis's grey stubble",
+    "identities (AST_CHARSHEET_V1)",
+    "Maya standing at the left of the table",
+    "Otis seated on the right",
+    "the violet cup full and untouched on the left; Otis's mug on the table",
+    "warm window light from the back wall"
+   ],
+   "may_change": [
+    "camera position and shot size (widens to the diagonal two-shot)"
+   ],
+   "audio": "room tone continues"
+  },
+  {
+   "from_shot": "S05",
+   "to_shot": "S06",
+   "kind": "reaction_cut",
+   "rationale": "on Otis as he accepts and sends her for the tin",
+   "boundary": false,
+   "story_time_advances": false,
+   "location_changes": false,
+   "must_match": [],
+   "may_change": [],
+   "audio": "room tone continues"
+  },
+  {
+   "from_shot": "S06",
+   "to_shot": "S07",
+   "kind": "motivated_cut",
+   "rationale": "his pointing finger and eyeline lead to the shelf (eye trace)",
+   "boundary": false,
+   "story_time_advances": false,
+   "location_changes": false,
+   "must_match": [],
+   "may_change": [],
+   "audio": "chair scrape bridges the cut"
+  },
+  {
+   "from_shot": "S07",
+   "to_shot": "S08",
+   "kind": "reaction_cut",
+   "rationale": "her 'nearly empty' prompts his confession; cut to his close-up",
+   "boundary": false,
+   "story_time_advances": false,
+   "location_changes": false,
+   "must_match": [],
+   "may_change": [],
+   "audio": "room tone continues"
+  },
+  {
+   "from_shot": "S08",
+   "to_shot": "S09",
+   "kind": "time_jump",
+   "rationale": "Hold on grief, then a hard cut to a bright exterior one week later: the change of light, place and wardrobe is the cue",
+   "boundary": true,
+   "story_time_advances": true,
+   "location_changes": true,
+   "must_match": [
+    "Maya and Otis identities (AST_CHARSHEET_V1)",
+    "Otis's grey cardigan",
+    "Maya's gold hoops and Otis's glasses",
+    "screen sides: Maya left, Otis right",
+    "2D painterly style and palette family"
+   ],
+   "may_change": [
+    "Maya's outfit (Day 8)",
+    "Otis's shirt (Day 8)",
+    "Otis freshly shaved and combed",
+    "location (porch)",
+    "light: brighter, cooler"
+   ],
+   "audio": "kitchen room tone cuts to outdoor birdsong with the day change"
+  },
+  {
+   "from_shot": "S09",
+   "to_shot": "S10",
+   "kind": "reaction_cut",
+   "rationale": "cut to Otis as her playful line lands",
+   "boundary": false,
+   "story_time_advances": false,
+   "location_changes": false,
+   "must_match": [],
+   "may_change": [],
+   "audio": "room tone continues"
+  },
+  {
+   "from_shot": "S10",
+   "to_shot": "S11",
+   "kind": "location_change",
+   "rationale": "Otis steps aside to let her in; cut inside to the kitchen minutes later. Pre-written as the SEG02 fallback split point (v4)",
+   "boundary": false,
+   "story_time_advances": false,
+   "location_changes": true,
+   "must_match": [
+    "Day 8 wardrobe and grooming (WARD_MAYA_D8, WARD_OTIS_D8; Otis shaved and combed)",
+    "identities (AST_CHARSHEET_V1)",
+    "Maya carries TIN_NEW (AST_PRODUCT_V1) in both hands",
+    "screen sides: Maya left, Otis right"
+   ],
+   "may_change": [
+    "location: porch to kitchen",
+    "light: outdoor morning to indoor kitchen light",
+    "ambience: birdsong to kitchen room tone"
+   ],
+   "audio": "birdsong cross-fades to the brighter kitchen room tone"
+  },
+  {
+   "from_shot": "S11",
+   "to_shot": "S12",
+   "kind": "insert",
+   "rationale": "from his instruction to her hands doing it",
+   "boundary": false,
+   "story_time_advances": false,
+   "location_changes": false,
+   "must_match": [],
+   "may_change": [],
+   "audio": "room tone continues"
+  },
+  {
+   "from_shot": "S12",
+   "to_shot": "S13",
+   "kind": "reaction_cut",
+   "rationale": "her question, his answer: cut to Otis watching",
+   "boundary": false,
+   "story_time_advances": false,
+   "location_changes": false,
+   "must_match": [],
+   "may_change": [],
+   "audio": "room tone continues"
+  },
+  {
+   "from_shot": "S13",
+   "to_shot": "S14",
+   "kind": "time_jump",
+   "rationale": "elliptical cut (review E): minutes later at the table, tea brewed; segment 3 opens on its own planned first frame rather than continuing segment 2's last frame",
+   "boundary": true,
+   "story_time_advances": false,
+   "location_changes": false,
+   "must_match": [
+    "Day 8 wardrobe and grooming",
+    "identities",
+    "kitchen layout and bright light",
+    "screen sides",
+    "the violet cup is the same Day 1 cup",
+    "the new tin at the front-right corner of the table"
+   ],
+   "may_change": [
+    "positions: now seated at the table",
+    "cups now full",
+    "the new tin now on the table"
+   ],
+   "audio": "the same room tone continues across the join"
+  },
+  {
+   "from_shot": "S14",
+   "to_shot": "S15",
+   "kind": "audio_bridge",
+   "rationale": "narration continues over a focus pull to the tin",
+   "boundary": false,
+   "story_time_advances": false,
+   "location_changes": false,
+   "must_match": [],
+   "may_change": [],
+   "audio": "narration and room tone continue"
+  }
+ ],
+ "knowledge_applications": [
+  {
+   "item": "CP-00001",
+   "decision": "applied",
+   "influenced": "S01 opening image and off-screen line"
+  },
+  {
+   "item": "CP-00002",
+   "decision": "applied",
+   "influenced": "small joy lifts at S06, S09 and S10 after the grief"
+  },
+  {
+   "item": "CP-00003",
+   "decision": "applied",
+   "influenced": "S01 framing for 9:16, eyes upper third"
+  },
+  {
+   "item": "CP-00004",
+   "decision": "applied",
+   "influenced": "scene structure SC1 to SC3 follows the story spine"
+  },
+  {
+   "item": "CP-00005",
+   "decision": "applied",
+   "influenced": "the tin never 'fixes' grief; the people do"
+  },
+  {
+   "item": "CP-00006",
+   "decision": "excluded",
+   "reason": "the CTA is spoken only because SOP section 01 forbids added on-screen text; whether an end card may be added in assembly is asked as an open question"
+  },
+  {
+   "item": "CP-00007",
+   "decision": "applied",
+   "influenced": "Maya tall and slim with a bun vs. Otis short and round with glasses"
+  },
+  {
+   "item": "CP-00008",
+   "decision": "applied",
+   "influenced": "Maya's purposeful choice in S05"
+  },
+  {
+   "item": "CP-00009",
+   "decision": "applied",
+   "influenced": "eyes-before-gesture notes in S03, S04 and S06"
+  },
+  {
+   "item": "CP-00010",
+   "decision": "applied",
+   "influenced": "Otis's nod in S05, Maya's reactions"
+  },
+  {
+   "item": "CP-00011",
+   "decision": "excluded",
+   "reason": "secondary actions limited to avoid hand-error risk (S12)"
+  },
+  {
+   "item": "CP-00012",
+   "decision": "applied",
+   "influenced": "axis set in S02 and kept across both days"
+  },
+  {
+   "item": "CP-00013",
+   "decision": "applied",
+   "influenced": "matching S03/S04 coverage; S08 tightening"
+  },
+  {
+   "item": "CP-00014",
+   "decision": "applied",
+   "influenced": "uncluttered frames S01, S02, S07, S12"
+  },
+  {
+   "item": "CP-00015",
+   "decision": "applied",
+   "influenced": "every shot lists the new information it adds; S08 kept to 4 s"
+  },
+  {
+   "item": "CP-00016",
+   "decision": "applied",
+   "influenced": "Day 8 light, place and wardrobe as the time-jump cue"
+  },
+  {
+   "item": "CP-00017",
+   "decision": "applied",
+   "influenced": "S06 pointing finger leads to S07"
+  },
+  {
+   "item": "CP-00018",
+   "decision": "applied",
+   "influenced": "the second cup's meaning held until S14"
+  },
+  {
+   "item": "CP-00020",
+   "decision": "applied",
+   "influenced": "tin recognisable in S09 and S11, legible in S15; short appearances"
+  },
+  {
+   "item": "CP-00021",
+   "decision": "applied",
+   "influenced": "tin as a gift and in the ritual, not a hard packshot"
+  },
+  {
+   "item": "CP-00022",
+   "decision": "applied",
+   "influenced": "reaction cuts S03, S05, S10 and S13"
+  },
+  {
+   "item": "CP-00023",
+   "decision": "applied",
+   "influenced": "pause before L005 and the hold after L009"
+  },
+  {
+   "item": "CP-00024",
+   "decision": "applied",
+   "influenced": "one room-tone bed per location across cuts"
+  },
+  {
+   "item": "CP-00025",
+   "decision": "applied",
+   "influenced": "each line has a supporting visual"
+  },
+  {
+   "item": "CP-00026",
+   "decision": "applied",
+   "influenced": "chair scrape and gaze motivate S06 to S07"
+  },
+  {
+   "item": "CP-00027",
+   "decision": "applied",
+   "influenced": "SEG01/SEG02 and SEG02/SEG03 boundary must-match lists"
+  },
+  {
+   "item": "CP-00028",
+   "decision": "applied",
+   "influenced": "spoken CTA with a clear focus on the tin"
+  },
+  {
+   "item": "CP-00029",
+   "decision": "applied",
+   "influenced": "resolution image S14 before the CTA"
+  },
+  {
+   "item": "CP-00030",
+   "decision": "applied",
+   "influenced": "no visual metaphor implies any benefit; the tea is shown only as a shared ritual"
+  },
+  {
+   "item": "CP-00031",
+   "decision": "applied",
+   "influenced": "no character speaks about product effects"
+  },
+  {
+   "item": "CP-00032",
+   "decision": "excluded",
+   "reason": "no health or body framing in this script; nothing to adjust"
+  },
+  {
+   "item": "CP-00033",
+   "decision": "excluded",
+   "reason": "research-process principle; not a planning decision"
+  },
+  {
+   "item": "CP-00034",
+   "decision": "excluded",
+   "reason": "style simplicity noted, but no style reference exists yet to decide on"
+  },
+  {
+   "item": "CP-00035",
+   "decision": "excluded",
+   "reason": "applied implicitly through the performance notes; recorded as a generation risk instead"
+  },
+  {
+   "item": "LES-000001",
+   "decision": "applied",
+   "influenced": "wardrobe restated in every shot's critical instructions and in the briefs"
+  },
+  {
+   "item": "LES-000002",
+   "decision": "applied",
+   "influenced": "listener behaviour specified in S05 and S04"
+  },
+  {
+   "item": "LES-000003",
+   "decision": "applied",
+   "influenced": "steam kept light in S11, S12 and S14"
+  }
+ ],
+ "risks": [
+  "the product reference is a synthetic placeholder: product details are unknown, so product shots cannot be generated",
+  "no style reference video: the style bible is creative decisions only",
+  "S12 pouring liquid and S11 steam are physical-realism risks (LES-000003)",
+  "restrained emotion (S08, S13) may be over-acted by the generator",
+  "SEG01 (8 shots) and SEG02 (5 shots, location change) rely on an unverified multi-shot capability (fallback splits after S04 and at S10 -> S11 recorded)",
+  "dialogue durations are estimates at 2.5 words/s until real audio is measured"
+ ],
+ "open_questions": [
+  "Is a 21.5 s SEG02 acceptable? It ends naturally on L015 instead of padding to 30 s",
+  "May an end card (logo/URL) be added in assembly, or does SOP section 01's no-added-text rule apply to the CTA as well?",
+  "Is music wanted? None is authorized; SEG01 is deliberately quiet",
+  "Supply an animation-style reference video and real product images before production",
+  "Do you accept the Day 1 -> Day 8 structure and the old-tin / new-tin juxtaposition? Both are logged as implied-claim risks in claims/register.json"
+ ],
+ "instructions": [
+  {
+   "instruction_id": "I-ID-MAYA",
+   "scope": "character",
+   "target": "CHAR_MAYA",
+   "kind": "critical",
+   "source": "plan",
+   "text": "Maya must match AST_CHARSHEET_V1 exactly (face, hair, proportions)"
+  },
+  {
+   "instruction_id": "I-ID-OTIS",
+   "scope": "character",
+   "target": "CHAR_OTIS",
+   "kind": "critical",
+   "source": "plan",
+   "text": "Otis must match AST_CHARSHEET_V1 exactly (face, hair, proportions)"
+  },
+  {
+   "instruction_id": "I-WARD-SEG01",
+   "scope": "segment",
+   "target": "SEG01",
+   "kind": "critical",
+   "source": "plan",
+   "text": "Day 1 wardrobe: Maya mustard cardigan over white tee; Otis grey cardigan over brown checked shirt"
+  },
+  {
+   "instruction_id": "I-WARD-SEG02",
+   "scope": "segment",
+   "target": "SEG02",
+   "kind": "critical",
+   "source": "plan",
+   "text": "Day 8 wardrobe: Maya light denim jacket over navy-white striped top; Otis grey cardigan over pale blue shirt"
+  },
+  {
+   "instruction_id": "I-WARD-SEG03",
+   "scope": "segment",
+   "target": "SEG03",
+   "kind": "critical",
+   "source": "plan",
+   "text": "Day 8 wardrobe: Maya light denim jacket over navy-white striped top; Otis grey cardigan over pale blue shirt"
+  },
+  {
+   "instruction_id": "I-OLD-TIN",
+   "scope": "scene",
+   "target": "SC1",
+   "kind": "prohibited",
+   "source": "claims",
+   "text": "the old tin must stay an unbranded dented copper tin and never resemble the Hearthstone product tin"
+  },
+  {
+   "instruction_id": "I-NO-SOB",
+   "scope": "project",
+   "kind": "prohibited",
+   "source": "plan",
+   "text": "no crying sounds, no sobbing, no music swell (restrained emotion)"
+  },
+  {
+   "instruction_id": "I-S12-HANDS",
+   "scope": "shot",
+   "target": "S12",
+   "kind": "prohibited",
+   "source": "plan",
+   "text": "hands-only insert: no face shown and Otis not in frame"
+  },
+  {
+   "instruction_id": "I-S13-S14-CUT",
+   "scope": "transition",
+   "target": "S13->S14",
+   "kind": "critical",
+   "source": "plan",
+   "text": "elliptical cut: segment 3 opens on its own planned first frame, tin already at the front-right corner"
+  }
+ ]
+}

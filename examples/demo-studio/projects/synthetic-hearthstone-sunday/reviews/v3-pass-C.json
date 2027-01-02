@@ -1,0 +1,15 @@
+{
+ "plan_version": 3,
+ "plan_sha256": "ba825d6cb2a822e3badfd9c3f8b06d5dac1a6d5a23599853d4cbe4c153e911ef",
+ "pass": "C",
+ "result": "pass",
+ "findings": [
+  {
+   "ref": "S07 body orientation",
+   "severity": "MINOR",
+   "issue": "With the camera at the front end of the counter, looking along the right wall, Maya facing the shelf on that wall is seen roughly in profile (her left side toward camera), not 'back three-quarter'. A generator that tries to show her back three-quarter may quietly move the camera behind her, which brings back the v2 camera ambiguity.",
+   "evidence": "camera angle: 'from the front end of the counter, looking along the right wall toward the shelf'; Characters body orientation: 'back three-quarter, then turning toward camera'; screen direction: 'Maya faces the wall, then turns screen-left toward Otis'",
+   "suggestion": "Change body orientation to 'near profile facing screen-right toward the shelf, then turning screen-left toward Otis'. This is what the camera position gives and keeps the turn readable."
+  }
+ ]
+}

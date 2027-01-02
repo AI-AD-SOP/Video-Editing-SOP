@@ -1,0 +1,6 @@
+{
+  "schema_version": 1,
+  "_comment": "Only claims the owner has supplied AND marked substantiated/cleared, with evidence. Fields: claim_id, exact_wording, permitted_contexts, evidence_ref, approved_by, approved_on, restrictions.",
+  "claims": [],
+  "status": "template: every product claim in a script goes through the claims check first"
+}

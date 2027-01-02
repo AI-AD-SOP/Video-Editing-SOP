@@ -1,0 +1,16 @@
+---
+name: narration-voice-assertive
+description: "Owner rejects flat/\"AI\" narration; wants an assertive, expressive narrator (chose Liam, ElevenLabs v4 via Revana, with delivery cues)"
+metadata:
+  node_type: memory
+  type: feedback
+  modified: 2026-12-07T13:27:16.278Z
+---
+
+Owner rejected the Brian narration as artificial and monotone and asked for a more assertive voice; picked Liam from assertive tryouts (2026-12-05, everwell-black-eli5).
+
+**Why:** a deep stock voice read with default settings sounds flat; playful/warm cues were also off-target — the owner wants confident, firm delivery.
+
+**Revana (from 2026-12-22):** V4 has no stability setting; steer delivery with the bracket cues only. The stability numbers below are from older ads.
+
+**How to apply:** for narration, use ElevenLabs v4 via Revana (RevanaSpeechProvider through pipeline.generate_music subdir="speech") with stability ~0.45 and code-inserted bracket cues (confident, firm, emphatic) at line starts; verify by transcription that every word is right and no cue is spoken. Offer the owner 3–5 short tryouts when the voice is new; voice changes never touch approved picture. Then the owner asked for the reference video's expression: brisk storyteller (~3.1 words/s, pauses ~0.4 s), stability 0.30, "quick/brisk/crisp" cues, pauses capped at 0.34 s locally; owner disliked a big slow-down on "Explained like you're five" — never use "slow" cues; if a fast take drops a word ending ("Explain"), speed up the clear take locally instead. Never use "warm"/"sincere"/soft cues either: "You did everything right" with "warm, sincere" came out quieter and breathy and the owner heard a different voice (FB-000099, 2026-12-06); fixed by re-voicing only that line with "firm, confident, reassuring, full voice" and splicing the phrase into the pause gap (narration-liam-refstyle-v2.wav, same length). The owner STILL heard a different voice: one phrase from another take never matches. Instead (v3, 2026-12-07): regenerate the neighbouring lines in one take with the original brisk cues and NO special cue on the phrase, replace the WHOLE line between pauses, atempo-fit to the old span (<=1.1), RMS-match, and EQ-match (smoothed 2/3-octave, ±6 dB) to the neighbouring lines' long-term spectrum (the new take was brighter). v3 was still rejected as "too high" (line F0 155 Hz vs the narration's ~142): MEASURE line and phrase F0 of several takes against the original take and pick the closest (take E, cue "brisk, matter-of-fact, low", line 134 Hz vs 133); the model tends to drop that phrase low and quiet, so lift it with rubberband pitch (formant=preserved, +1.5 st) and level-match it to the neighbouring phrases (v4, SEG04 v7). v4 also rejected; owner asked to regenerate the whole segment's voice. v5 (SEG04 v8): one take of L013-L017 (context lines only for matching against the real neighbours), use the segment's lines as ONE block (single atempo ~1.02, natural pauses kept), whole-block rubberband pitch to the narration's 142 Hz median (new takes ran +2.6-5 st high on these lines), EQ/level matched. Start with this whole-segment approach next time, not phrase patches. A picture-unchanged voice fix gets a new version via `inspect restore-version --from <current>`. Related: [[final-edit-audio-preferences]], [[pronunciation-get-it-right-first]].
